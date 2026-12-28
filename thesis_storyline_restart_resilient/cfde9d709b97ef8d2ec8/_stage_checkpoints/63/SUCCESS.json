@@ -1,0 +1,13 @@
+{
+  "run_id": "cfde9d709b97ef8d2ec8",
+  "stage": "63",
+  "outputs": [
+    "cn16_comparisons",
+    "cn16_events"
+  ],
+  "sizes": {
+    "cn16_comparisons": 186,
+    "cn16_events": 14280
+  },
+  "elapsed_seconds": 5.31
+}

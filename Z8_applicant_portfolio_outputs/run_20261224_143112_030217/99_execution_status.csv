@@ -1,0 +1,14 @@
+section,status,detail
+PATSTAT edition,REVIEW,Release not independently documented. Change cache tag and edition label if the live release changes; do not mix batches across releases.
+TIP connection,CHECKED,ORM session initialized; database dialect bigquery; table metadata resolved
+Primary reconstruction,COMPUTED,"348,728 qualifying EP applications; 327,312 representative DOCDB families before restriction to analysis fields."
+Primary panel reconciliation,REVIEW,"140/168 field-quarter cells match family, scored and positive counts simultaneously; reconstructed 327,312 vs old 327,312 families. Aggregate agreement does not prove family-ID overlap."
+Target sample,COMPUTED,"97,854 biotech/semiconductor family representatives. 93,613 have an AIPat score."
+Applicant-link retrieval,COMPUTED,"114,863 distinct applicant link rows across 97,854 of 97,854 target apps. Missing links remain unknown."
+psn_id/frozen_2013_2017,COMPUTED,"97,854/97,854 (100.0%) families have complete observed identity linkage and a queried portfolio count."
+psn_id/recent_2016_2020,COMPUTED,"45,341/45,341 (100.0%) families have complete observed identity linkage and a queried portfolio count."
+Identity provenance,REVIEW,"PSN ID is a harmonized-name identifier, not verified legal firm ownership; source person records/missing applicants can remain incomplete. A zero is no observed history in the chosen window, not proof of no earlier activity."
+Old footprint exact overlap,COMPUTED,"97,854 of 97,854 reconstructed target representatives match old application + family + field. Old/new coverage compared only on matched rows; unrelated cohorts not pooled."
+Continuous model,COMPUTED,24/24 continuous model rows estimated under support rules; interpret as associations.
+Binned models,COMPUTED,8/8 binned estimates; report pooled bounds separately
+Interpretation,REVIEW,"Stocks are distinct DOCDB families with any linked filing within fixed historical windows, not employment, actual AI adoption or legal entity ownership. Reconstructed EP cohort is not proven identical to the earlier membership. Freeze before 2018 for all event models; recent stock post-only. No causal inference or significance selection."

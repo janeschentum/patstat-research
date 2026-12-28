@@ -1,0 +1,70 @@
+{
+  "inputs": {
+    "old_zip": "OLD_REPO_HISTORY_TRANSFER.zip",
+    "new_score_file": "03_fresh_original_AIPat_scores.csv",
+    "new_cache": "/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/_resume_cache",
+    "old_manifest": {
+      "format": "portable_old_history_v1",
+      "source": "Old repository auto-discovered local data; NO PATSTAT QUERIES",
+      "extraction_mode": "no_verified_history",
+      "no_patstat_queries": true,
+      "patstat_source_tag": "PROD_release_unspecified_v1",
+      "checkpoint_schema": "footprint_checkpoint_v1",
+      "start_date": "2018-01-01",
+      "data_as_of": "2026-09-09",
+      "alpha_fold_cutoff": "2021-07-22",
+      "wipo_field_codes": [
+        15,
+        8,
+        16,
+        1,
+        27,
+        35
+      ],
+      "history_batch_size": 100,
+      "old_six_field_families": null,
+      "old_representative_applications": null,
+      "old_distinct_applicants": null,
+      "historical_batches_expected": null,
+      "historical_batches_completed": 0,
+      "historical_batches_missing_or_invalid": 0,
+      "historical_covered_applicants": 0,
+      "historical_pair_rows_exported": 0,
+      "selected_checkpoint_folder": null,
+      "discovered_checkpoint_folders": [],
+      "potential_older_csv_files": [],
+      "coverage_rule": "No verified historical applicant coverage was recoverable from discovered checkpoints",
+      "warning": "Unverified previous CSVs do not establish complete zero-history coverage. A no-history transfer cannot replace unfinished PATSTAT history queries."
+    }
+  },
+  "definitions": {
+    "filing_start": "2018-01-01",
+    "filing_end": "2026-09-09",
+    "last_complete_quarter": "2024Q4",
+    "ai_threshold": 0.5,
+    "historical_cutoff": "2021-07-22",
+    "family_size": "max per-applicant distinct prior inventor count, only complete histories",
+    "not_firm_size": "PATSTAT person_id is not a harmonized firm"
+  },
+  "history": {
+    "old_completed_batches": 0,
+    "new_completed_batches": 1997,
+    "covered_distinct_applicants": 199700,
+    "focal_distinct_applicants": 1722159,
+    "distinct_history_pairs": 21520835
+  },
+  "samples": {
+    "EP": {
+      "families": 340609,
+      "scored": 315702,
+      "complete_history": 147540
+    },
+    "ALL": {
+      "families": 8280895,
+      "scored": 7811082,
+      "complete_history": 1200684
+    }
+  },
+  "no_patstat_queries": true,
+  "not_causal_evidence": true
+}

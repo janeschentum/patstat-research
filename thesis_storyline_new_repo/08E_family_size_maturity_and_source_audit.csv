@@ -1,0 +1,19 @@
+followup_days,maturity_mode,sample,status,last_fully_mature_quarter,n_quarters,n_families,first_filing_cohort_start,application_source,note
+365,filing_window_only,all_offices,ok,2024Q4,28,7426370,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+365,publication_buffer_548d,all_offices,ok,2023Q4,24,6379826,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+365,filing_window_only,nonCN_first_families,ok,2024Q4,28,1677237,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+365,publication_buffer_548d,nonCN_first_families,ok,2023Q4,24,1469342,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+365,filing_window_only,exclude_CN_offices,ok,2024Q4,28,1803104,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+365,publication_buffer_548d,exclude_CN_offices,ok,2023Q4,24,1572913,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+548,filing_window_only,all_offices,ok,2024Q4,28,7426370,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+548,publication_buffer_548d,all_offices,ok,2023Q2,22,5746372,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+548,filing_window_only,nonCN_first_families,ok,2024Q4,28,1677237,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+548,publication_buffer_548d,nonCN_first_families,ok,2023Q2,22,1358668,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+548,filing_window_only,exclude_CN_offices,ok,2024Q4,28,1805794,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+548,publication_buffer_548d,exclude_CN_offices,ok,2023Q2,22,1452935,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+730,filing_window_only,all_offices,ok,2024Q2,26,6883265,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+730,publication_buffer_548d,all_offices,ok,2022Q4,20,5245942,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+730,filing_window_only,nonCN_first_families,ok,2024Q2,26,1569168,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+730,publication_buffer_548d,nonCN_first_families,ok,2022Q4,20,1257029,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+730,filing_window_only,exclude_CN_offices,ok,2024Q2,26,1685459,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing
+730,publication_buffer_548d,exclude_CN_offices,ok,2022Q4,20,1342247,2018Q1,full_family_export_from_new_repository,all observed family applications after first qualifying filing

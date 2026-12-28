@@ -1,0 +1,21 @@
+section,status,detail
+Input: applications,REVIEW,Multiple candidates; set INPUTS explicitly: integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_merged_results/03_family_applicant_footprints_ALL_OFFLINE_MERGED.csv.gz; integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_merged_results/03_family_applicant_footprints_EP_OFFLINE_MERGED.csv.gz
+Input: quarterly,REVIEW,Multiple candidates; set INPUTS explicitly: thesis_storyline_new_repo/01_field_quarter_scopes.csv; thesis_storyline_new_repo/06_field_quarter_panel_all_outcomes.csv; thesis_storyline_new_repo/10_small_large_zero_quarterly.csv; thesis_storyline_new_repo/00_data_completeness_audit/07_score_coverage_by_scope_field_office_quarter.csv; thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/01_field_quarter_scopes.csv; thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/16_full_history_china/03_quarterly_panel.csv; thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/00_data_completeness_audit/07_score_coverage_by_scope_field_office_quarter.csv
+PATSTAT edition,BLOCKED,No independently documented PATSTAT edition/extraction date supplied. Configured cutoff is not release verification.
+Family analysis,BLOCKED,No qualifying membership or quarterly panel; bind existing Z-study exports in INPUTS.
+Harmonized activity and AI trends,BLOCKED,No family-quarter panel
+OECD historical pretrends,BLOCKED,Original monthly group counts not supplied. Archived results separated from new WIPO estimates.
+Independent classifier,BLOCKED,Need application representatives and independently produced scores.
+Filing-office HHI and breadth,BLOCKED,Need application-level family membership.
+EP-only applicant analysis,BLOCKED,"Need EP family representatives, not global aggregated counts."
+Semantic checks,BLOCKED,Need scope-family embedding index and original aligned .npy matrix or saved quarterly semantic summary.
+Z6 biotechnology-only classification,BLOCKED,No WIPO family crosswalk. Sequence extension is not automatically a biotech-only WIPO sample.
+Z6 point replication,CHECKED,9/9 selected point coefficients agree; see prior full validation for 114 coefficients
+Independent archive completeness,BLOCKED,Need official historical week catalogue; internal 205/205 is not completeness.
+Historical UniProt cohort,BLOCKED,"No dated historical reviewed canonical sequence snapshot, so retrospective saturation remains."
+PDB provenance,BLOCKED,No independently sourced pre-2021 accession mapping.
+Fragment matching,BLOCKED,Need separately computed validated fragment matches; exact exported pairs cannot recover them.
+Raw listing-size sensitivity,BLOCKED,"Removal above uses matched protein counts per family, not true raw sequence counts; need listing-level exports for raw audit."
+Raw archive replication,BLOCKED,Existing bundle excludes raw archives; no independent parser replication or recovered missing weeks. No redownload attempted.
+07 Z6 protein-level corrections,COMPUTED,See exported tables; computation is not proof of completeness or identification.
+Previously executed Z6 validation status,COMPUTED,See exported tables; computation is not proof of completeness or identification.

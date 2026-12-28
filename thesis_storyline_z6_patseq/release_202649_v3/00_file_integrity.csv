@@ -1,0 +1,5 @@
+tag,path,expected_bytes,actual_bytes,expected_md5,actual_md5,verified
+app_all,/home/jovyan/lens_data/application/aa-all.fa.gz,39660058,39660058,d4c5897f5d7adff53b5333c46fc6e735,d4c5897f5d7adff53b5333c46fc6e735,True
+app_claims,/home/jovyan/lens_data/application/aa-claims.fa.gz,15611570,15611570,d647b6f36c545c252fb85723916f4ac3,d647b6f36c545c252fb85723916f4ac3,True
+grant_all,/home/jovyan/lens_data/grant/aa-all.fa.gz,19914110,19914110,627c9d516a93c86db650df9c7bd5d679,627c9d516a93c86db650df9c7bd5d679,True
+grant_claims,/home/jovyan/lens_data/grant/aa-claims.fa.gz,1323801,1323801,529bbf48f33fe9ac48a11a627c6bf6bf,529bbf48f33fe9ac48a11a627c6bf6bf,True

@@ -1,0 +1,106 @@
+scope,benchmark,event,placebo,donor,weight
+ALL,Synthetic,AlphaFold short,False,semiconductors,0.24120861019039794
+ALL,Synthetic,AlphaFold short,False,pharmaceuticals,0.40245314609968447
+ALL,Synthetic,AlphaFold short,False,electrical_machinery_energy,4.0537865066423177e-17
+ALL,Synthetic,AlphaFold short,False,engines_pumps_turbines,5.825059454293148e-17
+ALL,Synthetic,AlphaFold short,False,civil_engineering,0.35633824370991746
+ALL,Synthetic,AlphaFold extended,False,semiconductors,0.24120861019039794
+ALL,Synthetic,AlphaFold extended,False,pharmaceuticals,0.40245314609968447
+ALL,Synthetic,AlphaFold extended,False,electrical_machinery_energy,4.0537865066423177e-17
+ALL,Synthetic,AlphaFold extended,False,engines_pumps_turbines,5.825059454293148e-17
+ALL,Synthetic,AlphaFold extended,False,civil_engineering,0.35633824370991746
+ALL,Synthetic,ChatGPT,False,semiconductors,0.6214524071744918
+ALL,Synthetic,ChatGPT,False,pharmaceuticals,6.563381971194586e-17
+ALL,Synthetic,ChatGPT,False,electrical_machinery_energy,0.10226497590555364
+ALL,Synthetic,ChatGPT,False,engines_pumps_turbines,0.0
+ALL,Synthetic,ChatGPT,False,civil_engineering,0.2762826169199546
+ALL,Synthetic,Placebo 2020Q1,True,semiconductors,0.2124488833284795
+ALL,Synthetic,Placebo 2020Q1,True,pharmaceuticals,0.4284395043461426
+ALL,Synthetic,Placebo 2020Q1,True,electrical_machinery_energy,4.2918436428998555e-17
+ALL,Synthetic,Placebo 2020Q1,True,engines_pumps_turbines,3.256976713612297e-17
+ALL,Synthetic,Placebo 2020Q1,True,civil_engineering,0.35911161232537797
+ALL,Synthetic,Placebo 2020Q3,True,semiconductors,0.3177724072194933
+ALL,Synthetic,Placebo 2020Q3,True,pharmaceuticals,0.3370278446396998
+ALL,Synthetic,Placebo 2020Q3,True,electrical_machinery_energy,0.0
+ALL,Synthetic,Placebo 2020Q3,True,engines_pumps_turbines,0.04225402667224304
+ALL,Synthetic,Placebo 2020Q3,True,civil_engineering,0.3029457214685638
+ALL,Synthetic,AlphaFold extended to 2023,False,semiconductors,0.24120861019039794
+ALL,Synthetic,AlphaFold extended to 2023,False,pharmaceuticals,0.40245314609968447
+ALL,Synthetic,AlphaFold extended to 2023,False,electrical_machinery_energy,4.0537865066423177e-17
+ALL,Synthetic,AlphaFold extended to 2023,False,engines_pumps_turbines,5.825059454293148e-17
+ALL,Synthetic,AlphaFold extended to 2023,False,civil_engineering,0.35633824370991746
+ALL,Synthetic,ChatGPT to 2023,False,semiconductors,0.6214524071744918
+ALL,Synthetic,ChatGPT to 2023,False,pharmaceuticals,6.563381971194586e-17
+ALL,Synthetic,ChatGPT to 2023,False,electrical_machinery_energy,0.10226497590555364
+ALL,Synthetic,ChatGPT to 2023,False,engines_pumps_turbines,0.0
+ALL,Synthetic,ChatGPT to 2023,False,civil_engineering,0.2762826169199546
+EP,Synthetic,AlphaFold short,False,semiconductors,0.0
+EP,Synthetic,AlphaFold short,False,pharmaceuticals,0.9999999999999862
+EP,Synthetic,AlphaFold short,False,electrical_machinery_energy,0.0
+EP,Synthetic,AlphaFold short,False,engines_pumps_turbines,1.1157741397482746e-14
+EP,Synthetic,AlphaFold short,False,civil_engineering,2.720046410331615e-15
+EP,Synthetic,AlphaFold extended,False,semiconductors,0.0
+EP,Synthetic,AlphaFold extended,False,pharmaceuticals,0.9999999999999862
+EP,Synthetic,AlphaFold extended,False,electrical_machinery_energy,0.0
+EP,Synthetic,AlphaFold extended,False,engines_pumps_turbines,1.1157741397482746e-14
+EP,Synthetic,AlphaFold extended,False,civil_engineering,2.720046410331615e-15
+EP,Synthetic,ChatGPT,False,semiconductors,0.0
+EP,Synthetic,ChatGPT,False,pharmaceuticals,0.5749922061834489
+EP,Synthetic,ChatGPT,False,electrical_machinery_energy,0.42500779381655107
+EP,Synthetic,ChatGPT,False,engines_pumps_turbines,7.525241973900804e-17
+EP,Synthetic,ChatGPT,False,civil_engineering,0.0
+EP,Synthetic,Placebo 2020Q1,True,semiconductors,0.1534427896416764
+EP,Synthetic,Placebo 2020Q1,True,pharmaceuticals,0.792496826429476
+EP,Synthetic,Placebo 2020Q1,True,electrical_machinery_energy,5.658864367241238e-18
+EP,Synthetic,Placebo 2020Q1,True,engines_pumps_turbines,0.0
+EP,Synthetic,Placebo 2020Q1,True,civil_engineering,0.054060383928847586
+EP,Synthetic,Placebo 2020Q3,True,semiconductors,0.08924913865903783
+EP,Synthetic,Placebo 2020Q3,True,pharmaceuticals,0.9063175314510317
+EP,Synthetic,Placebo 2020Q3,True,electrical_machinery_energy,0.0
+EP,Synthetic,Placebo 2020Q3,True,engines_pumps_turbines,0.0
+EP,Synthetic,Placebo 2020Q3,True,civil_engineering,0.004433329889930401
+EP,Synthetic,AlphaFold extended to 2023,False,semiconductors,0.0
+EP,Synthetic,AlphaFold extended to 2023,False,pharmaceuticals,0.9999999999999862
+EP,Synthetic,AlphaFold extended to 2023,False,electrical_machinery_energy,0.0
+EP,Synthetic,AlphaFold extended to 2023,False,engines_pumps_turbines,1.1157741397482746e-14
+EP,Synthetic,AlphaFold extended to 2023,False,civil_engineering,2.720046410331615e-15
+EP,Synthetic,ChatGPT to 2023,False,semiconductors,0.0
+EP,Synthetic,ChatGPT to 2023,False,pharmaceuticals,0.5749922061834489
+EP,Synthetic,ChatGPT to 2023,False,electrical_machinery_energy,0.42500779381655107
+EP,Synthetic,ChatGPT to 2023,False,engines_pumps_turbines,7.525241973900804e-17
+EP,Synthetic,ChatGPT to 2023,False,civil_engineering,0.0
+ALL_EX_CN,Synthetic,AlphaFold short,False,semiconductors,1.4288877420941237e-17
+ALL_EX_CN,Synthetic,AlphaFold short,False,pharmaceuticals,0.6336243823556905
+ALL_EX_CN,Synthetic,AlphaFold short,False,electrical_machinery_energy,0.0
+ALL_EX_CN,Synthetic,AlphaFold short,False,engines_pumps_turbines,0.0
+ALL_EX_CN,Synthetic,AlphaFold short,False,civil_engineering,0.36637561764430954
+ALL_EX_CN,Synthetic,AlphaFold extended,False,semiconductors,1.4288877420941237e-17
+ALL_EX_CN,Synthetic,AlphaFold extended,False,pharmaceuticals,0.6336243823556905
+ALL_EX_CN,Synthetic,AlphaFold extended,False,electrical_machinery_energy,0.0
+ALL_EX_CN,Synthetic,AlphaFold extended,False,engines_pumps_turbines,0.0
+ALL_EX_CN,Synthetic,AlphaFold extended,False,civil_engineering,0.36637561764430954
+ALL_EX_CN,Synthetic,ChatGPT,False,semiconductors,4.242795071804863e-18
+ALL_EX_CN,Synthetic,ChatGPT,False,pharmaceuticals,0.3590230772282331
+ALL_EX_CN,Synthetic,ChatGPT,False,electrical_machinery_energy,0.6042788386303946
+ALL_EX_CN,Synthetic,ChatGPT,False,engines_pumps_turbines,0.0
+ALL_EX_CN,Synthetic,ChatGPT,False,civil_engineering,0.0366980841413723
+ALL_EX_CN,Synthetic,Placebo 2020Q1,True,semiconductors,3.6351455799026e-17
+ALL_EX_CN,Synthetic,Placebo 2020Q1,True,pharmaceuticals,0.5437392436136277
+ALL_EX_CN,Synthetic,Placebo 2020Q1,True,electrical_machinery_energy,0.0
+ALL_EX_CN,Synthetic,Placebo 2020Q1,True,engines_pumps_turbines,0.05361679227712473
+ALL_EX_CN,Synthetic,Placebo 2020Q1,True,civil_engineering,0.4026439641092477
+ALL_EX_CN,Synthetic,Placebo 2020Q3,True,semiconductors,0.011258418082369267
+ALL_EX_CN,Synthetic,Placebo 2020Q3,True,pharmaceuticals,0.6773059183789351
+ALL_EX_CN,Synthetic,Placebo 2020Q3,True,electrical_machinery_energy,1.7671034535308672e-17
+ALL_EX_CN,Synthetic,Placebo 2020Q3,True,engines_pumps_turbines,1.3127029317339645e-18
+ALL_EX_CN,Synthetic,Placebo 2020Q3,True,civil_engineering,0.3114356635386957
+ALL_EX_CN,Synthetic,AlphaFold extended to 2023,False,semiconductors,1.4288877420941237e-17
+ALL_EX_CN,Synthetic,AlphaFold extended to 2023,False,pharmaceuticals,0.6336243823556905
+ALL_EX_CN,Synthetic,AlphaFold extended to 2023,False,electrical_machinery_energy,0.0
+ALL_EX_CN,Synthetic,AlphaFold extended to 2023,False,engines_pumps_turbines,0.0
+ALL_EX_CN,Synthetic,AlphaFold extended to 2023,False,civil_engineering,0.36637561764430954
+ALL_EX_CN,Synthetic,ChatGPT to 2023,False,semiconductors,4.242795071804863e-18
+ALL_EX_CN,Synthetic,ChatGPT to 2023,False,pharmaceuticals,0.3590230772282331
+ALL_EX_CN,Synthetic,ChatGPT to 2023,False,electrical_machinery_energy,0.6042788386303946
+ALL_EX_CN,Synthetic,ChatGPT to 2023,False,engines_pumps_turbines,0.0
+ALL_EX_CN,Synthetic,ChatGPT to 2023,False,civil_engineering,0.0366980841413723

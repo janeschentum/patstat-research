@@ -1,0 +1,160 @@
+check,status,detail
+bundle format,PASS,Z6-validation-v1
+unique ZIP names,PASS,38
+required members,PASS,set()
+flat member 00_status.csv,PASS,00_status.csv
+hash 00_status.csv,PASS,681
+flat member 00_catalogue_snapshot.csv,PASS,00_catalogue_snapshot.csv
+hash 00_catalogue_snapshot.csv,PASS,38708
+flat member 00_input_manifest.csv,PASS,00_input_manifest.csv
+hash 00_input_manifest.csv,PASS,18317
+flat member 01_raw_member_audit.csv,PASS,01_raw_member_audit.csv
+hash 01_raw_member_audit.csv,PASS,372242
+flat member 01_raw_publication_year_route.csv,PASS,01_raw_publication_year_route.csv
+hash 01_raw_publication_year_route.csv,PASS,2306
+flat member 01_raw_protein_publication_year_route.csv,PASS,01_raw_protein_publication_year_route.csv
+hash 01_raw_protein_publication_year_route.csv,PASS,2222
+flat member 01_raw_protein_publication_month_route.csv,PASS,01_raw_protein_publication_month_route.csv
+hash 01_raw_protein_publication_month_route.csv,PASS,17942
+flat member 01_package_week_gaps.csv,PASS,01_package_week_gaps.csv
+hash 01_package_week_gaps.csv,PASS,92
+flat member 01_sequence_parse_audit.csv,PASS,01_sequence_parse_audit.csv
+hash 01_sequence_parse_audit.csv,PASS,7270
+flat member 01_parsed_publication_coverage.csv,PASS,01_parsed_publication_coverage.csv
+hash 01_parsed_publication_coverage.csv,PASS,587
+flat member 02_source_date_conflicts.csv,PASS,02_source_date_conflicts.csv
+hash 02_source_date_conflicts.csv,PASS,13
+flat member 02_ambiguous_publications.csv,PASS,02_ambiguous_publications.csv
+hash 02_ambiguous_publications.csv,PASS,13
+flat member 02_publication_match_by_year.csv,PASS,02_publication_match_by_year.csv
+hash 02_publication_match_by_year.csv,PASS,663
+flat member 02_unmatched_publications.csv.gz,PASS,02_unmatched_publications.csv.gz
+hash 02_unmatched_publications.csv.gz,PASS,1248
+flat member 02_crosswalk.csv.gz,PASS,02_crosswalk.csv.gz
+hash 02_crosswalk.csv.gz,PASS,1605188
+flat member 03_sequence_year_panel.csv,PASS,03_sequence_year_panel.csv
+hash 03_sequence_year_panel.csv,PASS,4108
+flat member 04_reference_audit.csv.gz,PASS,04_reference_audit.csv.gz
+hash 04_reference_audit.csv.gz,PASS,1007252
+flat member 05_match_methods.csv,PASS,05_match_methods.csv
+hash 05_match_methods.csv,PASS,21
+flat member 05_matching_coverage.csv,PASS,05_matching_coverage.csv
+hash 05_matching_coverage.csv,PASS,112
+flat member 05_matching_coverage_by_year.csv,PASS,05_matching_coverage_by_year.csv
+hash 05_matching_coverage_by_year.csv,PASS,1221
+flat member 06_protein_year_descriptives.csv,PASS,06_protein_year_descriptives.csv
+hash 06_protein_year_descriptives.csv,PASS,6685
+flat member 06_pairs_ALL_exact.csv.gz,PASS,06_pairs_ALL_exact.csv.gz
+hash 06_pairs_ALL_exact.csv.gz,PASS,613559
+flat member 06_pairs_EP_exact.csv.gz,PASS,06_pairs_EP_exact.csv.gz
+hash 06_pairs_EP_exact.csv.gz,PASS,185682
+flat member 06_pairs_WO_exact.csv.gz,PASS,06_pairs_WO_exact.csv.gz
+hash 06_pairs_WO_exact.csv.gz,PASS,442468
+flat member 07_alphafold_confidence_audit.csv,PASS,07_alphafold_confidence_audit.csv
+hash 07_alphafold_confidence_audit.csv,PASS,1300547
+flat member 08_pdb_pre2021.csv,PASS,08_pdb_pre2021.csv
+hash 08_pdb_pre2021.csv,PASS,168870
+flat member 09_balanced_protein_panel.csv.gz,PASS,09_balanced_protein_panel.csv.gz
+hash 09_balanced_protein_panel.csv.gz,PASS,2052287
+flat member 09_fe_results.csv,PASS,09_fe_results.csv
+hash 09_fe_results.csv,PASS,23965
+flat member 09_event_study.csv,PASS,09_event_study.csv
+hash 09_event_study.csv,PASS,1933
+flat member uniprot_reviewed_human.tsv.source.json,PASS,uniprot_reviewed_human.tsv.source.json
+hash uniprot_reviewed_human.tsv.source.json,PASS,348
+flat member pdb_chain_uniprot.tsv.gz.source.json,PASS,pdb_chain_uniprot.tsv.gz.source.json
+hash pdb_chain_uniprot.tsv.gz.source.json,PASS,250
+flat member pairs_ALL_18.csv.gz,PASS,pairs_ALL_18.csv.gz
+hash pairs_ALL_18.csv.gz,PASS,443953
+flat member pairs_EP_18.csv.gz,PASS,pairs_EP_18.csv.gz
+hash pairs_EP_18.csv.gz,PASS,2838
+flat member pairs_WO_18.csv.gz,PASS,pairs_WO_18.csv.gz
+hash pairs_WO_18.csv.gz,PASS,442698
+flat member pairs_ALL_30.csv.gz,PASS,pairs_ALL_30.csv.gz
+hash pairs_ALL_30.csv.gz,PASS,614766
+flat member pairs_EP_30.csv.gz,PASS,pairs_EP_30.csv.gz
+hash pairs_EP_30.csv.gz,PASS,252884
+flat member pairs_WO_30.csv.gz,PASS,pairs_WO_30.csv.gz
+hash pairs_WO_30.csv.gz,PASS,442455
+ZIP members match manifest,PASS,38
+expected Z6 design,PASS,"{'as_of': '2026-09-09', 'hist_start': 2015, 'main_start': 2018, 'end_year': 2024, 'primary_window': 24, 'cohort_cutoff': '2017-01-01', 'patstat_release_label': 'unverified_PROD_local_01', 'fragments': False}"
+catalogue and manifest size,PASS,205/205
+archive names match,PASS,205
+parser AA accounting,PASS,17429361.0/17429361
+bad header fraction,PASS,0.0
+invalid AA fraction,PASS,5.048951593807713e-06
+parsed coverage >=99%,PASS,0.9997179921037788
+package gap resolution,REVIEW,9 unresolved or unidentified weeks; compare historical inventory / official release calendar
+annual linkage >=95% (2018–2025),PASS,0.9997400571874188
+unique linked publication keys,PASS,72605
+source vs PATSTAT publication dates,PASS,0
+publication cutoff and filing order,PASS,72605
+linked-family anchor and year,PASS,72605
+18m maturity flags,PASS,0
+24m maturity flags,PASS,0
+30m maturity flags,PASS,0
+overall exact linkage >=95%,PASS,0.9942893922379556
+PATSTAT release independently verified,REVIEW,unverified_PROD_local_01
+global earliest family date verified,REVIEW,Original uses earliest linked application date; global family priority not independently checked
+reference unique accession,PASS,20404
+AF unique accession,PASS,18681
+PDB unique accession,PASS,18748
+eligible sequence hashes unique,PASS,18748
+valid AF confidence + sequence agreement,PASS,18508
+PDB binary and complete,PASS,0
+AF verified coverage >=95%,PASS,0.9871986345210155
+unique pair keys ALL/24,PASS,175965
+pair eligibility ALL/24,PASS,175965
+matched years ALL/24,PASS,"[2018, 2019, 2020, 2021, 2022, 2023]"
+saved panel unique keys,PASS,111048
+reconstructed panel identical keys,PASS,111048
+reconstructed n_all,PASS,n_all
+reconstructed log_all,PASS,log_all
+reconstructed any_all,PASS,any_all
+reconstructed confidence10,PASS,confidence10
+reconstructed exposure_post,PASS,exposure_post
+reconstructed exposure_trend,PASS,exposure_trend
+reconstructed observed_before2018,PASS,observed_before2018
+reconstructed pdb_pre2021,PASS,pdb_pre2021
+reconstructed length,PASS,length
+unique pair keys ALL/24,PASS,175965
+pair eligibility ALL/24,PASS,175965
+unique pair keys EP/24,PASS,48643
+pair eligibility EP/24,PASS,48643
+unique pair keys WO/24,PASS,130896
+pair eligibility WO/24,PASS,130896
+ALL pair union of EP/WO,PASS,"ALL=175965, union=175965"
+unique pair keys EP/24,PASS,48643
+pair eligibility EP/24,PASS,48643
+matched years EP/24,PASS,"[2018, 2019, 2020, 2021, 2022, 2023]"
+unique pair keys WO/24,PASS,130896
+pair eligibility WO/24,PASS,130896
+matched years WO/24,PASS,"[2018, 2019, 2020, 2021, 2022, 2023]"
+unique pair keys ALL/18,PASS,130514
+pair eligibility ALL/18,PASS,130514
+matched years ALL/18,PASS,"[2018, 2019, 2020, 2021, 2022, 2023, 2024]"
+unique pair keys EP/18,PASS,473
+pair eligibility EP/18,PASS,473
+matched years EP/18,PASS,"[2018, 2019, 2020, 2021, 2022, 2023, 2024]"
+unique pair keys WO/18,PASS,130127
+pair eligibility WO/18,PASS,130127
+matched years WO/18,PASS,"[2018, 2019, 2020, 2021, 2022, 2023, 2024]"
+unique pair keys ALL/30,PASS,176225
+pair eligibility ALL/30,PASS,176225
+matched years ALL/30,PASS,"[2018, 2019, 2020, 2021, 2022, 2023]"
+unique pair keys EP/30,PASS,70858
+pair eligibility EP/30,PASS,70858
+matched years EP/30,PASS,"[2018, 2019, 2020, 2021, 2022, 2023]"
+unique pair keys WO/30,PASS,130896
+pair eligibility WO/30,PASS,130896
+matched years WO/30,PASS,"[2018, 2019, 2020, 2021, 2022, 2023]"
+original FE replication,PASS,"114/114 coefficients; windows [24, 18, 30]"
+original event replication,PASS,18/18
+all maturity windows independently replicated,PASS,"[24, 18, 30]"
+historical UniProt snapshot independently verified,REVIEW,Original cohort is retrospective reviewed human survivors; not a pre-2017 release
+fragment matching sensitivity,REVIEW,Original exact-only run; requires source sequences and a new Z6 matching run
+PDB mapping provenance,REVIEW,Historical release filter with contemporary SIFTS; not independently reproduced from raw records
+baseline/trend sign stable,REVIEW,baseline=0.011691; trend=-0.0466154
+primary joint pretrend not rejected at 5%,REVIEW,p=2.56288e-115; non-rejection is not proof of parallel trends
+pre-period placebo not rejected (Holm within placebo family),REVIEW,2 estimable placebos; limited pre-period power
+causal interpretation justified,REVIEW,"Continuous retrospective exposure, no exogenous assignment, possible differential trends, selection and concurrent shocks"

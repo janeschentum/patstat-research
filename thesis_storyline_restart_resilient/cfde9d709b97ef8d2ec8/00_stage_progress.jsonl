@@ -1,0 +1,14 @@
+{"utc": "2026-11-26T15:57:46.748223+00:00", "stage": "4", "status": "START", "rss_gib": 0.248, "free_disk_gib": 25.42}
+{"utc": "2026-11-26T15:58:13.342690+00:00", "stage": "4", "status": "COMMITTED", "rss_gib": 0.879, "elapsed_seconds": 26.59, "checkpoint_bytes": 369923508}
+{"utc": "2026-11-26T15:58:13.463004+00:00", "stage": "5", "status": "START", "rss_gib": 0.292, "free_disk_gib": 25.08}
+{"utc": "2026-11-26T15:59:05.989490+00:00", "stage": "5", "status": "COMMITTED", "rss_gib": 1.987, "elapsed_seconds": 52.53, "checkpoint_bytes": 935143869}
+{"utc": "2026-11-26T15:59:06.346881+00:00", "stage": "9", "status": "START", "rss_gib": 0.286, "free_disk_gib": 24.21}
+{"utc": "2026-11-26T16:00:12.635144+00:00", "stage": "9", "status": "COMMITTED", "rss_gib": 2.25, "elapsed_seconds": 66.29, "checkpoint_bytes": 2357}
+{"utc": "2026-11-26T16:00:12.988751+00:00", "stage": "35a", "status": "START", "rss_gib": 0.32, "free_disk_gib": 24.2}
+{"utc": "2026-11-26T16:01:28.990393+00:00", "stage": "35a", "status": "COMMITTED", "rss_gib": 3.477, "elapsed_seconds": 76.0, "checkpoint_bytes": 356708828}
+{"utc": "2026-11-26T16:01:29.467781+00:00", "stage": "7", "status": "START", "rss_gib": 0.325, "free_disk_gib": 23.87}
+{"utc": "2026-11-26T16:01:35.627204+00:00", "stage": "7", "status": "COMMITTED", "rss_gib": 2.763, "elapsed_seconds": 6.16, "checkpoint_bytes": 54616}
+{"utc": "2026-11-26T16:01:36.014303+00:00", "stage": "61", "status": "START", "rss_gib": 0.325, "free_disk_gib": 23.87}
+{"utc": "2026-11-26T16:02:23.788951+00:00", "stage": "61", "status": "COMMITTED", "rss_gib": 2.889, "elapsed_seconds": 47.77, "checkpoint_bytes": 687681454}
+{"utc": "2026-11-26T16:02:24.074250+00:00", "stage": "63", "status": "START", "rss_gib": 0.328, "free_disk_gib": 23.23}
+{"utc": "2026-11-26T16:02:29.389492+00:00", "stage": "63", "status": "COMMITTED", "rss_gib": 0.791, "elapsed_seconds": 5.32, "checkpoint_bytes": 14466}

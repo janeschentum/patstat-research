@@ -1,0 +1,10 @@
+task,state,detail
+release provenance,NOT_VERIFIED,query=PROD_release_unverified_local_01; parent=not documented; declared_match=False; unverified_parent_opt_in=False
+population,complete,"{'ALL': 503843, 'ALL_EX_CN': 186267, 'ALL_NON_CN_FIRST': 175517, 'EP': 61263}"
+AIPat,loaded_unverified_parent,1d2b9f10af78c968832c0a909053f01e7172653152620930c86f953023149cc3
+classification,computed,Review manual validation before interpreting exposure as substantive; missing text remains missing.
+event study,computed,Calendar HAC; multiple tests; PPML point estimates only.
+embedding,complete,"48710 unique applications, revision 8fee86cd06a47589b0e57428c48d03261fdcc0cc"
+semantic trajectories,computed,"Inspect reference support, sample coverage and temporal leakage."
+clusters,computed,Frozen historical centroids; inspect 2020 calibration and support.
+protein panel,disabled,Lens not required for core; no protein-level treatment claims.

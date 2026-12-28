@@ -1,0 +1,11 @@
+{
+  "run_id": "cfde9d709b97ef8d2ec8",
+  "stage": "7",
+  "outputs": [
+    "base_q"
+  ],
+  "sizes": {
+    "base_q": 54616
+  },
+  "elapsed_seconds": 6.16
+}

@@ -1,0 +1,2 @@
+path,columns,eligible_schema,size_bytes
+/home/jovyan/all_family_applications.csv.gz,"[""docdb_family_id"", ""appln_id"", ""appln_filing_date"", ""appln_auth""]",False,91891750

@@ -1,0 +1,17 @@
+{
+  "run_id": "cfde9d709b97ef8d2ec8",
+  "stage": "61",
+  "outputs": [
+    "cn16_READY",
+    "cn16_flags",
+    "cn16_mature",
+    "cn16_q"
+  ],
+  "sizes": {
+    "cn16_READY": 4,
+    "cn16_flags": 322975756,
+    "cn16_mature": 364611604,
+    "cn16_q": 94090
+  },
+  "elapsed_seconds": 47.77
+}

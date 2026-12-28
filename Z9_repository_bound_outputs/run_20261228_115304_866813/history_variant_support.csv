@@ -1,0 +1,8 @@
+scenario,scope,cells,complete
+archived_full_history_definition,FULL_EX_CN_RESELECT,168,True
+archived_full_history_definition,FULL_HAS_NON_CN_FIXED,168,True
+archived_full_history_definition,FULL_NON_CN_FIRST_FIXED,168,True
+primary,ALL,168,True
+primary,ALL_EX_CN,168,True
+primary,EP,168,True
+primary,NON_CN_FIRST,168,True

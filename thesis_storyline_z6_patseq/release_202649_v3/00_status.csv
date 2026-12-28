@@ -1,0 +1,11 @@
+stage,detail
+inputs,All 4 release MD5 and byte counts verified
+FASTA,Parsed and cached; see 01_* audits
+PATSTAT,"52,079/52,083 publication keys matched after cutoff; ambiguous 0"
+sequence panels,Complete; claims/all intersection and office-specific maturity checks saved
+UniProt,"retrospective reviewed human survivors, creation and current sequence before 2017; reference 20,404; eligible 18,748"
+matching,Exact primary; fragments enabled=False. Install pyahocorasick for sensitivity if needed.
+protein descriptive,Complete; primary window and sensitivity tables
+AF confidence,Skipped: supply v4 TAR or enable DOWNLOAD_AF_ARCHIVE
+PDB,"Unavailable; no false zeros assigned: HTTPSConnectionPool(host='ftp.ebi.ac.uk', port=443): Max retries exceeded with url: /pub/databases/msd/sifts/flatfiles/tsv/pdb_chain_uniprot.tsv.gz (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x784eeaf741d0>: Failed t"
+FE models,Skipped pending sequence-verified AlphaFold confidence data

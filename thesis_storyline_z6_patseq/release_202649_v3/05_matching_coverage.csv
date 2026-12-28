@@ -1,0 +1,5 @@
+tag,auth,unique_sequences,exact,exact_or_fragment
+app_all,US,164310,12072,12072
+app_claims,US,59513,10254,10254
+grant_all,US,91817,9496,9496
+grant_claims,US,6067,2201,2201

@@ -1,0 +1,61 @@
+{
+  "extraction_version": "z8_portfolio_v1",
+  "cache_tag": "z8_portfolio_v1",
+  "edition": "UNVERIFIED_TIP_PROD",
+  "environment": "PROD",
+  "fields": [
+    15,
+    8,
+    16,
+    1,
+    27,
+    35
+  ],
+  "analysis_fields": [
+    15,
+    8
+  ],
+  "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "baselines": {
+    "frozen_2013_2017": [
+      "2013-01-01",
+      "2018-01-01"
+    ],
+    "recent_2016_2020": [
+      "2016-01-01",
+      "2021-01-01"
+    ]
+  },
+  "threshold": 0.5,
+  "app_batch": 10000,
+  "person_batch": 5000,
+  "run_person_id": false,
+  "min_scored": 10,
+  "events": [
+    [
+      "AlphaFold short",
+      "2021Q2",
+      "2021Q4",
+      "2022Q3"
+    ],
+    [
+      "AlphaFold extended",
+      "2021Q2",
+      "2021Q4",
+      "2024Q4"
+    ]
+  ],
+  "hac_lag": 4,
+  "continuous_support": "50 scored / 10 selected identities / 5 distinct stocks",
+  "cohort": "new primary-style EP reconstruction; compare panel counts",
+  "cache_directory": "/home/jovyan/Z8_applicant_portfolio_cache/7a75a9d3887137b3",
+  "identity": "PSN name-level proxy, strict all observed applicant IDs; largest portfolio"
+}

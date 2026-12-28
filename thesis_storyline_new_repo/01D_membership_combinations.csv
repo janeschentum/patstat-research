@@ -1,0 +1,250 @@
+sample,combination,n_fields,assigned_field,n_observations,share_pct
+APPLICATION_ALL,biotechnology,1,biotechnology,659777,6.116444362287459
+APPLICATION_ALL,semiconductors,1,semiconductors,1157516,10.730719943947017
+APPLICATION_ALL,biotechnology + semiconductors,2,biotechnology,651,0.006035077427447662
+APPLICATION_ALL,pharmaceuticals,1,pharmaceuticals,811309,7.5212175615747086
+APPLICATION_ALL,biotechnology + pharmaceuticals,2,biotechnology,383210,3.5525376666239916
+APPLICATION_ALL,semiconductors + pharmaceuticals,2,semiconductors,230,0.002132208614920065
+APPLICATION_ALL,biotechnology + semiconductors + pharmaceuticals,3,biotechnology,66,0.0006118511677596708
+APPLICATION_ALL,electrical_machinery_energy,1,electrical_machinery_energy,4008578,37.16141106599584
+APPLICATION_ALL,biotechnology + electrical_machinery_energy,2,biotechnology,1893,0.017549003948016013
+APPLICATION_ALL,semiconductors + electrical_machinery_energy,2,semiconductors,98908,0.9169238681935382
+APPLICATION_ALL,biotechnology + semiconductors + electrical_machinery_energy,3,biotechnology,45,0.00041717125074523006
+APPLICATION_ALL,pharmaceuticals + electrical_machinery_energy,2,pharmaceuticals,519,0.0048113750919283205
+APPLICATION_ALL,biotechnology + pharmaceuticals + electrical_machinery_energy,3,biotechnology,65,0.0006025806955208879
+APPLICATION_ALL,semiconductors + pharmaceuticals + electrical_machinery_energy,3,semiconductors,20,0.0001854094447756578
+APPLICATION_ALL,biotechnology + semiconductors + pharmaceuticals + electrical_machinery_energy,4,biotechnology,7,6.489330567148024e-05
+APPLICATION_ALL,engines_pumps_turbines,1,engines_pumps_turbines,801487,7.430162983245383
+APPLICATION_ALL,biotechnology + engines_pumps_turbines,2,biotechnology,545,0.005052407370136676
+APPLICATION_ALL,semiconductors + engines_pumps_turbines,2,semiconductors,1845,0.017104021280554434
+APPLICATION_ALL,pharmaceuticals + engines_pumps_turbines,2,pharmaceuticals,411,0.003810164090139768
+APPLICATION_ALL,biotechnology + pharmaceuticals + engines_pumps_turbines,3,biotechnology,22,0.0002039503892532236
+APPLICATION_ALL,semiconductors + pharmaceuticals + engines_pumps_turbines,3,semiconductors,1,9.270472238782891e-06
+APPLICATION_ALL,biotechnology + semiconductors + pharmaceuticals + engines_pumps_turbines,4,biotechnology,1,9.270472238782891e-06
+APPLICATION_ALL,electrical_machinery_energy + engines_pumps_turbines,2,electrical_machinery_energy,68729,0.6371502864993093
+APPLICATION_ALL,biotechnology + electrical_machinery_energy + engines_pumps_turbines,3,biotechnology,57,0.0005284169176106248
+APPLICATION_ALL,semiconductors + electrical_machinery_energy + engines_pumps_turbines,3,semiconductors,625,0.005794045149239307
+APPLICATION_ALL,biotechnology + semiconductors + electrical_machinery_energy + engines_pumps_turbines,4,biotechnology,3,2.7811416716348672e-05
+APPLICATION_ALL,pharmaceuticals + electrical_machinery_energy + engines_pumps_turbines,3,pharmaceuticals,2,1.8540944477565783e-05
+APPLICATION_ALL,biotechnology + pharmaceuticals + electrical_machinery_energy + engines_pumps_turbines,4,biotechnology,1,9.270472238782891e-06
+APPLICATION_ALL,civil_engineering,1,civil_engineering,2658111,24.64194423310343
+APPLICATION_ALL,biotechnology + civil_engineering,2,biotechnology,1213,0.011245082825643647
+APPLICATION_ALL,semiconductors + civil_engineering,2,semiconductors,935,0.008667891543262004
+APPLICATION_ALL,pharmaceuticals + civil_engineering,2,pharmaceuticals,66,0.0006118511677596708
+APPLICATION_ALL,biotechnology + pharmaceuticals + civil_engineering,3,biotechnology,16,0.00014832755582052626
+APPLICATION_ALL,electrical_machinery_energy + civil_engineering,2,electrical_machinery_energy,90386,0.8379209037746304
+APPLICATION_ALL,biotechnology + electrical_machinery_energy + civil_engineering,3,biotechnology,26,0.00024103227820835516
+APPLICATION_ALL,semiconductors + electrical_machinery_energy + civil_engineering,3,semiconductors,1035,0.009594938767140291
+APPLICATION_ALL,pharmaceuticals + electrical_machinery_energy + civil_engineering,3,pharmaceuticals,1,9.270472238782891e-06
+APPLICATION_ALL,biotechnology + semiconductors + pharmaceuticals + electrical_machinery_energy + civil_engineering,5,biotechnology,1,9.270472238782891e-06
+APPLICATION_ALL,engines_pumps_turbines + civil_engineering,2,engines_pumps_turbines,34944,0.3239473819120293
+APPLICATION_ALL,biotechnology + engines_pumps_turbines + civil_engineering,3,biotechnology,11,0.0001019751946266118
+APPLICATION_ALL,semiconductors + engines_pumps_turbines + civil_engineering,3,semiconductors,23,0.0002132208614920065
+APPLICATION_ALL,pharmaceuticals + engines_pumps_turbines + civil_engineering,3,pharmaceuticals,2,1.8540944477565783e-05
+APPLICATION_ALL,semiconductors + pharmaceuticals + engines_pumps_turbines + civil_engineering,4,semiconductors,1,9.270472238782891e-06
+APPLICATION_ALL,electrical_machinery_energy + engines_pumps_turbines + civil_engineering,3,electrical_machinery_energy,3614,0.03350348667096137
+APPLICATION_ALL,biotechnology + electrical_machinery_energy + engines_pumps_turbines + civil_engineering,4,biotechnology,12,0.00011124566686539469
+APPLICATION_ALL,semiconductors + electrical_machinery_energy + engines_pumps_turbines + civil_engineering,4,semiconductors,17,0.00015759802805930914
+APPLICATION_MATURE,biotechnology,1,biotechnology,576577,5.921062900914874
+APPLICATION_MATURE,semiconductors,1,semiconductors,1043390,10.714922413113202
+APPLICATION_MATURE,biotechnology + semiconductors,2,biotechnology,629,0.0064594122982280875
+APPLICATION_MATURE,pharmaceuticals,1,pharmaceuticals,727466,7.470592729638782
+APPLICATION_MATURE,biotechnology + pharmaceuticals,2,biotechnology,341138,3.503260719543614
+APPLICATION_MATURE,semiconductors + pharmaceuticals,2,semiconductors,205,0.002105213865082286
+APPLICATION_MATURE,biotechnology + semiconductors + pharmaceuticals,3,biotechnology,59,0.0006058908197066092
+APPLICATION_MATURE,electrical_machinery_energy,1,electrical_machinery_energy,3588311,36.84957107037699
+APPLICATION_MATURE,biotechnology + electrical_machinery_energy,2,biotechnology,1699,0.017447601740364898
+APPLICATION_MATURE,semiconductors + electrical_machinery_energy,2,semiconductors,92475,0.9496568398706556
+APPLICATION_MATURE,biotechnology + semiconductors + electrical_machinery_energy,3,biotechnology,40,0.00041077343708922654
+APPLICATION_MATURE,pharmaceuticals + electrical_machinery_energy,2,pharmaceuticals,478,0.004908742573216257
+APPLICATION_MATURE,biotechnology + pharmaceuticals + electrical_machinery_energy,3,biotechnology,57,0.0005853521478521479
+APPLICATION_MATURE,semiconductors + pharmaceuticals + electrical_machinery_energy,3,semiconductors,17,0.00017457871076292128
+APPLICATION_MATURE,biotechnology + semiconductors + pharmaceuticals + electrical_machinery_energy,4,biotechnology,7,7.188535149061464e-05
+APPLICATION_MATURE,engines_pumps_turbines,1,engines_pumps_turbines,729237,7.488779723565908
+APPLICATION_MATURE,biotechnology + engines_pumps_turbines,2,biotechnology,516,0.005298977338451022
+APPLICATION_MATURE,semiconductors + engines_pumps_turbines,2,semiconductors,1704,0.01749894842000105
+APPLICATION_MATURE,pharmaceuticals + engines_pumps_turbines,2,pharmaceuticals,370,0.0037996542930753456
+APPLICATION_MATURE,biotechnology + pharmaceuticals + engines_pumps_turbines,3,biotechnology,22,0.00022592539039907462
+APPLICATION_MATURE,semiconductors + pharmaceuticals + engines_pumps_turbines,3,semiconductors,1,1.0269335927230665e-05
+APPLICATION_MATURE,biotechnology + semiconductors + pharmaceuticals + engines_pumps_turbines,4,biotechnology,1,1.0269335927230665e-05
+APPLICATION_MATURE,electrical_machinery_energy + engines_pumps_turbines,2,electrical_machinery_energy,60988,0.6263062595299438
+APPLICATION_MATURE,biotechnology + electrical_machinery_energy + engines_pumps_turbines,3,biotechnology,51,0.0005237361322887638
+APPLICATION_MATURE,semiconductors + electrical_machinery_energy + engines_pumps_turbines,3,semiconductors,593,0.006089716204847784
+APPLICATION_MATURE,biotechnology + semiconductors + electrical_machinery_energy + engines_pumps_turbines,4,biotechnology,3,3.080800778169199e-05
+APPLICATION_MATURE,pharmaceuticals + electrical_machinery_energy + engines_pumps_turbines,3,pharmaceuticals,2,2.053867185446133e-05
+APPLICATION_MATURE,biotechnology + pharmaceuticals + electrical_machinery_energy + engines_pumps_turbines,4,biotechnology,1,1.0269335927230665e-05
+APPLICATION_MATURE,civil_engineering,1,civil_engineering,2451070,25.170861211157263
+APPLICATION_MATURE,biotechnology + civil_engineering,2,biotechnology,1011,0.010382298622430201
+APPLICATION_MATURE,semiconductors + civil_engineering,2,semiconductors,866,0.008893244912981754
+APPLICATION_MATURE,pharmaceuticals + civil_engineering,2,pharmaceuticals,61,0.0006264294915610705
+APPLICATION_MATURE,biotechnology + pharmaceuticals + civil_engineering,3,biotechnology,14,0.00014377070298122929
+APPLICATION_MATURE,electrical_machinery_energy + civil_engineering,2,electrical_machinery_energy,82762,0.8499107800094642
+APPLICATION_MATURE,biotechnology + electrical_machinery_energy + civil_engineering,3,biotechnology,22,0.00022592539039907462
+APPLICATION_MATURE,semiconductors + electrical_machinery_energy + civil_engineering,3,semiconductors,961,0.009868831826068668
+APPLICATION_MATURE,pharmaceuticals + electrical_machinery_energy + civil_engineering,3,pharmaceuticals,1,1.0269335927230665e-05
+APPLICATION_MATURE,biotechnology + semiconductors + pharmaceuticals + electrical_machinery_energy + civil_engineering,5,biotechnology,1,1.0269335927230665e-05
+APPLICATION_MATURE,engines_pumps_turbines + civil_engineering,2,engines_pumps_turbines,31669,0.3252195994794679
+APPLICATION_MATURE,biotechnology + engines_pumps_turbines + civil_engineering,3,biotechnology,8,8.215468741784532e-05
+APPLICATION_MATURE,semiconductors + engines_pumps_turbines + civil_engineering,3,semiconductors,23,0.00023619472632630526
+APPLICATION_MATURE,pharmaceuticals + engines_pumps_turbines + civil_engineering,3,pharmaceuticals,2,2.053867185446133e-05
+APPLICATION_MATURE,semiconductors + pharmaceuticals + engines_pumps_turbines + civil_engineering,4,semiconductors,1,1.0269335927230665e-05
+APPLICATION_MATURE,electrical_machinery_energy + engines_pumps_turbines + civil_engineering,3,electrical_machinery_energy,3192,0.03277972027972028
+APPLICATION_MATURE,biotechnology + electrical_machinery_energy + engines_pumps_turbines + civil_engineering,4,biotechnology,11,0.00011296269519953731
+APPLICATION_MATURE,semiconductors + electrical_machinery_energy + engines_pumps_turbines + civil_engineering,4,semiconductors,16,0.00016430937483569063
+FAMILY_EP_MATURE,biotechnology,1,biotechnology,31001,9.471391210832477
+FAMILY_EP_MATURE,semiconductors,1,semiconductors,32436,9.909810822701276
+FAMILY_EP_MATURE,biotechnology + semiconductors,2,biotechnology,59,0.018025614704013298
+FAMILY_EP_MATURE,pharmaceuticals,1,pharmaceuticals,47114,14.394217138387837
+FAMILY_EP_MATURE,biotechnology + pharmaceuticals,2,biotechnology,29994,9.163733685291099
+FAMILY_EP_MATURE,semiconductors + pharmaceuticals,2,semiconductors,19,0.005804858972478858
+FAMILY_EP_MATURE,biotechnology + semiconductors + pharmaceuticals,3,biotechnology,2,0.0006110377865767219
+FAMILY_EP_MATURE,electrical_machinery_energy,1,electrical_machinery_energy,109977,33.60005132717407
+FAMILY_EP_MATURE,biotechnology + electrical_machinery_energy,2,biotechnology,108,0.032996040475142985
+FAMILY_EP_MATURE,semiconductors + electrical_machinery_energy,2,semiconductors,3854,1.1774698147333431
+FAMILY_EP_MATURE,biotechnology + semiconductors + electrical_machinery_energy,3,biotechnology,4,0.0012220755731534437
+FAMILY_EP_MATURE,pharmaceuticals + electrical_machinery_energy,2,pharmaceuticals,37,0.011304199051669355
+FAMILY_EP_MATURE,biotechnology + pharmaceuticals + electrical_machinery_energy,3,biotechnology,6,0.0018331133597301657
+FAMILY_EP_MATURE,semiconductors + pharmaceuticals + electrical_machinery_energy,3,semiconductors,2,0.0006110377865767219
+FAMILY_EP_MATURE,engines_pumps_turbines,1,engines_pumps_turbines,32539,9.941279268709977
+FAMILY_EP_MATURE,biotechnology + engines_pumps_turbines,2,biotechnology,43,0.01313731241139952
+FAMILY_EP_MATURE,semiconductors + engines_pumps_turbines,2,semiconductors,124,0.037884342767756755
+FAMILY_EP_MATURE,pharmaceuticals + engines_pumps_turbines,2,pharmaceuticals,37,0.011304199051669355
+FAMILY_EP_MATURE,biotechnology + pharmaceuticals + engines_pumps_turbines,3,biotechnology,2,0.0006110377865767219
+FAMILY_EP_MATURE,electrical_machinery_energy + engines_pumps_turbines,2,electrical_machinery_energy,2278,0.6959720389108862
+FAMILY_EP_MATURE,semiconductors + electrical_machinery_energy + engines_pumps_turbines,3,semiconductors,57,0.017414576917436576
+FAMILY_EP_MATURE,biotechnology + semiconductors + electrical_machinery_energy + engines_pumps_turbines,4,biotechnology,2,0.0006110377865767219
+FAMILY_EP_MATURE,civil_engineering,1,civil_engineering,34944,10.676052207068485
+FAMILY_EP_MATURE,biotechnology + civil_engineering,2,biotechnology,41,0.0125262746248228
+FAMILY_EP_MATURE,semiconductors + civil_engineering,2,semiconductors,36,0.010998680158380994
+FAMILY_EP_MATURE,pharmaceuticals + civil_engineering,2,pharmaceuticals,5,0.0015275944664418048
+FAMILY_EP_MATURE,biotechnology + pharmaceuticals + civil_engineering,3,biotechnology,1,0.00030551889328836094
+FAMILY_EP_MATURE,electrical_machinery_energy + civil_engineering,2,electrical_machinery_energy,1455,0.4445299897345652
+FAMILY_EP_MATURE,semiconductors + electrical_machinery_energy + civil_engineering,3,semiconductors,61,0.018636652490590017
+FAMILY_EP_MATURE,engines_pumps_turbines + civil_engineering,2,engines_pumps_turbines,982,0.30001955320917045
+FAMILY_EP_MATURE,semiconductors + engines_pumps_turbines + civil_engineering,3,semiconductors,1,0.00030551889328836094
+FAMILY_EP_MATURE,electrical_machinery_energy + engines_pumps_turbines + civil_engineering,3,electrical_machinery_energy,90,0.027496700395952485
+FAMILY_EP_MATURE,semiconductors + electrical_machinery_energy + engines_pumps_turbines + civil_engineering,4,semiconductors,1,0.00030551889328836094
+FAMILY_ALL_MATURE,biotechnology,1,biotechnology,384133,5.1725540203356415
+FAMILY_ALL_MATURE,semiconductors,1,semiconductors,584130,7.865619407597521
+FAMILY_ALL_MATURE,biotechnology + semiconductors,2,biotechnology,242,0.0032586579984568505
+FAMILY_ALL_MATURE,pharmaceuticals,1,pharmaceuticals,353456,4.759471989680018
+FAMILY_ALL_MATURE,biotechnology + pharmaceuticals,2,biotechnology,117037,1.5759651081214645
+FAMILY_ALL_MATURE,semiconductors + pharmaceuticals,2,semiconductors,85,0.0011445699581356706
+FAMILY_ALL_MATURE,biotechnology + semiconductors + pharmaceuticals,3,biotechnology,13,0.00017505187595016138
+FAMILY_ALL_MATURE,electrical_machinery_energy,1,electrical_machinery_energy,2945246,39.65929518728531
+FAMILY_ALL_MATURE,biotechnology + electrical_machinery_energy,2,biotechnology,1182,0.01591625518254544
+FAMILY_ALL_MATURE,semiconductors + electrical_machinery_energy,2,semiconductors,44408,0.5979772082457513
+FAMILY_ALL_MATURE,biotechnology + semiconductors + electrical_machinery_energy,3,biotechnology,22,0.00029624163622335003
+FAMILY_ALL_MATURE,pharmaceuticals + electrical_machinery_energy,2,pharmaceuticals,254,0.0034202443454877684
+FAMILY_ALL_MATURE,biotechnology + pharmaceuticals + electrical_machinery_energy,3,biotechnology,22,0.00029624163622335003
+FAMILY_ALL_MATURE,semiconductors + pharmaceuticals + electrical_machinery_energy,3,semiconductors,5,6.732764459621592e-05
+FAMILY_ALL_MATURE,engines_pumps_turbines,1,engines_pumps_turbines,579617,7.804849475584977
+FAMILY_ALL_MATURE,biotechnology + engines_pumps_turbines,2,biotechnology,328,0.004416693485511764
+FAMILY_ALL_MATURE,semiconductors + engines_pumps_turbines,2,semiconductors,829,0.0111629234740526
+FAMILY_ALL_MATURE,pharmaceuticals + engines_pumps_turbines,2,pharmaceuticals,120,0.001615863470309182
+FAMILY_ALL_MATURE,biotechnology + pharmaceuticals + engines_pumps_turbines,3,biotechnology,8,0.00010772423135394547
+FAMILY_ALL_MATURE,semiconductors + pharmaceuticals + engines_pumps_turbines,3,semiconductors,1,1.3465528919243184e-05
+FAMILY_ALL_MATURE,electrical_machinery_energy + engines_pumps_turbines,2,electrical_machinery_energy,48124,0.6480151137096589
+FAMILY_ALL_MATURE,biotechnology + electrical_machinery_energy + engines_pumps_turbines,3,biotechnology,44,0.0005924832724467001
+FAMILY_ALL_MATURE,semiconductors + electrical_machinery_energy + engines_pumps_turbines,3,semiconductors,277,0.003729951510630362
+FAMILY_ALL_MATURE,biotechnology + semiconductors + electrical_machinery_energy + engines_pumps_turbines,4,biotechnology,1,1.3465528919243184e-05
+FAMILY_ALL_MATURE,pharmaceuticals + electrical_machinery_energy + engines_pumps_turbines,3,pharmaceuticals,2,2.6931057838486367e-05
+FAMILY_ALL_MATURE,civil_engineering,1,civil_engineering,2260410,30.437616224346485
+FAMILY_ALL_MATURE,biotechnology + civil_engineering,2,biotechnology,778,0.010476181499171197
+FAMILY_ALL_MATURE,semiconductors + civil_engineering,2,semiconductors,579,0.007796541244241804
+FAMILY_ALL_MATURE,pharmaceuticals + civil_engineering,2,pharmaceuticals,35,0.0004712935121735114
+FAMILY_ALL_MATURE,biotechnology + pharmaceuticals + civil_engineering,3,biotechnology,5,6.732764459621592e-05
+FAMILY_ALL_MATURE,electrical_machinery_energy + civil_engineering,2,electrical_machinery_energy,75507,1.016741692105295
+FAMILY_ALL_MATURE,biotechnology + electrical_machinery_energy + civil_engineering,3,biotechnology,18,0.0002423795205463773
+FAMILY_ALL_MATURE,semiconductors + electrical_machinery_energy + civil_engineering,3,semiconductors,653,0.008792990384265799
+FAMILY_ALL_MATURE,pharmaceuticals + electrical_machinery_energy + civil_engineering,3,pharmaceuticals,1,1.3465528919243184e-05
+FAMILY_ALL_MATURE,biotechnology + semiconductors + pharmaceuticals + electrical_machinery_energy + civil_engineering,5,biotechnology,1,1.3465528919243184e-05
+FAMILY_ALL_MATURE,engines_pumps_turbines + civil_engineering,2,engines_pumps_turbines,26161,0.3522717020563209
+FAMILY_ALL_MATURE,biotechnology + engines_pumps_turbines + civil_engineering,3,biotechnology,5,6.732764459621592e-05
+FAMILY_ALL_MATURE,semiconductors + engines_pumps_turbines + civil_engineering,3,semiconductors,8,0.00010772423135394547
+FAMILY_ALL_MATURE,semiconductors + pharmaceuticals + engines_pumps_turbines + civil_engineering,4,semiconductors,1,1.3465528919243184e-05
+FAMILY_ALL_MATURE,electrical_machinery_energy + engines_pumps_turbines + civil_engineering,3,electrical_machinery_energy,2612,0.035171961537063194
+FAMILY_ALL_MATURE,biotechnology + electrical_machinery_energy + engines_pumps_turbines + civil_engineering,4,biotechnology,4,5.3862115676972735e-05
+FAMILY_ALL_MATURE,semiconductors + electrical_machinery_energy + engines_pumps_turbines + civil_engineering,4,semiconductors,6,8.07931735154591e-05
+FAMILY_ALL_EX_CN_MATURE,biotechnology,1,biotechnology,114276,6.409097333300431
+FAMILY_ALL_EX_CN_MATURE,semiconductors,1,semiconductors,310675,17.42401128866176
+FAMILY_ALL_EX_CN_MATURE,biotechnology + semiconductors,2,biotechnology,205,0.011497295611734645
+FAMILY_ALL_EX_CN_MATURE,pharmaceuticals,1,pharmaceuticals,165554,9.284991598561549
+FAMILY_ALL_EX_CN_MATURE,biotechnology + pharmaceuticals,2,biotechnology,70874,3.9749235570052743
+FAMILY_ALL_EX_CN_MATURE,semiconductors + pharmaceuticals,2,semiconductors,60,0.0033650621302637983
+FAMILY_ALL_EX_CN_MATURE,biotechnology + semiconductors + pharmaceuticals,3,biotechnology,12,0.0006730124260527597
+FAMILY_ALL_EX_CN_MATURE,electrical_machinery_energy,1,electrical_machinery_energy,601565,33.738393339869035
+FAMILY_ALL_EX_CN_MATURE,biotechnology + electrical_machinery_energy,2,biotechnology,489,0.02742525636164996
+FAMILY_ALL_EX_CN_MATURE,semiconductors + electrical_machinery_energy,2,semiconductors,32298,1.8114129447210028
+FAMILY_ALL_EX_CN_MATURE,biotechnology + semiconductors + electrical_machinery_energy,3,biotechnology,21,0.0011777717455923294
+FAMILY_ALL_EX_CN_MATURE,pharmaceuticals + electrical_machinery_energy,2,pharmaceuticals,178,0.009983017653115935
+FAMILY_ALL_EX_CN_MATURE,biotechnology + pharmaceuticals + electrical_machinery_energy,3,biotechnology,20,0.0011216873767545994
+FAMILY_ALL_EX_CN_MATURE,semiconductors + pharmaceuticals + electrical_machinery_energy,3,semiconductors,5,0.00028042184418864986
+FAMILY_ALL_EX_CN_MATURE,engines_pumps_turbines,1,engines_pumps_turbines,154326,8.655276305251515
+FAMILY_ALL_EX_CN_MATURE,biotechnology + engines_pumps_turbines,2,biotechnology,128,0.007178799211229436
+FAMILY_ALL_EX_CN_MATURE,semiconductors + engines_pumps_turbines,2,semiconductors,666,0.037352189645928166
+FAMILY_ALL_EX_CN_MATURE,pharmaceuticals + engines_pumps_turbines,2,pharmaceuticals,104,0.005832774359123917
+FAMILY_ALL_EX_CN_MATURE,biotechnology + pharmaceuticals + engines_pumps_turbines,3,biotechnology,8,0.00044867495070183977
+FAMILY_ALL_EX_CN_MATURE,semiconductors + pharmaceuticals + engines_pumps_turbines,3,semiconductors,1,5.608436883772997e-05
+FAMILY_ALL_EX_CN_MATURE,electrical_machinery_energy + engines_pumps_turbines,2,electrical_machinery_energy,12022,0.6742462821671897
+FAMILY_ALL_EX_CN_MATURE,biotechnology + electrical_machinery_energy + engines_pumps_turbines,3,biotechnology,11,0.0006169280572150297
+FAMILY_ALL_EX_CN_MATURE,semiconductors + electrical_machinery_energy + engines_pumps_turbines,3,semiconductors,242,0.013572417258730653
+FAMILY_ALL_EX_CN_MATURE,biotechnology + semiconductors + electrical_machinery_energy + engines_pumps_turbines,4,biotechnology,1,5.608436883772997e-05
+FAMILY_ALL_EX_CN_MATURE,pharmaceuticals + electrical_machinery_energy + engines_pumps_turbines,3,pharmaceuticals,2,0.00011216873767545994
+FAMILY_ALL_EX_CN_MATURE,civil_engineering,1,civil_engineering,299715,16.80932660620024
+FAMILY_ALL_EX_CN_MATURE,biotechnology + civil_engineering,2,biotechnology,209,0.011721633087085565
+FAMILY_ALL_EX_CN_MATURE,semiconductors + civil_engineering,2,semiconductors,310,0.017386154339696293
+FAMILY_ALL_EX_CN_MATURE,pharmaceuticals + civil_engineering,2,pharmaceuticals,22,0.0012338561144300594
+FAMILY_ALL_EX_CN_MATURE,biotechnology + pharmaceuticals + civil_engineering,3,biotechnology,5,0.00028042184418864986
+FAMILY_ALL_EX_CN_MATURE,electrical_machinery_energy + civil_engineering,2,electrical_machinery_energy,11386,0.6385766235863934
+FAMILY_ALL_EX_CN_MATURE,biotechnology + electrical_machinery_energy + civil_engineering,3,biotechnology,3,0.00016825310651318991
+FAMILY_ALL_EX_CN_MATURE,semiconductors + electrical_machinery_energy + civil_engineering,3,semiconductors,333,0.018676094822964083
+FAMILY_ALL_EX_CN_MATURE,pharmaceuticals + electrical_machinery_energy + civil_engineering,3,pharmaceuticals,1,5.608436883772997e-05
+FAMILY_ALL_EX_CN_MATURE,biotechnology + semiconductors + pharmaceuticals + electrical_machinery_energy + civil_engineering,5,biotechnology,1,5.608436883772997e-05
+FAMILY_ALL_EX_CN_MATURE,engines_pumps_turbines + civil_engineering,2,engines_pumps_turbines,6837,0.3834488297435598
+FAMILY_ALL_EX_CN_MATURE,biotechnology + engines_pumps_turbines + civil_engineering,3,biotechnology,2,0.00011216873767545994
+FAMILY_ALL_EX_CN_MATURE,semiconductors + engines_pumps_turbines + civil_engineering,3,semiconductors,7,0.0003925905818641098
+FAMILY_ALL_EX_CN_MATURE,electrical_machinery_energy + engines_pumps_turbines + civil_engineering,3,electrical_machinery_energy,447,0.025069712870465298
+FAMILY_ALL_EX_CN_MATURE,biotechnology + electrical_machinery_energy + engines_pumps_turbines + civil_engineering,4,biotechnology,2,0.00011216873767545994
+FAMILY_ALL_EX_CN_MATURE,semiconductors + electrical_machinery_energy + engines_pumps_turbines + civil_engineering,4,semiconductors,5,0.00028042184418864986
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology,1,biotechnology,107858,6.4306952446195735
+FAMILY_ALL_NON_CN_FIRST_MATURE,semiconductors,1,semiconductors,284086,16.93773748134581
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + semiconductors,2,biotechnology,204,0.012162860704837778
+FAMILY_ALL_NON_CN_FIRST_MATURE,pharmaceuticals,1,pharmaceuticals,157951,9.417333388185451
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + pharmaceuticals,2,biotechnology,66572,3.969146876678728
+FAMILY_ALL_NON_CN_FIRST_MATURE,semiconductors + pharmaceuticals,2,semiconductors,58,0.003458068239610741
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + semiconductors + pharmaceuticals,3,biotechnology,12,0.0007154623944022222
+FAMILY_ALL_NON_CN_FIRST_MATURE,electrical_machinery_energy,1,electrical_machinery_energy,557668,33.24920688012487
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + electrical_machinery_energy,2,biotechnology,475,0.028320386445087962
+FAMILY_ALL_NON_CN_FIRST_MATURE,semiconductors + electrical_machinery_energy,2,semiconductors,31048,1.8511397017833497
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + semiconductors + electrical_machinery_energy,3,biotechnology,21,0.001252059190203889
+FAMILY_ALL_NON_CN_FIRST_MATURE,pharmaceuticals + electrical_machinery_energy,2,pharmaceuticals,174,0.010374204718832223
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + pharmaceuticals + electrical_machinery_energy,3,biotechnology,19,0.0011328154578035185
+FAMILY_ALL_NON_CN_FIRST_MATURE,semiconductors + pharmaceuticals + electrical_machinery_energy,3,semiconductors,5,0.0002981093310009259
+FAMILY_ALL_NON_CN_FIRST_MATURE,engines_pumps_turbines,1,engines_pumps_turbines,148797,8.871554824988955
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + engines_pumps_turbines,2,biotechnology,127,0.007571977007423519
+FAMILY_ALL_NON_CN_FIRST_MATURE,semiconductors + engines_pumps_turbines,2,semiconductors,653,0.038933078628720925
+FAMILY_ALL_NON_CN_FIRST_MATURE,pharmaceuticals + engines_pumps_turbines,2,pharmaceuticals,104,0.006200674084819259
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + pharmaceuticals + engines_pumps_turbines,3,biotechnology,8,0.0004769749296014815
+FAMILY_ALL_NON_CN_FIRST_MATURE,semiconductors + pharmaceuticals + engines_pumps_turbines,3,semiconductors,1,5.9621866200185184e-05
+FAMILY_ALL_NON_CN_FIRST_MATURE,electrical_machinery_energy + engines_pumps_turbines,2,electrical_machinery_energy,11477,0.6842801583795254
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + electrical_machinery_energy + engines_pumps_turbines,3,biotechnology,11,0.000655840528202037
+FAMILY_ALL_NON_CN_FIRST_MATURE,semiconductors + electrical_machinery_energy + engines_pumps_turbines,3,semiconductors,240,0.014309247888044444
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + semiconductors + electrical_machinery_energy + engines_pumps_turbines,4,biotechnology,1,5.9621866200185184e-05
+FAMILY_ALL_NON_CN_FIRST_MATURE,pharmaceuticals + electrical_machinery_energy + engines_pumps_turbines,3,pharmaceuticals,2,0.00011924373240037037
+FAMILY_ALL_NON_CN_FIRST_MATURE,civil_engineering,1,civil_engineering,290577,17.32474301485121
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + civil_engineering,2,biotechnology,196,0.011685885775236297
+FAMILY_ALL_NON_CN_FIRST_MATURE,semiconductors + civil_engineering,2,semiconductors,299,0.01782693799385537
+FAMILY_ALL_NON_CN_FIRST_MATURE,pharmaceuticals + civil_engineering,2,pharmaceuticals,22,0.001311681056404074
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + pharmaceuticals + civil_engineering,3,biotechnology,5,0.0002981093310009259
+FAMILY_ALL_NON_CN_FIRST_MATURE,electrical_machinery_energy + civil_engineering,2,electrical_machinery_energy,11122,0.6631143958784597
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + electrical_machinery_energy + civil_engineering,3,biotechnology,3,0.00017886559860055555
+FAMILY_ALL_NON_CN_FIRST_MATURE,semiconductors + electrical_machinery_energy + civil_engineering,3,semiconductors,329,0.019615593979860926
+FAMILY_ALL_NON_CN_FIRST_MATURE,pharmaceuticals + electrical_machinery_energy + civil_engineering,3,pharmaceuticals,1,5.9621866200185184e-05
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + semiconductors + pharmaceuticals + electrical_machinery_energy + civil_engineering,5,biotechnology,1,5.9621866200185184e-05
+FAMILY_ALL_NON_CN_FIRST_MATURE,engines_pumps_turbines + civil_engineering,2,engines_pumps_turbines,6665,0.3973797382242343
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + engines_pumps_turbines + civil_engineering,3,biotechnology,2,0.00011924373240037037
+FAMILY_ALL_NON_CN_FIRST_MATURE,semiconductors + engines_pumps_turbines + civil_engineering,3,semiconductors,7,0.0004173530634012963
+FAMILY_ALL_NON_CN_FIRST_MATURE,electrical_machinery_energy + engines_pumps_turbines + civil_engineering,3,electrical_machinery_energy,429,0.025577780599879446
+FAMILY_ALL_NON_CN_FIRST_MATURE,biotechnology + electrical_machinery_energy + engines_pumps_turbines + civil_engineering,4,biotechnology,2,0.00011924373240037037
+FAMILY_ALL_NON_CN_FIRST_MATURE,semiconductors + electrical_machinery_energy + engines_pumps_turbines + civil_engineering,4,semiconductors,5,0.0002981093310009259

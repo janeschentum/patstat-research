@@ -1,0 +1,13 @@
+{
+  "url": "https://rest.uniprot.org/uniprotkb/stream",
+  "params": {
+    "query": "(organism_id:9606) AND (reviewed:true)",
+    "format": "tsv",
+    "fields": "accession,sequence,date_created,date_sequence_modified"
+  },
+  "headers": {
+    "X-UniProt-Release": "2026_04",
+    "X-UniProt-Release-Date": "04-November-2026"
+  },
+  "bytes": 12032299
+}

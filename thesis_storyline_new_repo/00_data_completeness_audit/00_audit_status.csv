@@ -1,0 +1,32 @@
+check,status,detail
+PATSTAT release identity,NOT_VERIFIED,Cache signature tag=PROD_release_unspecified_v1; documented cache release=not established; independent reference tag=not supplied. Configured cutoff=2026-09-09; not evidence of database snapshot date.
+Checkpoint inventory,PASS,54 expected field-year checkpoints; 0 missing/invalid/conflicting observations or checkpoints; duplicates reported separately.
+Checkpoint vs loaded memberships,PASS,0 differing year/field/office strata.
+Independent PATSTAT membership counts,NOT_VERIFIED,Run membership_counts.sql and save membership_counts.csv[.gz] in reference directory.
+Independent exact application-field IDs,NOT_VERIFIED,Requires local memberships and independent membership_ids.csv[.gz].
+AIPat range EP,PASS,"0 recorded scores outside [0,1]; no scores modified."
+AIPat range ALL,PASS,"0 recorded scores outside [0,1]; no scores modified."
+AIPat range ALL_EX_CN,PASS,"0 recorded scores outside [0,1]; no scores modified."
+AIPat range ALL_NON_CN_FIRST,PASS,"0 recorded scores outside [0,1]; no scores modified."
+Mature AIPat coverage ALL,INFO,95.53% overall; inspect field/quarter heterogeneity; missingness not assumed random.
+Mature AIPat coverage ALL_EX_CN,WARN,77.11% overall; inspect field/quarter heterogeneity; missingness not assumed random.
+Mature AIPat coverage ALL_NON_CN_FIRST,WARN,81.58% overall; inspect field/quarter heterogeneity; missingness not assumed random.
+Mature AIPat coverage EP,INFO,93.04% overall; inspect field/quarter heterogeneity; missingness not assumed random.
+Representative selection ALL,PASS,"Expected=8,280,895; missing=0; extra=0; wrong representative=0. Earliest qualifying, not true worldwide priority."
+Representative selection EP,PASS,"Expected=340,609; missing=0; extra=0; wrong representative=0. Earliest qualifying, not true worldwide priority."
+Representative selection ALL_EX_CN,PASS,"Expected=1,902,078; missing=0; extra=0; wrong representative=0. Earliest qualifying, not true worldwide priority."
+Representative selection ALL_NON_CN_FIRST,PASS,"Expected=1,779,606; missing=0; extra=0; wrong representative=0. Earliest qualifying, not true worldwide priority."
+Full-family raw export integrity,PASS,Invalid dates=0; duplicate application rows=0; nonpositive IDs=0. Loader retains its original cleaning rules.
+Full-family internal coverage,PASS,0 missing families; 0 missing qualifying application IDs; 0 conflicting metadata. This does not check unobserved non-qualifying applications.
+CN-first definition sensitivity,WARN,"40,614 families change CN-first classification using earliest observed full-export filing. Models retain original qualifying-first definition."
+Non-CN family universe sensitivity,WARN,"18,357 additional families with a non-CN filing in full export; 0 qualifying non-CN families absent. Not a nationality restriction."
+Independent PATSTAT full-family counts,NOT_VERIFIED,Run full_family_counts.sql and export full_family_counts.csv[.gz].
+Independent exact full-family IDs,NOT_VERIFIED,Run full_family_ids.sql and export full_family_ids.csv[.gz] for exact ID verification.
+Applicant footprint coverage ALL,WARN,15.06% with known historical footprint in mature sample; unknown history is not zero. Even full observed linkage is not proof of complete applicant history.
+Applicant footprint coverage ALL_EX_CN,NOT_VERIFIED,0.00% with known historical footprint in mature sample; unknown history is not zero. Even full observed linkage is not proof of complete applicant history.
+Applicant footprint coverage ALL_NON_CN_FIRST,NOT_VERIFIED,0.00% with known historical footprint in mature sample; unknown history is not zero. Even full observed linkage is not proof of complete applicant history.
+Applicant footprint coverage EP,WARN,43.86% with known historical footprint in mature sample; unknown history is not zero. Even full observed linkage is not proof of complete applicant history.
+Origin geography export ALL,NOT_VERIFIED,not_exported; 0 rows; external cohort definitions differ and person-origin coverage is not established by file existence.
+Origin geography export ALL_EX_CN,NOT_VERIFIED,not_exported; 0 rows; external cohort definitions differ and person-origin coverage is not established by file existence.
+Origin geography export EP,NOT_VERIFIED,not_exported; 0 rows; external cohort definitions differ and person-origin coverage is not established by file existence.
+Full-family publication completeness,NOT_VERIFIED,Publication and national-phase delays remain even for exact PATSTAT matches. The configured as-of date is not independently proven to be the actual PATSTAT release date.

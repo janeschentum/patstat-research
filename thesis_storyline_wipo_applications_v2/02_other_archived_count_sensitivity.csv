@@ -1,0 +1,3 @@
+classification,scope,model,beta,p_holm_reported,unit,status,transformed_percent
+OECD2003_H01L,ALL,baseline,0.1555,<0.001,application,historical only; not re-estimated,16.824193606725203
+OECD2003_H01L,ALL,trend_adjusted,0.0843,0.0669,application,historical only; not re-estimated,8.795523142516371

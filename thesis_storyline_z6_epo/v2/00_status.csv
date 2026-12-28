@@ -1,0 +1,7 @@
+stage,detail
+coverage confirmation,All 205 catalogue archives downloaded and verified. Raw publication coverage 1989–2026 confirmed. Nine historical package weeks unidentified. EP coverage anomaly in 2024 requires robustness checks.
+PATSTAT,"72,605/73,022 exact number/kind/date links"
+UniProt,"retrospective reviewed human survivors, creation and current sequence before 2017; reference 20,404; eligible 18,748"
+matching,Exact primary; fragments enabled=False. Install pyahocorasick for sensitivity if needed.
+AF confidence,Skipped: supply v4 TAR or enable DOWNLOAD_AF_ARCHIVE
+PDB,"6,782 eligible accessions mapped to pre-2021 released structures"

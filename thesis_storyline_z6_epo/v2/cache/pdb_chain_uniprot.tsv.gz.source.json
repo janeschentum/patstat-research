@@ -1,0 +1,9 @@
+{
+  "url": "https://ftp.ebi.ac.uk/pub/databases/msd/sifts/flatfiles/tsv/pdb_chain_uniprot.tsv.gz",
+  "params": null,
+  "headers": {
+    "Last-Modified": "Mon, 30 Nov 2026 06:55:34 GMT",
+    "ETag": "\"6020e1-66178e57e68eb\""
+  },
+  "bytes": 6299873
+}

@@ -1,0 +1,7 @@
+scope,model,archived_beta,beta,difference
+ALL,baseline,0.1276,,
+ALL,trend_adjusted,0.0904,,
+ALL,trend_and_post_slope,0.0317,,
+EP,baseline,-0.0323,,
+EP,trend_adjusted,0.0527,,
+EP,trend_and_post_slope,0.4486,,

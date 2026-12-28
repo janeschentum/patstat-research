@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/tmp/ipykernel_274/1026507187.py", line 78, in run
+    result=fn()
+           ^^^^
+  File "/tmp/ipykernel_274/2277137529.py", line 100, in repo_size
+    check(ss.dropna().isin(known).all(),f"Unrecognized size categories: {ss.dropna().unique()[:20]}")
+  File "/tmp/ipykernel_274/1026507187.py", line 86, in check
+    if not cond: raise ValueError(msg)
+                 ^^^^^^^^^^^^^^^^^^^^^
+ValueError: Unrecognized size categories: <StringArray>
+[  'large_11plus_prior_inventors',             'history_incomplete',
+ 'medium_4_to_10_prior_inventors',      'no_observed_prior_history',
+   'small_1_to_3_prior_inventors']
+Length: 5, dtype: string

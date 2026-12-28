@@ -1,0 +1,17 @@
+cohort,proxy,contrast,event,min_scored,status,reason,pooled_DDD_pp,missing_score_lo_pp,missing_score_hi_pp,missing_size_and_score_lo_pp,missing_size_and_score_hi_pp
+prior_EP_2018_2024,complete_and_count_consistent,small_vs_large,AlphaFold short,10,INSUFFICIENT_SUPPORT,At least one of eight pooled cells has fewer than 10 scored families,,,,,
+prior_EP_2018_2024,complete_and_count_consistent,small_vs_large,AlphaFold extended,10,DESCRIPTIVE,,-5.104013464878584,-28.041766363249224,9.572179195639738,-310.22529900244564,308.810436299373
+prior_EP_2018_2024,complete_and_count_consistent,small_medium_vs_large,AlphaFold short,10,DESCRIPTIVE,,-7.4512220581916155,-27.244574206760184,6.638947320563194,-303.7705079188106,301.101845607516
+prior_EP_2018_2024,complete_and_count_consistent,small_medium_vs_large,AlphaFold extended,10,DESCRIPTIVE,,-3.317917902733309,-25.022211522668293,9.506450231711998,-305.86590005378457,303.76302187647906
+prior_EP_2018_2024,saved_labels,small_vs_large,AlphaFold short,10,INSUFFICIENT_SUPPORT,At least one of eight pooled cells has fewer than 10 scored families,,,,,
+prior_EP_2018_2024,saved_labels,small_vs_large,AlphaFold extended,10,DESCRIPTIVE,,-5.104013464878584,-28.041766363249224,9.572179195639738,-310.22529900244564,308.810436299373
+prior_EP_2018_2024,saved_labels,small_medium_vs_large,AlphaFold short,10,DESCRIPTIVE,,-7.4512220581916155,-27.244574206760184,6.638947320563194,-303.7705079188106,301.101845607516
+prior_EP_2018_2024,saved_labels,small_medium_vs_large,AlphaFold extended,10,DESCRIPTIVE,,-3.317917902733309,-25.022211522668293,9.506450231711998,-305.86590005378457,303.76302187647906
+prior_EP_source_mature18,complete_and_count_consistent,small_vs_large,AlphaFold short,10,INSUFFICIENT_SUPPORT,At least one of eight pooled cells has fewer than 10 scored families,,,,,
+prior_EP_source_mature18,complete_and_count_consistent,small_vs_large,AlphaFold extended,10,DESCRIPTIVE,,-5.104013464878584,-28.041766363249224,9.572179195639738,-310.22529900244564,308.810436299373
+prior_EP_source_mature18,complete_and_count_consistent,small_medium_vs_large,AlphaFold short,10,DESCRIPTIVE,,-7.4512220581916155,-27.244574206760184,6.638947320563194,-303.7705079188106,301.101845607516
+prior_EP_source_mature18,complete_and_count_consistent,small_medium_vs_large,AlphaFold extended,10,DESCRIPTIVE,,-3.317917902733309,-25.022211522668293,9.506450231711998,-305.86590005378457,303.76302187647906
+prior_EP_source_mature18,saved_labels,small_vs_large,AlphaFold short,10,INSUFFICIENT_SUPPORT,At least one of eight pooled cells has fewer than 10 scored families,,,,,
+prior_EP_source_mature18,saved_labels,small_vs_large,AlphaFold extended,10,DESCRIPTIVE,,-5.104013464878584,-28.041766363249224,9.572179195639738,-310.22529900244564,308.810436299373
+prior_EP_source_mature18,saved_labels,small_medium_vs_large,AlphaFold short,10,DESCRIPTIVE,,-7.4512220581916155,-27.244574206760184,6.638947320563194,-303.7705079188106,301.101845607516
+prior_EP_source_mature18,saved_labels,small_medium_vs_large,AlphaFold extended,10,DESCRIPTIVE,,-3.317917902733309,-25.022211522668293,9.506450231711998,-305.86590005378457,303.76302187647906

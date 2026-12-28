@@ -1,0 +1,13 @@
+field,cn_first,baseline_scored,weight
+biotechnology,False,84913,0.3905015498100678
+biotechnology,True,132533,0.6094984501899322
+civil_engineering,False,128126,0.11905894684413784
+civil_engineering,True,948030,0.8809410531558621
+electrical_machinery_energy,False,250439,0.18246895086491677
+electrical_machinery_energy,True,1122063,0.8175310491350832
+engines_pumps_turbines,False,70340,0.2495689135201493
+engines_pumps_turbines,True,211506,0.7504310864798507
+pharmaceuticals,False,78440,0.44844638824571936
+pharmaceuticals,True,96475,0.5515536117542806
+semiconductors,False,163864,0.561965218405232
+semiconductors,True,127727,0.438034781594768

@@ -1,0 +1,15 @@
+{
+  "run_id": "cfde9d709b97ef8d2ec8",
+  "stage": "35a",
+  "outputs": [
+    "full_export",
+    "AUDIT_STATUS",
+    "family_size_source_description"
+  ],
+  "sizes": {
+    "full_export": 356705395,
+    "AUDIT_STATUS": 3380,
+    "family_size_source_description": 53
+  },
+  "elapsed_seconds": 76.0
+}

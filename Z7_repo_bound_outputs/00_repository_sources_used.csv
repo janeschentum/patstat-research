@@ -1,0 +1,52 @@
+role,path,bytes,detail
+primary scope-field-quarter panel,/home/jovyan/thesis_storyline_new_repo/01_field_quarter_scopes.csv,91819,"Validated count columns and keys; 2018–2024, cutoff .50"
+archived evidence,/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/04_checkpoint_vs_loaded.csv,119378,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/09_full_family_internal_reconciliation.csv,269,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/10_full_vs_qualifying_first_filing.csv,1094,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/11_full_vs_qualifying_nonCN_family_sets.csv,155,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/08_score_coverage_summary.csv,3144,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_new_repo/01B_priority_assignment_impact.csv,4668,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_new_repo/01C_pairwise_field_overlap.csv,14411,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_remaining_v1/02_scope_coverage.csv,377,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_remaining_v1/02_full_history_reclassification.csv,75,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_remaining_v1/08_release_provenance.csv,262,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_remaining_v1/01_full_export_integrity.csv,66,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_remaining_v1/02_parent_panel_reconciliation.csv,284490,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/16_full_history_china/02_sample_summary.csv,277,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_remaining_v1/03_pretreatment_benchmark_ranking.csv,5002,Copied aggregate; not newly estimated
+office score coverage,/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/07_score_coverage_by_scope_field_office_quarter.csv,1728626,New aggregates from existing office-level panel
+history scope panel,/home/jovyan/thesis_storyline_remaining_v1/02_panel_FULL_NON_CN_FIRST_FIXED.csv,11231,"Existing prior cohort definition, harmonized regression only"
+history scope panel,/home/jovyan/thesis_storyline_remaining_v1/02_panel_FULL_HAS_NON_CN_FIXED.csv,11275,"Existing prior cohort definition, harmonized regression only"
+history scope panel,/home/jovyan/thesis_storyline_remaining_v1/02_panel_FULL_EX_CN_RESELECT.csv,11215,"Existing prior cohort definition, harmonized regression only"
+EP prior representatives,/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_merged_results/03_family_applicant_footprints_EP_OFFLINE_MERGED.csv.gz,6760938,340609 unique families (targeted subset if specified); NOT qualifying application members
+breadth quarterly measure,/home/jovyan/thesis_storyline_remaining_v1/05_size_member_365.csv,151717,"Source names preserve member/fullapp; existing aggregation, new trend; complete-quarter filter"
+breadth quarterly measure,/home/jovyan/thesis_storyline_remaining_v1/05_hhi_member_365.csv,281364,"Source names preserve member/fullapp; existing aggregation, new trend; complete-quarter filter"
+breadth quarterly measure,/home/jovyan/thesis_storyline_remaining_v1/05_size_member_548.csv,151726,"Source names preserve member/fullapp; existing aggregation, new trend; complete-quarter filter"
+breadth quarterly measure,/home/jovyan/thesis_storyline_remaining_v1/05_hhi_member_548.csv,281369,"Source names preserve member/fullapp; existing aggregation, new trend; complete-quarter filter"
+breadth quarterly measure,/home/jovyan/thesis_storyline_remaining_v1/05_size_member_730.csv,151672,"Source names preserve member/fullapp; existing aggregation, new trend; complete-quarter filter"
+breadth quarterly measure,/home/jovyan/thesis_storyline_remaining_v1/05_hhi_member_730.csv,281401,"Source names preserve member/fullapp; existing aggregation, new trend; complete-quarter filter"
+breadth quarterly measure,/home/jovyan/thesis_storyline_remaining_v1/05_size_fullapp_365.csv,152359,"Source names preserve member/fullapp; existing aggregation, new trend; complete-quarter filter"
+breadth quarterly measure,/home/jovyan/thesis_storyline_remaining_v1/05_hhi_fullapp_365.csv,284028,"Source names preserve member/fullapp; existing aggregation, new trend; complete-quarter filter"
+breadth quarterly measure,/home/jovyan/thesis_storyline_remaining_v1/05_size_fullapp_548.csv,152250,"Source names preserve member/fullapp; existing aggregation, new trend; complete-quarter filter"
+breadth quarterly measure,/home/jovyan/thesis_storyline_remaining_v1/05_hhi_fullapp_548.csv,284049,"Source names preserve member/fullapp; existing aggregation, new trend; complete-quarter filter"
+breadth quarterly measure,/home/jovyan/thesis_storyline_remaining_v1/05_size_fullapp_730.csv,151945,"Source names preserve member/fullapp; existing aggregation, new trend; complete-quarter filter"
+breadth quarterly measure,/home/jovyan/thesis_storyline_remaining_v1/05_hhi_fullapp_730.csv,284072,"Source names preserve member/fullapp; existing aggregation, new trend; complete-quarter filter"
+archived evidence,/home/jovyan/thesis_storyline_new_repo/08B_family_equal_office_HHI_entropy_breadth.csv,487500,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_new_repo/08C_geo_robustness_continuous_trends_HAC_FDR.csv,44912,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_new_repo/08E_family_size_office_breadth_quarterly.csv,667267,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_new_repo/08F_family_size_trends_HAC_BH.csv,88091,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_new_repo/08F_family_size_early_recent_family_weighted_levels.csv,217173,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_new_repo/08E_family_size_maturity_and_source_audit.csv,3251,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_remaining_v1/05_family_expansion_trends.csv,252697,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_remaining_v1/05_office_hhi_trends.csv,137264,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_paecter/09_novelty_panel.csv,32444,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_paecter/08_novelty_reference_support.csv,25517,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_paecter/15_confidence_intervals/05_backward_novelty_CI.csv,9819,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_paecter/15_confidence_intervals/11_backward_novelty_ALL_EP_EX_CN_CI.csv,9819,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_paecter/16_english_text_coverage/04_coverage_by_office.csv,20128,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_paecter/16_english_text_coverage/03_coverage_by_scope.csv,1143,Copied aggregate; not newly estimated
+archived evidence,/home/jovyan/thesis_storyline_paecter/12_biotech_continuous_trends_HAC.csv,105956,Copied aggregate; not newly estimated
+prior novelty endpoint comparison,/home/jovyan/thesis_storyline_paecter/09_novelty_panel.csv,32444,Computed paired endpoints only; original reference design retained
+ALL prior representatives,/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_merged_results/03_family_applicant_footprints_ALL_OFFLINE_MERGED.csv.gz,134687514,129352 unique families (targeted subset if specified); NOT qualifying application members
+PaECTER vectors,/home/jovyan/thesis_storyline_paecter/vectors.npy,542396544,"Memory-mapped, never copied"
+Z6 mapped WIPO subset,/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_merged_results/03_family_applicant_footprints_ALL_OFFLINE_MERGED.csv.gz,134687514,10986 target family IDs matched to saved ALL representative field

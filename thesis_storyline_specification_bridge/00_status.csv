@@ -1,0 +1,4 @@
+task,status,detail
+Legacy membership,blocked,No exact legacy export or prefix rules; WIPO-only bridge still runs
+Z0 endpoint,matched,Inspect 04_z0_count_reconciliation.csv before interpreting bridge
+Bridge,partial,"Legacy classification effects require complete exact legacy membership. Sensitivity, not causal attribution."

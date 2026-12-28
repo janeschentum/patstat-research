@@ -1,0 +1,3 @@
+role,path,bytes,mtime_ns
+z6_bundle,/home/jovyan/Z6_validation_bundle.zip,8709193,1796469760986486316
+z6_validation,/home/jovyan/Z6_validation_outputs/00_checks.csv,8746,1796469860037946870

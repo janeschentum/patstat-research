@@ -1,0 +1,4 @@
+task,status,detail
+WIPO family counts,reused,/home/jovyan/thesis_storyline_new_repo/01_field_quarter_scopes.csv
+WIPO family breadth,reused,/home/jovyan/thesis_storyline_new_repo/08E_family_size_office_breadth_quarterly.csv
+WIPO claims/citations,disabled,Enable optional TIP quality extraction when ready. Z4 may already contain an alternative WIPO citation specification.

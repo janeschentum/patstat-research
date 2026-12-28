@@ -1,0 +1,7 @@
+task,status,detail
+WIPO application counts,computed,Unique application IDs; no DOCDB representative selection.
+Z1 application count reconciliation,matched,Compare month-by-month counts before interpreting differences.
+Legacy membership,blocked,No exact legacy export or prefix rules; WIPO application counts remain available
+OECD/H01L application counts,archive_only,Exact memberships not supplied; no claim of isolated classification effect.
+WIPO family breadth,reused,/home/jovyan/thesis_storyline_new_repo/08E_family_size_office_breadth_quarterly.csv
+WIPO claims/citations,disabled,Enable optional TIP quality extraction when ready. Z4 may already contain an alternative WIPO citation specification.

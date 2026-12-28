@@ -1,0 +1,69 @@
+{
+  "query_count": 0,
+  "source": "previously completed local 54 PATSTAT membership checkpoints + exported original AIPat scores",
+  "original_source_tag": "PROD_release_unspecified_v1",
+  "output_directory": "/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography",
+  "ai_score_threshold": 0.5,
+  "maturity_last_quarter": "2024Q4",
+  "scopes": {
+    "EP": "all qualifying families with an EP application; earliest EP qualifying representative",
+    "ALL": "earliest qualifying application at any filing authority per family",
+    "ALL_EX_CN": "drop CN authority applications then reselect first qualifying non-CN representative",
+    "ALL_NON_CN_FIRST": "sensitivity only: drop entire families with original ALL representative from CN"
+  },
+  "cohort_quarter": "earliest qualifying filing IN EACH SCOPE (not necessarily worldwide family first)",
+  "six_field_panel_sensitivity": "equal-weight biotech-minus-other-five quarter gap, equivalent to balanced field + quarter FE",
+  "treatment_field": "biotechnology",
+  "comparison_field": "semiconductors",
+  "event": "AlphaFold 2021-07-22",
+  "transition_quarter_omitted": "2021Q3",
+  "extended_post_window": "2021Q4\u20132024Q4",
+  "short_post_window": "2021Q4\u20132022Q3",
+  "placebo_start_quarters": [
+    "2019Q1",
+    "2019Q3",
+    "2020Q1",
+    "2020Q3"
+  ],
+  "outcome": "percentage of scored representative applications with original AIPat probability >= 0.50",
+  "se_method": "quarterly field-gap OLS with Newey-West HAC lag <=4, normal-approximate confidence intervals",
+  "geography_variable": "application filing authority (appln_auth), not applicant country",
+  "geography_followup_days": 730,
+  "geography_last_eligible_birth_date": "2024-09-09",
+  "geography_universe": "WIPO selected six fields with filing dates 2018-01-01 through 2026-09-09",
+  "limitations": [
+    "Not a causal exposure/adoption DiD",
+    "Potential field-specific differential pre-trends and spillovers",
+    "Nested scopes; estimates are correlated",
+    "Non-CN replacement representatives may lack cached AIPat scores",
+    "English abstracts/selective scoring may be nonrandom",
+    "Last mature quarter is only an 18-month filing-lag proxy",
+    "Quarter based on scope-specific first filing, unlike original global-family-first dating for EP",
+    "Authority dispersion is not applicant nationality and excludes out-of-window/out-of-field family filings",
+    "No historical applicant-size classification available after Section 9 quota error"
+  ],
+  "offline_robustness": {
+    "score_coverage_by_field_quarter": true,
+    "pre_post_and_replacement_coverage": true,
+    "worst_case_missing_score_bounds": true,
+    "all_non_cn_first_and_common_scored_family": true,
+    "binned_pre_leads_event_time": true,
+    "alternative_pre_post_windows": true,
+    "thresholds": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "continuous_score_sensitivity": true,
+    "cn_first_scored_preperiod_fixed_mix": true,
+    "caveats": [
+      "Scores may be missing not at random",
+      "Worst-case bounds are not confidence intervals",
+      "Binned event-time uses HAC(4) on quarterly field gaps",
+      "Common-scored-family estimates condition on nonrandom observed scores",
+      "CN as filing authority, not applicant country",
+      "Correlated nested authority scopes"
+    ],
+    "robustness_report": "42_offline_robustness_audit.md"
+  }
+}

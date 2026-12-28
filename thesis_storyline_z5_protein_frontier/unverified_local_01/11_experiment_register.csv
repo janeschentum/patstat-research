@@ -1,0 +1,7 @@
+experiment,question,sample,time,model,outputs
+Z5-A,Code-only population counts,"ALL, high vs lower",2018–2020 vs 2022–2024,calendar HAC log gap; PPML point estimate,04_quarterly_panel.csv; 05_event_models.csv
+Z5-B,Hybrid / broad exposure and geography,four scopes,same and alternate event windows,calendar HAC gap; Holm,05_event_models.csv
+Z5-C,AI-related diffusion,scored; all four scopes,quarterly; thresholds .30/.50/.70,share gaps; bounds; coverage,04_quarterly_panel.csv
+Z5-D,Semantic convergence / novelty,"sampled English text, all statuses","2020–2024; fixed 2018–19, alt 2018–20, rolling 3y",weighted cosine; calendar HAC trend,07_novelty_panel.csv; 07_convergence.csv; 09_semantic_trend_contrasts.csv
+Z5-E,Historical semantic concentration,"sampled English text, all statuses",fixed pre-2020 clusters,"weighted HHI, top cluster share, outside support",08_cluster_panel.csv
+Z5-F,Protein identity feasibility,optional validated matches,fixed cohort,candidate audit / protein-year panel,10_uniprot_candidates.csv; 10_protein_year_panel.csv

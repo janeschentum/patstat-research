@@ -1,0 +1,9 @@
+scope,test,effect_lower_pp,effect_upper_pp,zero_in_bounds,note
+EP,short,-4.939250975210774,4.816208285365738,True,worst-case missing score; NOT confidence interval
+EP,extended,-5.151916264495876,5.433442187472481,True,worst-case missing score; NOT confidence interval
+ALL,short,-8.093231349967514,7.373154398614032,True,worst-case missing score; NOT confidence interval
+ALL,extended,-10.925660678913154,7.164824291038364,True,worst-case missing score; NOT confidence interval
+ALL_EX_CN,short,-29.243863100161292,29.098350078553416,True,worst-case missing score; NOT confidence interval
+ALL_EX_CN,extended,-36.21278528878239,31.38819632589253,True,worst-case missing score; NOT confidence interval
+ALL_NON_CN_FIRST,short,-17.450763691677395,16.503304895608668,True,worst-case missing score; NOT confidence interval
+ALL_NON_CN_FIRST,extended,-25.513587004235966,17.97921382455576,True,worst-case missing score; NOT confidence interval

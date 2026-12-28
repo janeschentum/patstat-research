@@ -1,0 +1,35 @@
+{
+  "source_mode": "new_membership_checkpoints",
+  "source_tag": "PROD_release_unspecified_v1",
+  "model": "mpi-inno-comp/paecter",
+  "revision": "8fee86cd06a47589b0e57428c48d03261fdcc0cc",
+  "requested_unique_apps": 136474,
+  "usable_text_apps": 136474,
+  "unique_vectors": 132421,
+  "validated_vectors": 132421,
+  "unresolved_text_apps": 0,
+  "abstract_only_apps": 14,
+  "confirmed_no_english_abstract_apps": 0,
+  "title_lookup_unresolved": 0,
+  "allow_partial_text": false,
+  "allow_abstract_only": true,
+  "independent_patstat_completeness": "not established by this extension",
+  "novelty_reference": "prior filing cohorts, not publication-verified prior art",
+  "reference_years": 3,
+  "reference_per_year_cap": 1000,
+  "k": 10,
+  "scopes": [
+    "ALL",
+    "EP",
+    "ALL_EX_CN",
+    "ALL_NON_CN_FIRST"
+  ],
+  "cutoffs": [
+    0.3,
+    0.5,
+    0.7
+  ],
+  "last_mature_quarter": "2024Q4",
+  "citation_validation": "not performed",
+  "training_temporal_leakage": "possible through 2022"
+}

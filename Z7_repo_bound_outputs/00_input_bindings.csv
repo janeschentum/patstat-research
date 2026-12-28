@@ -1,0 +1,20 @@
+role,path,required_columns
+applications,,"appln_id, docdb_family_id, field, filing_date, office"
+full_history,,"appln_id, docdb_family_id, filing_date, office"
+scores,,"appln_id, score"
+quarterly,,"field, n_families, n_positive, n_scored, quarter, scope"
+applicant_footprint,,"appln_id, prior_inventors"
+person_links,,"applicant_id, appln_id, filing_date, inventor_id"
+semantic_quarterly,,"centroid_distance, convergence, field, n, quarter, scope"
+semantic_index,,"appln_id, docdb_family_id, field, filing_date, scope, score, vector_row"
+embeddings,,
+classifier,,"alt_score, appln_id"
+oecd_monthly,,"count, definition, group, month, scope"
+z6_bundle,/home/jovyan/Z6_validation_bundle.zip,
+z6_validation,/home/jovyan/Z6_validation_outputs/00_checks.csv,
+source_metadata,,
+archive_expected,,
+historical_uniprot,,"accession, sequence_sha256"
+historical_pdb,,"accession, pdb_pre2021"
+fragment_pairs,,"accession, docdb_family_id, year"
+raw_listing_sizes,,"aa_count, auth, publication_date"

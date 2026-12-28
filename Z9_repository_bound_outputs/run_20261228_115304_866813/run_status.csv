@@ -1,0 +1,10 @@
+stage,status,detail
+Z7_archive,RECOVERED,"38 archived files, not newly estimated"
+aggregate_reconciliation,PASSED,Exact match in Z7 variants: ['primary']
+aggregate_AI_trends,RAN,"28 complete quarters; direct paired HAC(4), annual pp and missing-score bounds"
+history_variant_trends,RAN,All complete archived quarterly variants; not new family reconstruction
+canonical_representatives,BLOCKED,0 unambiguous documented canonical candidate(s); see prior_source_bindings.csv and row_input_candidates.csv. Set CANONICAL_REPS if needed.
+PatentBERT_inference_and_comparison,BLOCKED,Need exact row-level representative population
+alternative_priority_and_fixed_reps,NOT_REESTIMATED,Requires unprioritized application-WIPO memberships and original scope anchors; see recovered prior manifests. Existing history variants archived/retested in sections 1–3.
+nonAI_semantic_reference_and_publication_availability,NOT_REESTIMATED,"Needs non-AI PaECTER embeddings from same encoder, and verified first publication dates; existing repeated draws and common-reference results recovered."
+additional_protein_listing_checks,NOT_REESTIMATED,"Needs sequence-verified family–protein pairs and actual listing sizes; prior tail, trimming, confidence and ST26 checks recovered."

@@ -1,0 +1,7 @@
+{
+  "model": "mpi-inno-comp/paecter",
+  "revision": "8fee86cd06a47589b0e57428c48d03261fdcc0cc",
+  "pooling": "model-native",
+  "max_length": 512,
+  "device": "cpu"
+}

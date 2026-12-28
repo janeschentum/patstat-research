@@ -1,0 +1,4 @@
+followup_days,status,last_fully_mature_quarter,first_filing_quarters,included_families,retained_families_with_nonCN_office,cn_only_family_share,observed_distinct_family_office_pairs,definition
+365,ok,2024Q4,28,7426370,1792184,0.7586729451939508,9369314,"first qualifying family WIPO filing, with whole-quarter follow-up"
+548,ok,2024Q4,28,7426370,1794743,0.7583283623089073,9441611,"first qualifying family WIPO filing, with whole-quarter follow-up"
+730,ok,2024Q2,26,6883265,1675855,0.756531965571571,8836444,"first qualifying family WIPO filing, with whole-quarter follow-up"

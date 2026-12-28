@@ -1,0 +1,33 @@
+{
+  "mode": "NO PATSTAT QUERIES / NO BIGQUERY CONNECTION",
+  "original_output_dir": "/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints",
+  "offline_output_dir": "/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_no_queries",
+  "original_membership_checkpoints_validated": 54,
+  "score_csv": "/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/03_fresh_original_AIPat_scores.csv",
+  "patstat_source_tag": "PROD_release_unspecified_v1",
+  "filing_date_min": "2018-01-01",
+  "filing_date_max": "2026-09-09",
+  "last_complete_quarter": "2024Q4",
+  "maturity_months": 18,
+  "ai_positive_threshold": 0.5,
+  "minimum_scored_per_quarter_to_display": 10,
+  "history_checkpoint_files_seen_unverified": 1997,
+  "historical_inventor_size_analysis_performed": false,
+  "reason": "Source notebook was interrupted in Section 9 by 403 BigQuery rolling slot quota; absence of history cannot be interpreted as zero.",
+  "cautions": [
+    "Filing date-based 18 month maturity proxy is not verified publication completeness",
+    "EP and ALL use potentially different representatives for the same family",
+    "Six-field WIPO IPC concordance (not OECD specialized subgroup)",
+    "This is descriptive data, not a causal or DiD analysis"
+  ],
+  "records": {
+    "ALL": {
+      "families": 8280895,
+      "scored": 7811082
+    },
+    "EP": {
+      "families": 340609,
+      "scored": 315702
+    }
+  }
+}

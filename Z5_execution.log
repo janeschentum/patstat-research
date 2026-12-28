@@ -1,0 +1,149 @@
+nohup: ignoring input
+[NbConvertApp] Converting notebook Z5_ALPHAFOLD_PROTEIN_EXPOSURE_KNOWLEDGE_FRONTIER_v2.ipynb to notebook
+[NbConvertApp] Writing 4999292 bytes to Z5_EXECUTED.ipynb
+python3.12/site-packages/jupyter_core/utils/__init__.py", line 154, in wrapped
+    asyncio.get_running_loop()
+RuntimeError: no running event loop
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/conda/bin/jupyter-nbconvert", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/jupyter_core/application.py", line 284, in launch_instance
+    super().launch_instance(argv=argv, **kwargs)
+  File "/opt/conda/lib/python3.12/site-packages/traitlets/config/application.py", line 1075, in launch_instance
+    app.start()
+  File "/opt/conda/lib/python3.12/site-packages/nbconvert/nbconvertapp.py", line 420, in start
+    self.convert_notebooks()
+  File "/opt/conda/lib/python3.12/site-packages/nbconvert/nbconvertapp.py", line 597, in convert_notebooks
+    self.convert_single_notebook(notebook_filename)
+  File "/opt/conda/lib/python3.12/site-packages/nbconvert/nbconvertapp.py", line 563, in convert_single_notebook
+    output, resources = self.export_single_notebook(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/nbconvert/nbconvertapp.py", line 487, in export_single_notebook
+    output, resources = self.exporter.from_filename(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/nbconvert/exporters/exporter.py", line 201, in from_filename
+    return self.from_file(f, resources=resources, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/nbconvert/exporters/exporter.py", line 220, in from_file
+    return self.from_notebook_node(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/nbconvert/exporters/notebook.py", line 36, in from_notebook_node
+    nb_copy, resources = super().from_notebook_node(nb, resources, **kw)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/nbconvert/exporters/exporter.py", line 154, in from_notebook_node
+    nb_copy, resources = self._preprocess(nb_copy, resources)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/nbconvert/exporters/exporter.py", line 353, in _preprocess
+    nbc, resc = preprocessor(nbc, resc)
+                ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/nbconvert/preprocessors/base.py", line 48, in __call__
+    return self.preprocess(nb, resources)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/nbconvert/preprocessors/execute.py", line 103, in preprocess
+    self.preprocess_cell(cell, resources, index)
+  File "/opt/conda/lib/python3.12/site-packages/nbconvert/preprocessors/execute.py", line 124, in preprocess_cell
+    cell = self.execute_cell(cell, index, store_history=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/jupyter_core/utils/__init__.py", line 158, in wrapped
+    return loop.run_until_complete(inner)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/site-packages/nbclient/client.py", line 1062, in async_execute_cell
+    await self._check_raise_for_error(cell, cell_index, exec_reply)
+  File "/opt/conda/lib/python3.12/site-packages/nbclient/client.py", line 918, in _check_raise_for_error
+    raise CellExecutionError.from_cell_and_msg(cell, exec_reply_content)
+nbclient.exceptions.CellExecutionError: An error occurred while executing the following cell:
+------------------
+from functools import lru_cache
+@lru_cache(maxsize=1)
+def tip_client():
+    if not RUN_TIP: raise RuntimeError('Live TIP disabled and required Z5 query cache missing.')
+    from epo.tipdata.patstat import PatstatClient
+    return PatstatClient(env='PROD')
+def sql_df(sql):
+    from sqlalchemy import text
+    db=tip_client().orm()
+    try:
+        r=db.execute(text(sql)); return pd.DataFrame(r.fetchall(),columns=list(r.keys()))
+    finally: db.close()
+def parent_block(year,w):
+    params={'query_version':'TLS201_TLS230_membership_v1','year':year,'wipo_code':w,'start':START.isoformat(),'end':PARENT_END.isoformat()}
+    s=digest({'cache_schema':'footprint_checkpoint_v1','source':SOURCE_TAG,'stage':'membership_year_wipo','unit':f'{year}_field_{w}','inputs':params})
+    return CACHE/'membership_year_wipo'/(s+'.pkl.gz'),s
+blocks=[(y,w,b,*parent_block(y,w)) for y in range(START.year,LAST_Q.year+1) for w,b in zip(CODES,BITS)]
+parent_available=USE_PARENT_CHECKPOINTS and all(p.is_file() for y,w,b,p,s in blocks)
+if parent_available and not RELEASE_MATCH and not ALLOW_UNVERIFIED_PARENT:
+    print('Parent release not verified; using live membership instead.')
+    parent_available=False
+mode=('signed_parent' if RELEASE_MATCH else 'signed_parent_unverified') if parent_available else 'live_patstat'
+fingerprint={'schema':'z5_v2','release':QUERY_RELEASE,'release_documented':QUERY_RELEASE_DOCUMENTED,'declared_release_match':RELEASE_MATCH,'source_tag':SOURCE_TAG,'mode':mode,'start':str(START),'last':str(LAST_Q),'source_files':[[str(p),p.stat().st_size,p.stat().st_mtime_ns] for y,w,b,p,s in blocks] if parent_available else [],'original_release':ORIGINAL_RELEASE,'allow_unverified':ALLOW_UNVERIFIED_PARENT}
+con=sqlite3.connect(OUT/'population.sqlite',timeout=60)
+con.execute('PRAGMA journal_mode=WAL');con.execute('PRAGMA temp_store=FILE');con.execute('PRAGMA cache_size=-64000')
+with con:
+    con.execute('CREATE TABLE IF NOT EXISTS meta(k TEXT PRIMARY KEY,v TEXT)')
+    old=con.execute("SELECT v FROM meta WHERE k='fingerprint'").fetchone()
+    if old and old[0]!=digest(fingerprint): raise ValueError('Population source changed; choose fresh OUT.')
+    con.execute("INSERT OR IGNORE INTO meta VALUES ('fingerprint',?)",(digest(fingerprint),))
+    con.execute('CREATE TABLE IF NOT EXISTS member(id INTEGER PRIMARY KEY,fam INTEGER NOT NULL,d TEXT NOT NULL,auth TEXT NOT NULL,bits INTEGER NOT NULL)')
+    con.execute("CREATE TRIGGER IF NOT EXISTS member_conflict BEFORE UPDATE ON member WHEN old.fam<>new.fam OR old.d<>new.d OR old.auth<>new.auth BEGIN SELECT RAISE(ABORT,'Conflicting application metadata'); END")
+def done(key): return con.execute('SELECT 1 FROM meta WHERE k=?',(key,)).fetchone() is not None
+def mark(key): con.execute('INSERT OR REPLACE INTO meta VALUES (?,?)',(key,'done'))
+cols=['appln_id','docdb_family_id','appln_filing_date','appln_auth']
+for y,w,b,p,s in blocks:
+    key=f'member:{y}:{w}'
+    if done(key): continue
+    if parent_available:
+        obj=pd.read_pickle(p,compression='gzip') # trusted self-generated checkpoints only
+        assert obj['signature']==s and set(cols).issubset(obj['frame'].columns)
+        z=obj['frame'][cols].copy(); del obj
+    else:
+        end=min(pd.Timestamp(f'{y+1}-01-01'),LAST_Q.end_time.normalize()+pd.Timedelta(days=1))
+        z=sql_df(f"SELECT DISTINCT a.appln_id,a.docdb_family_id,a.appln_filing_date,a.appln_auth FROM tls201_appln a JOIN tls230_appln_techn_field t ON a.appln_id=t.appln_id WHERE t.techn_field_nr={w} AND a.appln_filing_date>='{y}-01-01' AND a.appln_filing_date<'{end:%Y-%m-%d}'")
+    z=z[cols].copy(); z.appln_filing_date=pd.to_datetime(z.appln_filing_date,errors='coerce')
+    for c in cols[:2]: z[c]=pd.to_numeric(z[c],errors='raise').astype('int64')
+    z=z.loc[z.appln_id.gt(0)&z.docdb_family_id.gt(0)&z.appln_filing_date.ge(START)&z.appln_filing_date.lt(LAST_Q.end_time+pd.Timedelta(nanoseconds=1))].copy()
+    z.appln_filing_date=z.appln_filing_date.dt.strftime('%Y-%m-%d'); z.appln_auth=z.appln_auth.astype('string').str.upper().str.strip().fillna('UNKNOWN').replace('','UNKNOWN'); z['bits']=b
+    with con:
+        con.executemany('INSERT INTO member VALUES (?,?,?,?,?) ON CONFLICT(id) DO UPDATE SET fam=excluded.fam,d=excluded.d,auth=excluded.auth,bits=member.bits|excluded.bits',z.itertuples(index=False,name=None)); mark(key)
+    print('Membership',y,w,len(z),flush=True); del z; gc.collect()
+with con: con.execute('CREATE INDEX IF NOT EXISTS member_fam ON member(fam,d,id)')
+parts=[]
+for scope,where in [('ALL','1=1'),('EP',"auth='EP'"),('ALL_EX_CN',"auth<>'CN'"),('ALL_NON_CN_FIRST','1=1')]:
+    key='rep:'+scope
+    if not done(key):
+        suffix="AND auth<>'CN'" if scope=='ALL_NON_CN_FIRST' else ''
+        with con:
+            con.execute(f"CREATE TABLE rep_{scope} AS SELECT fam,id,d,auth FROM (SELECT *,ROW_NUMBER() OVER(PARTITION BY fam ORDER BY d,id) rn FROM member WHERE {where}) WHERE rn=1 AND (bits&1)<>0 {suffix}")
+            con.execute(f'CREATE UNIQUE INDEX idx_{scope} ON rep_{scope}(fam)'); mark(key)
+    a=pd.read_sql_query(f'SELECT fam docdb_family_id,id appln_id,d appln_filing_date,auth appln_auth FROM rep_{scope}',con); a['scope']=scope; parts.append(a)
+pop=pd.concat(parts,ignore_index=True); del parts
+pop.appln_filing_date=pd.to_datetime(pop.appln_filing_date); pop['quarter']=pop.appln_filing_date.dt.to_period('Q');pop['year']=pop.appln_filing_date.dt.year
+assert not pop.duplicated(['scope','docdb_family_id']).any() and len(pop)>0
+save(pop,'01_biotech_representatives.csv.gz');save(pop.groupby(['scope','quarter','appln_auth']).size().rename('n_families').reset_index(),'01_population_audit.csv')
+(OUT/'01_provenance.json').write_text(json.dumps(fingerprint,indent=2)); record('population','complete',pop.groupby('scope').size().to_dict()); con.close()
+------------------
+
+----- stdout -----
+Parent release not verified; using live membership instead.
+------------------
+
+[31m---------------------------------------------------------------------------[39m
+[31mFileNotFoundError[39m                         Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[2][39m[32m, line 66[39m
+[32m     64[39m pop.appln_filing_date=pd.to_datetime(pop.appln_filing_date); pop[[33m'[39m[33mquarter[39m[33m'[39m]=pop.appln_filing_date.dt.to_period([33m'[39m[33mQ[39m[33m'[39m);pop[[33m'[39m[33myear[39m[33m'[39m]=pop.appln_filing_date.dt.year
+[32m     65[39m [38;5;28;01massert[39;00m [38;5;129;01mnot[39;00m pop.duplicated([[33m'[39m[33mscope[39m[33m'[39m,[33m'[39m[33mdocdb_family_id[39m[33m'[39m]).any() [38;5;129;01mand[39;00m [38;5;28mlen[39m(pop)>[32m0[39m
+[32m---> [39m[32m66[39m save(pop,[33m'[39m[33m01_biotech_representatives.csv.gz[39m[33m'[39m);save(pop.groupby([[33m'[39m[33mscope[39m[33m'[39m,[33m'[39m[33mquarter[39m[33m'[39m,[33m'[39m[33mappln_auth[39m[33m'[39m]).size().rename([33m'[39m[33mn_families[39m[33m'[39m).reset_index(),[33m'[39m[33m01_population_audit.csv[39m[33m'[39m)
+[32m     67[39m (OUT/[33m'[39m[33m01_provenance.json[39m[33m'[39m).write_text(json.dumps(fingerprint,indent=[32m2[39m)); record([33m'[39m[33mpopulation[39m[33m'[39m,[33m'[39m[33mcomplete[39m[33m'[39m,pop.groupby([33m'[39m[33mscope[39m[33m'[39m).size().to_dict()); con.close()
+
+[36mCell[39m[36m [39m[32mIn[1][39m[32m, line 52[39m, in [36msave[39m[34m(d, name)[39m
+[32m     51[39m [38;5;28;01mdef[39;00m[38;5;250m [39m[34msave[39m(d,name):
+[32m---> [39m[32m52[39m     p=OUT/name; tmp=p.with_name(p.name+[33m'[39m[33m.tmp[39m[33m'[39m); d.to_csv(tmp,index=[38;5;28;01mFalse[39;00m,compression=[33m'[39m[33mgzip[39m[33m'[39m [38;5;28;01mif[39;00m p.suffix==[33m'[39m[33m.gz[39m[33m'[39m [38;5;28;01melse[39;00m [38;5;28;01mNone[39;00m); [43mos[49m[43m.[49m[43mreplace[49m[43m([49m[43mtmp[49m[43m,[49m[43mp[49m[43m)[49m; [38;5;28;01mreturn[39;00m p
+
+[31mFileNotFoundError[39m: [Errno 2] No such file or directory: '/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/01_biotech_representatives.csv.gz.tmp' -> '/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/01_biotech_representatives.csv.gz'
+

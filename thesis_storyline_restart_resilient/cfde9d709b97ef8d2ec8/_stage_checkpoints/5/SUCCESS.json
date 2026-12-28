@@ -1,0 +1,15 @@
+{
+  "run_id": "cfde9d709b97ef8d2ec8",
+  "stage": "5",
+  "outputs": [
+    "family",
+    "SOURCE_MODE",
+    "SCOPE_ORDER"
+  ],
+  "sizes": {
+    "family": 935143770,
+    "SOURCE_MODE": 41,
+    "SCOPE_ORDER": 58
+  },
+  "elapsed_seconds": 52.53
+}

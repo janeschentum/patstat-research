@@ -1,0 +1,3 @@
+identity_kind,event,status,pooled_DDD_pp,missing_score_lo_pp,missing_score_hi_pp,missing_identity_and_score_lo_pp,missing_identity_and_score_hi_pp
+psn_id,AlphaFold short,DESCRIPTIVE,-0.9145753149793416,-19.046421744987754,15.176386600063818,-19.046421744987754,15.176386600063818
+psn_id,AlphaFold extended,DESCRIPTIVE,0.3761266247314934,-18.188940681709372,17.11677820281876,-18.188940681709372,17.11677820281876

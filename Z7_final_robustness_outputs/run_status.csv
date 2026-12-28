@@ -1,0 +1,8 @@
+stage,status,detail
+family_and_ai_panel,BLOCKED,Configure canonical_reps or complete unprioritized memberships
+paired_field_trends_and_missing_bounds,BLOCKED,No reconciled panel
+breadth_HHI,BLOCKED,Need reconciled ALL anchors
+new_patentbert_training,NOT_REQUESTED,Prefer verified authors' fitted checkpoint
+bert_sampling,BLOCKED,Need reconciled canonical representative population
+semantic_robustness,BLOCKED,Need reconciled representative population
+protein_robustness,BLOCKED,Need Z6 sequence-verified family–protein pairs (with actual listing sizes if available)

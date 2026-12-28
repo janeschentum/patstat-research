@@ -1,0 +1,576 @@
+path,size_MB,columns
+/home/jovyan/Z00_DOCDB_COUNTS_WITH_EVENT_TESTS.ipynb,4.89,
+/home/jovyan/REPO_TEXT_SOURCE_DIAGNOSTICS.csv,0.03,"path, size_mb, text_columns, all_columns, potential_text_source"
+/home/jovyan/PATENT_OFFLINE_DID_PLACEBOS_PANEL_GEOGRAPHY.ipynb,0.95,
+/home/jovyan/PATENT_OFFLINE_DID_PLACEBOS_PANEL_GEOGRAPHY_ROBUSTNESS.ipynb,1.58,
+/home/jovyan/AI_PATENTING_THESIS_FULL_HISTORY_CHINA.ipynb,0.93,
+/home/jovyan/Z7_thesis_corrections_and_harmonized_validation.ipynb,0.16,
+/home/jovyan/Z0_WIPO_APPLICATION_COUNTS_FIRST.ipynb,0.28,
+/home/jovyan/patstat_matched_ai_scores.csv,230.58,"appln_id, ai_score"
+/home/jovyan/Z7_v2_repository_bound_corrections.ipynb,0.25,
+/home/jovyan/Z5_EXECUTED.ipynb,5.0,
+/home/jovyan/Z6_01_validation.ipynb,0.4,
+/home/jovyan/Z7_v3_EP_applicant_size_repair.ipynb,0.25,
+/home/jovyan/AI_PATENTING_THESIS_STORYLINE_WITH_GEO_ROBUSTNESS.ipynb,1.45,
+/home/jovyan/Z8_EP_applicant_portfolio_reconstruction.ipynb,0.35,
+/home/jovyan/Z5_ALPHAFOLD_PROTEIN_EXPOSURE_KNOWLEDGE_FRONTIER_v2.ipynb,0.73,
+/home/jovyan/Z3b_PAECTER_LOW_MEMORY_English_Coverage.ipynb,6.49,
+/home/jovyan/AI_PATENTING_THESIS_WITH_COMPLETENESS_AUDIT.ipynb,2.0,
+/home/jovyan/AI_PATENTING_THESIS_RESTART_RESILIENT.ipynb,0.29,
+/home/jovyan/Z9_Final_Robustness_PatentBERT.ipynb,0.67,
+/home/jovyan/NEW_REPO_MERGE_AND_ANALYZE_OFFLINE.ipynb,0.32,
+/home/jovyan/TIP_file_inventory.csv,0.1,"path, size_MB, columns"
+/home/jovyan/AI_PATENTING_THESIS_STORYLINE_WITH_FAMILY_SIZE.ipynb,1.94,
+/home/jovyan/Z4_THESIS_REMAINING_ANALYSES.ipynb,0.19,
+/home/jovyan/Z1_SPECIFICATION_DECOMPOSITION.ipynb,0.21,
+/home/jovyan/Z6_ALPHAFOLD_EPO_SEQUENCE_LISTINGS.ipynb,0.07,
+/home/jovyan/Z3_PAECTER_LOW_MEMORY.ipynb,6.37,
+/home/jovyan/5_ALL_authority_applicant_footprint_STANDALONE_RESUMABLE_FASTER.ipynb,0.15,
+/home/jovyan/AI_PATENTING_THESIS_STORYLINE_WITH_TRANSLATION.ipynb,0.23,
+/home/jovyan/Z9_Final_Robustness_Repository_Bound.ipynb,0.07,
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v2/00_status.csv,0.0,"stage, detail"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v2/00_file_integrity.csv,0.0,"tag, path, expected_bytes, actual_bytes, expected_md5, actual_md5, verified"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v2/01_fasta_parse_audit.csv,0.0,"tag, records, unparsed, empty, unparsed_examples"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v3/02_publication_match_coverage.csv,0.0,"auth, size, sum, mean"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v3/01_claims_not_in_all_audit.csv,0.0,"tag, n_missing"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v3/00_status.csv,0.0,"stage, detail"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v3/06_protein_year_descriptives.csv,0.03,"year, n_proteins, n_families, n_pairs, n_claim_pairs, claim_share, first_observed_proteins, first_observed_share, established_pair_share, hhi, scope, method, window"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v3/03_sequence_year_panel.csv,0.04,"year, n_families_all, n_families_claim, n_sequences_all, n_pairs_all, n_pairs_claim, n_pairs_both, n_claim_only, claim_share, sequences_per_family, scope, window, document"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v3/02_match_methods.csv,0.0,"auth, match_method, n_publication_keys"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v3/11_experiment_register.csv,0.0,"experiment, question, output_prefix, design"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v3/00_file_integrity.csv,0.0,"tag, path, expected_bytes, actual_bytes, expected_md5, actual_md5, verified"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v3/01_fasta_parse_audit.csv,0.0,"tag, records, unparsed, empty, unparsed_examples"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v3/05_match_methods.csv,0.0,"method, n"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v3/01_raw_by_office.csv,0.0,"tag, auth, n_records, n_unique_sequences, n_publications"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v3/02_ambiguous_publications.csv,0.0,"auth, nr, kind"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v3/05_matching_coverage.csv,0.0,"tag, auth, unique_sequences, exact, exact_or_fragment"
+/home/jovyan/thesis_storyline_z6_patseq/release_202649_v3/02_linked_source_year_coverage.csv,0.03,"tag, auth, year, pubyear, n_publications, n_families, n_sequences"
+/home/jovyan/thesis_storyline_remaining_v1/05_size_member_365.csv,0.15,"field, quarter, n_families, mean_apps_per_family, mean_offices_per_family, share_2plus_apps, share_3plus_apps, share_2plus_offices, share_3plus_offices, sample, universe, followup_days"
+/home/jovyan/thesis_storyline_remaining_v1/05_office_hhi_panel.csv,3.26,"field, quarter, hhi, n_offices, n_families, weighting, sample, universe, followup_days, buffer_days, last_quarter"
+/home/jovyan/thesis_storyline_remaining_v1/02_panel_ALL_NON_CN_FIRST.csv,0.01,"field, quarter, n_families, n_scored, mean_ai_score_100, n_ai_30, n_ai_50, n_ai_70"
+/home/jovyan/thesis_storyline_remaining_v1/03_missing_score_bounds.csv,0.06,"scope, benchmark, event, outcome, lower, upper"
+/home/jovyan/thesis_storyline_remaining_v1/05_size_member_730.csv,0.15,"field, quarter, n_families, mean_apps_per_family, mean_offices_per_family, share_2plus_apps, share_3plus_apps, share_2plus_offices, share_3plus_offices, sample, universe, followup_days"
+/home/jovyan/thesis_storyline_remaining_v1/08_release_provenance.csv,0.0,"original_cache_tag, documented_original_release, documented_current_release, release_match_user_documented, documented_reference_export_release, reference_release_match_user_documented, cutoff"
+/home/jovyan/thesis_storyline_remaining_v1/05_hhi_fullapp_365.csv,0.28,"field, quarter, hhi, n_offices, n_families, weighting, sample, universe, followup_days"
+/home/jovyan/thesis_storyline_remaining_v1/01_full_export_integrity.csv,0.0,"qualifying_apps, missing_full_apps, metadata_conflicts"
+/home/jovyan/thesis_storyline_remaining_v1/02_panel_FULL_NON_CN_FIRST_FIXED.csv,0.01,"field, quarter, n_families, n_scored, mean_ai_score_100, n_ai_30, n_ai_50, n_ai_70"
+/home/jovyan/thesis_storyline_remaining_v1/04_synthetic_weights.csv,0.02,"scope, event, donor, weight"
+/home/jovyan/thesis_storyline_remaining_v1/02_panel_FULL_HAS_NON_CN_FIXED.csv,0.01,"field, quarter, n_families, n_scored, mean_ai_score_100, n_ai_30, n_ai_50, n_ai_70"
+/home/jovyan/thesis_storyline_remaining_v1/03_event_contrasts.csv,0.3,"scope, outcome, benchmark, event, n_pre, n_post, beta, se, p, r2, n, status, ci_low, ci_high, p_bh"
+/home/jovyan/thesis_storyline_remaining_v1/02_panel_FULL_EX_CN_RESELECT.csv,0.01,"field, quarter, n_families, n_scored, mean_ai_score_100, n_ai_30, n_ai_50, n_ai_70"
+/home/jovyan/thesis_storyline_remaining_v1/05_hhi_member_365.csv,0.28,"field, quarter, hhi, n_offices, n_families, weighting, sample, universe, followup_days"
+/home/jovyan/thesis_storyline_remaining_v1/00_status.csv,0.0,"task, status, detail"
+/home/jovyan/thesis_storyline_remaining_v1/02_scope_coverage.csv,0.0,"scope, n_families, n_scored, coverage"
+/home/jovyan/thesis_storyline_remaining_v1/07_lexical_diversity_trends.csv,0.0,"scope, cutoff, outcome, beta, se, p, r2, n, status, ci_low, ci_high, p_bh"
+/home/jovyan/thesis_storyline_remaining_v1/03_pretrends.csv,0.04,"scope, benchmark, event, beta, se, p, r2, n, status, ci_low, ci_high"
+/home/jovyan/thesis_storyline_remaining_v1/05_hhi_fullapp_548.csv,0.28,"field, quarter, hhi, n_offices, n_families, weighting, sample, universe, followup_days"
+/home/jovyan/thesis_storyline_remaining_v1/03_event_time_descriptive.csv,0.53,"scope, benchmark, event, quarter, gap, reference_gap, relative_gap"
+/home/jovyan/thesis_storyline_remaining_v1/05_size_fullapp_548.csv,0.15,"field, quarter, n_families, mean_apps_per_family, mean_offices_per_family, share_2plus_apps, share_3plus_apps, share_2plus_offices, share_3plus_offices, sample, universe, followup_days"
+/home/jovyan/thesis_storyline_remaining_v1/05_family_expansion_trends.csv,0.25,"universe, sample, followup_days, buffer_days, outcome, benchmark, beta, se, p, r2, n, status, ci_low, ci_high, p_bh"
+/home/jovyan/thesis_storyline_remaining_v1/02_panel_EP.csv,0.01,"field, quarter, n_families, n_scored, mean_ai_score_100, n_ai_30, n_ai_50, n_ai_70"
+/home/jovyan/thesis_storyline_remaining_v1/03_placebos.csv,0.05,"scope, benchmark, placebo, beta, se, p, r2, n, status, ci_low, ci_high"
+/home/jovyan/thesis_storyline_remaining_v1/03_pretreatment_benchmark_ranking.csv,0.01,"scope, benchmark, n_pre, raw_rmse, level_adjusted_rmse"
+/home/jovyan/thesis_storyline_remaining_v1/02_panel_ALL.csv,0.01,"field, quarter, n_families, n_scored, mean_ai_score_100, n_ai_30, n_ai_50, n_ai_70"
+/home/jovyan/thesis_storyline_remaining_v1/05_hhi_member_548.csv,0.28,"field, quarter, hhi, n_offices, n_families, weighting, sample, universe, followup_days"
+/home/jovyan/thesis_storyline_remaining_v1/02_panel_ALL_EX_CN.csv,0.01,"field, quarter, n_families, n_scored, mean_ai_score_100, n_ai_30, n_ai_50, n_ai_70"
+/home/jovyan/thesis_storyline_remaining_v1/02_parent_panel_reconciliation.csv,0.28,"field, quarter, n_families_new, n_scored_new, mean_ai_score_100_new, n_ai_30, n_ai_50, n_ai_70, scope, coverage_new, coverage_pp, log_families, log_scored, ai_share_30, lower_30, upper_30, ai_share_50, lower_50, upper_50, ai_share_70, lower_70, upper_70, n_families_parent, n_scored_parent, n_ai, mean_score, coverage_parent, ai_share_pp, mean_ai_score_100_parent, quarter_start, _merge, n_families_difference, n_scored_difference"
+/home/jovyan/thesis_storyline_remaining_v1/02_field_quarter_all_scopes.csv,0.38,"field, quarter, n_families, n_scored, mean_ai_score_100, n_ai_30, n_ai_50, n_ai_70, scope, coverage, coverage_pp, log_families, log_scored, ai_share_30, lower_30, upper_30, ai_share_50, lower_50, upper_50, ai_share_70, lower_70, upper_70"
+/home/jovyan/thesis_storyline_remaining_v1/05_hhi_fullapp_730.csv,0.28,"field, quarter, hhi, n_offices, n_families, weighting, sample, universe, followup_days"
+/home/jovyan/thesis_storyline_remaining_v1/05_hhi_member_730.csv,0.28,"field, quarter, hhi, n_offices, n_families, weighting, sample, universe, followup_days"
+/home/jovyan/thesis_storyline_remaining_v1/02_full_history_reclassification.csv,0.0,"n_families, changed_cn_first, changed_first_application"
+/home/jovyan/thesis_storyline_remaining_v1/05_family_expansion_panel.csv,1.68,"field, quarter, n_families, mean_apps_per_family, mean_offices_per_family, share_2plus_apps, share_3plus_apps, share_2plus_offices, share_3plus_offices, sample, universe, followup_days, buffer_days, last_quarter"
+/home/jovyan/thesis_storyline_remaining_v1/05_size_fullapp_730.csv,0.15,"field, quarter, n_families, mean_apps_per_family, mean_offices_per_family, share_2plus_apps, share_3plus_apps, share_2plus_offices, share_3plus_offices, sample, universe, followup_days"
+/home/jovyan/thesis_storyline_remaining_v1/04_synthetic_contrasts.csv,0.0,"scope, event, status, effect, rmse_raw, rmse_level_adjusted"
+/home/jovyan/thesis_storyline_remaining_v1/05_size_fullapp_365.csv,0.15,"field, quarter, n_families, mean_apps_per_family, mean_offices_per_family, share_2plus_apps, share_3plus_apps, share_2plus_offices, share_3plus_offices, sample, universe, followup_days"
+/home/jovyan/thesis_storyline_remaining_v1/05_office_hhi_trends.csv,0.14,"universe, sample, followup_days, buffer_days, weighting, outcome, benchmark, beta, se, p, r2, n, status, ci_low, ci_high, p_bh"
+/home/jovyan/thesis_storyline_remaining_v1/05_size_member_548.csv,0.15,"field, quarter, n_families, mean_apps_per_family, mean_offices_per_family, share_2plus_apps, share_3plus_apps, share_2plus_offices, share_3plus_offices, sample, universe, followup_days"
+/home/jovyan/thesis_storyline_remaining_v1/07_lexical_diversity_panel.csv,0.22,"field, quarter, n_eligible, n_text, n_fixed100, mean_words, mean_ttr, mean_ttr100, scope, cutoff, coverage"
+/home/jovyan/thesis_storyline_remaining_v1/03_longitudinal_trends.csv,0.17,"scope, outcome, benchmark, kind, beta, se, p, r2, n, status, ci_low, ci_high, p_bh, annualized_beta"
+/home/jovyan/thesis_storyline_wipo_applications_v2/03_family_breadth_gaps.csv,1.53,"universe, sample, followup_days, buffer_days, outcome, benchmark, quarter, gap"
+/home/jovyan/thesis_storyline_wipo_applications_v2/01_wipo_application_counts_monthly.csv,0.08,"month, field, n_applications, scope, classification, unit"
+/home/jovyan/thesis_storyline_wipo_applications_v2/02_application_classification_comparison.csv,0.0,"scope, model, archived_beta, archived_percent, wipo_beta, wipo_percent, p, p_holm, wipo_minus_archive_beta, unit, legacy_status"
+/home/jovyan/thesis_storyline_wipo_applications_v2/00_status.csv,0.0,"task, status, detail"
+/home/jovyan/thesis_storyline_wipo_applications_v2/02_other_archived_count_sensitivity.csv,0.0,"classification, scope, model, beta, p_holm_reported, unit, status, transformed_percent"
+/home/jovyan/thesis_storyline_wipo_applications_v2/03_family_breadth_event_models.csv,0.57,"universe, sample, followup_days, buffer_days, outcome, benchmark, model, term, n_pre, n_post, n_pre_expected, n_post_expected, last_quarter, raw_mean_gap_change, beta, se, p, ci_low, ci_high, status, p_holm, transformed_percent"
+/home/jovyan/thesis_storyline_wipo_applications_v2/03_family_breadth_pretrends.csv,0.12,"universe, sample, followup_days, buffer_days, outcome, benchmark, n_pre_observed, n_pre_expected, beta, se, p, ci_low, ci_high, joint_year_p, joint_year_df, p_holm, joint_year_p_holm"
+/home/jovyan/thesis_storyline_wipo_applications_v2/01_Z1_application_count_reconciliation.csv,0.01,"month, field, n_applications, bridge_n, scope, difference"
+/home/jovyan/thesis_storyline_wipo_applications_v2/03_family_breadth_panel.csv,0.79,"field, quarter, n_families, total_applications, mean_apps_per_family, median_apps_per_family, mean_offices_per_family, share_2plus_apps, share_3plus_apps, share_2plus_offices, share_3plus_offices, sample, followup_days, maturity_mode, last_fully_mature_quarter, application_source, sufficient_families, buffer_days, universe, last_eligible_quarter"
+/home/jovyan/thesis_storyline_wipo_applications_v2/02_application_gaps.csv,0.3,"classification, scope, benchmark, window, unit, frequency, n_pre, n_post, period, gap"
+/home/jovyan/thesis_storyline_wipo_applications_v2/03_family_breadth_placebos.csv,0.3,"universe, sample, followup_days, buffer_days, outcome, benchmark, placebo, n_pre, n_post, beta, se, p, ci_low, ci_high, p_holm"
+/home/jovyan/thesis_storyline_wipo_applications_v2/02_application_placebos.csv,0.02,"classification, scope, benchmark, window, unit, frequency, n_pre, n_post, placebo_year, beta, se, p"
+/home/jovyan/thesis_storyline_wipo_applications_v2/02_application_pretrends.csv,0.01,"classification, scope, benchmark, window, unit, frequency, n_pre, n_post, pre_slope_per_period, pre_slope_p, joint_year_p, pre_only_extrapolation_gap"
+/home/jovyan/thesis_storyline_wipo_applications_v2/02_application_event_models.csv,0.03,"classification, scope, benchmark, window, unit, frequency, n_pre, n_post, model, beta, se, p, ci_low, ci_high, transformed_percent, raw_gap_change, joint_trend_contribution, p_holm"
+/home/jovyan/thesis_storyline_wipo_preliminary/03_family_breadth_gaps.csv,1.53,"universe, sample, followup_days, buffer_days, outcome, benchmark, quarter, gap"
+/home/jovyan/thesis_storyline_wipo_preliminary/02_counts_event_models.csv,0.04,"scope, outcome, benchmark, model, term, n_pre, n_post, n_pre_expected, n_post_expected, last_quarter, raw_mean_gap_change, beta, se, p, ci_low, ci_high, status, p_holm, transformed_percent"
+/home/jovyan/thesis_storyline_wipo_preliminary/00_status.csv,0.0,"task, status, detail"
+/home/jovyan/thesis_storyline_wipo_preliminary/02_counts_gaps.csv,0.05,"scope, outcome, benchmark, quarter, gap"
+/home/jovyan/thesis_storyline_wipo_preliminary/03_family_breadth_event_models.csv,0.57,"universe, sample, followup_days, buffer_days, outcome, benchmark, model, term, n_pre, n_post, n_pre_expected, n_post_expected, last_quarter, raw_mean_gap_change, beta, se, p, ci_low, ci_high, status, p_holm, transformed_percent"
+/home/jovyan/thesis_storyline_wipo_preliminary/03_family_breadth_pretrends.csv,0.12,"universe, sample, followup_days, buffer_days, outcome, benchmark, n_pre_observed, n_pre_expected, beta, se, p, ci_low, ci_high, joint_year_p, joint_year_df, p_holm, joint_year_p_holm"
+/home/jovyan/thesis_storyline_wipo_preliminary/03_family_breadth_panel.csv,0.79,"field, quarter, n_families, total_applications, mean_apps_per_family, median_apps_per_family, mean_offices_per_family, share_2plus_apps, share_3plus_apps, share_2plus_offices, share_3plus_offices, sample, followup_days, maturity_mode, last_fully_mature_quarter, application_source, sufficient_families, buffer_days, universe, last_eligible_quarter"
+/home/jovyan/thesis_storyline_wipo_preliminary/01_count_support.csv,0.03,"scope, field, quarter, n_families, observed"
+/home/jovyan/thesis_storyline_wipo_preliminary/03_family_breadth_placebos.csv,0.3,"universe, sample, followup_days, buffer_days, outcome, benchmark, placebo, n_pre, n_post, beta, se, p, ci_low, ci_high, p_holm"
+/home/jovyan/thesis_storyline_wipo_preliminary/02_counts_pretrends.csv,0.01,"scope, outcome, benchmark, n_pre_observed, n_pre_expected, beta, se, p, ci_low, ci_high, joint_year_p, joint_year_df, p_holm, joint_year_p_holm"
+/home/jovyan/thesis_storyline_wipo_preliminary/01_wipo_family_count_panel.csv,0.04,"scope, field, quarter, n_families, observed, log1p_families"
+/home/jovyan/thesis_storyline_wipo_preliminary/02_counts_placebos.csv,0.02,"scope, outcome, benchmark, placebo, n_pre, n_post, beta, se, p, ci_low, ci_high, p_holm"
+/home/jovyan/Z7_corrections_outputs/07_protein_trimmed_descriptives.csv,0.0,"scope, variant, year, n_proteins, n_active, active_pct, pairs, top_1pct_pair_share, protein_HHI, top_k"
+/home/jovyan/Z7_corrections_outputs/07_ST26_filing_regime_publication_month.csv,0.01,"auth, filing_regime, publication_month, linked_publications, linked_families"
+/home/jovyan/Z7_corrections_outputs/00_input_bindings.csv,0.0,"role, path, required_columns"
+/home/jovyan/Z7_corrections_outputs/00_provenance.csv,0.0,"role, path, bytes, mtime_ns"
+/home/jovyan/Z7_corrections_outputs/07_Z6_primary_coefficient_replication.csv,0.0,"scope, method, window, outcome, spec, term, beta_old, se_old, p_old, lo_old, hi_old, n_old, n_proteins_old, r2_within, p_holm_old, variant, n_proteins_new, beta_new, se_new, p_new, lo_new, hi_new, n_new, r2, p_holm_new, _merge, point_agree"
+/home/jovyan/Z7_corrections_outputs/07_protein_FE_sensitivity.csv,0.02,"scope, variant, spec, term, n_proteins, beta, se, p, lo, hi, n, r2, p_holm"
+/home/jovyan/Z7_corrections_outputs/00_annotation_to_output_map.csv,0.0,"draft_page, annotation, revision, output_section"
+/home/jovyan/Z7_corrections_outputs/03_archived_OECD_pretrend_reference.csv,0.0,"definition, scope, slope_p, joint_p, reject_joint_5pct, source"
+/home/jovyan/Z7_corrections_outputs/07_monthly_raw_sequence_diagnostic.csv,0.02,"month, auth, route, publications"
+/home/jovyan/Z7_corrections_outputs/07_protein_event_study.csv,0.0,"scope, variant, year, pretrend_p, beta, se, p, lo, hi, n, r2"
+/home/jovyan/Z7_corrections_outputs/07_protein_matched_family_size_tails.csv,0.0,"scope, variant, year, n_families, mean, median, p90, p95, p99, maximum, pairs_in_top_1pct_families"
+/home/jovyan/Z7_corrections_outputs/99_current_run_artifacts.csv,0.0,artifact
+/home/jovyan/Z7_corrections_outputs/07_previous_Z6_validation_status.csv,0.01,"check, status, detail"
+/home/jovyan/Z7_corrections_outputs/99_execution_status.csv,0.0,"section, status, detail"
+/home/jovyan/Z7_corrections_outputs/07_protein_established_pairs.csv,0.0,"scope, year, pairs, established_pairs, established_pct, prior_definition"
+/home/jovyan/Z7_corrections_outputs/07_protein_activity_concentration.csv,0.0,"scope, variant, year, n_proteins, n_active, active_pct, pairs, top_1pct_pair_share, protein_HHI, top_k"
+/home/jovyan/Z7_corrections_outputs/00_file_inventory.csv,0.16,"path, bytes"
+/home/jovyan/Z7_corrections_outputs/07_original_archive_week_gaps.csv,0.0,missing_or_unidentified_week
+/home/jovyan/Z6_validation_outputs/01_linkage_by_year.csv,0.0,"auth, pubyear, size, sum, mean"
+/home/jovyan/Z6_validation_outputs/03_reestimated_events.csv,0.0,"scope, year, beta, lo, hi, p, pretrend_p"
+/home/jovyan/Z6_validation_outputs/03_reestimated_fe.csv,0.02,"scope, method, window, outcome, spec, term, beta, se, p, lo, hi, n, n_proteins"
+/home/jovyan/Z6_validation_outputs/01_unresolved_weeks.csv,0.0,missing_or_unidentified_week
+/home/jovyan/Z6_validation_outputs/04_skipped_models.csv,0.0,"scope, window, outcome, spec, reason"
+/home/jovyan/Z6_validation_outputs/00_checks.csv,0.01,"check, status, detail"
+/home/jovyan/Z6_validation_outputs/05_matching_by_filing_year.csv,0.0,"year, auth, unique_sequences, exact_eligible, families, exact_eligible_families, exact_sequence_share, exact_family_share"
+/home/jovyan/Z6_validation_outputs/04_robustness.csv,0.01,"scope, method, window, outcome, spec, term, beta, se, p, lo, hi, n, n_proteins, p_holm_diagnostic_grid"
+/home/jovyan/Z6_validation_outputs/02_af_selection.csv,0.0,"af_included, n, mean_length, pdb_share"
+/home/jovyan/Z6_validation_outputs/03_replication_comparison.csv,0.04,"scope, method, window, outcome, spec, term, beta_old, se_old, p_old, lo_old, hi_old, n_old, n_proteins_old, r2_within, p_holm, beta_new, se_new, p_new, lo_new, hi_new, n_new, n_proteins_new, _merge, beta_agree, se_agree, p_agree, n_agree, replicated"
+/home/jovyan/Z6_validation_outputs/05_concentration.csv,0.0,"year, sum, mean, max, positive_share, top_1pct_pair_share, hhi"
+/home/jovyan/Z6_validation_outputs/03_event_replication.csv,0.0,"scope, year, beta_old, lo_old, hi_old, p_old, pretrend_p_old, beta_new, lo_new, hi_new, p_new, pretrend_p_new, _merge, replicated"
+/home/jovyan/Z6_validation_outputs/05_confidence_group_descriptives.csv,0.0,"year, confidence_bin, n, mean_families, any_family, mean_length, pdb_share"
+/home/jovyan/Z7_EP_applicant_size_outputs/run_20261224_140753_291490/01_EP_representative_reconciliation.csv,0.03,"field, cohort_q, n_families, n_scored, n_ai, footprint_rows, footprint_scored, footprint_positive, _merge, difference, scored_difference, positive_difference, cohort"
+/home/jovyan/Z7_EP_applicant_size_outputs/run_20261224_140753_291490/05_EP_quarterly_DDD.csv,0.02,"cohort, proxy, contrast, event, min_scored, spec, n_pre, n_post, pretrend_p, status, reason, beta_pp, se, p, lo, hi, n, resid_df, p_holm"
+/home/jovyan/Z7_EP_applicant_size_outputs/run_20261224_140753_291490/05_EP_footprint_coverage.csv,0.01,"field, year, n, size_observed, strict_size_observed, scored, positive, history_incomplete, no_observed_history, unknown, size_coverage_pct, strict_size_coverage_pct, cohort"
+/home/jovyan/Z7_EP_applicant_size_outputs/run_20261224_140753_291490/05_EP_footprint_selection.csv,0.06,"field, year, size_group, n, scored, positive, ai_share, score_coverage_pct, wilson_lo, wilson_hi, missing_score_lo, missing_score_hi, cohort"
+/home/jovyan/Z7_EP_applicant_size_outputs/run_20261224_140753_291490/05_EP_pooled_prepost_descriptive.csv,0.18,"field, group, period, n, scored, positive, ai_share, score_coverage_pct, wilson_lo, wilson_hi, missing_score_lo, missing_score_hi, cohort, proxy, contrast, event"
+/home/jovyan/Z7_EP_applicant_size_outputs/run_20261224_140753_291490/05_EP_size_annual.csv,0.14,"field, year, analysis_group, n, scored, positive, ai_share, score_coverage_pct, wilson_lo, wilson_hi, missing_score_lo, missing_score_hi, cohort, proxy, supported"
+/home/jovyan/Z7_EP_applicant_size_outputs/run_20261224_140753_291490/05_EP_quarterly_gaps.csv,0.05,"cohort, proxy, contrast, min_scored, quarter, gap_pp"
+/home/jovyan/Z7_EP_applicant_size_outputs/run_20261224_140753_291490/01_cohort_summary.csv,0.0,"cohort, n_families, scored, ai_positive, size_observed, strict_size_observed, mature_flag_true, mature_flag_unknown, primary_families, difference, n_quarters_field_count_mismatch"
+/home/jovyan/Z7_EP_applicant_size_outputs/run_20261224_140753_291490/00_input_manifest.csv,0.0,"role, path, bytes, sha256"
+/home/jovyan/Z7_EP_applicant_size_outputs/run_20261224_140753_291490/05_EP_pooled_DDD.csv,0.0,"cohort, proxy, contrast, event, min_scored, status, reason, pooled_DDD_pp, missing_score_lo_pp, missing_score_hi_pp, missing_size_and_score_lo_pp, missing_size_and_score_hi_pp"
+/home/jovyan/Z7_EP_applicant_size_outputs/run_20261224_140753_291490/05_EP_size_summary.csv,0.02,"field, analysis_group, n, scored, positive, ai_share, score_coverage_pct, wilson_lo, wilson_hi, missing_score_lo, missing_score_hi, cohort, proxy"
+/home/jovyan/Z7_EP_applicant_size_outputs/run_20261224_140753_291490/99_execution_status.csv,0.0,"section, status, detail"
+/home/jovyan/Z7_EP_applicant_size_outputs/run_20261224_140753_291490/05_EP_quarterly_support.csv,0.07,"cohort, proxy, contrast, min_scored, quarter, biotech_small_scored, biotech_large_scored, semiconductor_small_scored, semiconductor_large_scored, all_four_supported"
+/home/jovyan/Z7_EP_applicant_size_outputs/run_20261224_140753_291490/05_EP_size_cells.csv,0.5,"field, cohort_q, analysis_group, n, scored, positive, ai_share, score_coverage_pct, wilson_lo, wilson_hi, missing_score_lo, missing_score_hi, cohort, proxy, supported"
+/home/jovyan/Z7_EP_applicant_size_outputs/run_20261224_140753_291490/00_size_label_and_history_audit.csv,0.0,"raw_size, size_group, n, numeric_count_valid, numeric_count_agrees, strict_sized, complete_true, complete_unknown, cutoff_missing, cutoff_after_earliest, cutoff_after_app_filing, cutoff_after_july_2021"
+/home/jovyan/thesis_storyline_specification_bridge/02_monthly_counts.csv,0.06,"month, field, n, bio, semi, unit, pool, scope"
+/home/jovyan/thesis_storyline_specification_bridge/counts_WIPO__WIPO__application__pair__ALL.csv,0.0,"month, field, n"
+/home/jovyan/thesis_storyline_specification_bridge/counts_WIPO__WIPO__family__six__EP.csv,0.0,"month, field, n"
+/home/jovyan/thesis_storyline_specification_bridge/counts_WIPO__WIPO__family__pair__ALL.csv,0.0,"month, field, n"
+/home/jovyan/thesis_storyline_specification_bridge/00_status.csv,0.0,"task, status, detail"
+/home/jovyan/thesis_storyline_specification_bridge/03_gap_series.csv,0.17,"bio, semi, unit, pool, scope, window, period, bio_n, semi_n, gap"
+/home/jovyan/thesis_storyline_specification_bridge/counts_WIPO__WIPO__application__six__EP.csv,0.0,"month, field, n"
+/home/jovyan/thesis_storyline_specification_bridge/07_archive_reconciliation.csv,0.0,"scope, model, archived_beta, beta, difference"
+/home/jovyan/thesis_storyline_specification_bridge/counts_WIPO__WIPO__application__pair__EP.csv,0.0,"month, field, n"
+/home/jovyan/thesis_storyline_specification_bridge/06_one_factor_contrasts.csv,0.08,"bio_before, semi, unit, pool, scope, window, model, beta_before, transformed_percent_before, se_before, p_before, raw_gap_change_before, joint_trend_contribution_before, pre_only_slope_per_year_before, pre_only_extrapolation_gap_before, n_pre_before, n_post_before, post_slope_per_year_before, bio_after, beta_after, transformed_percent_after, se_after, p_after, raw_gap_change_after, joint_trend_contribution_after, pre_only_slope_per_year_after, pre_only_extrapolation_gap_after, n_pre_after, n_post_after, post_slope_per_year_after, factor, from, to, delta_beta, sign_reversal, bio, semi_before, semi_after, unit_before, unit_after, pool_before, pool_after, window_before, window_after"
+/home/jovyan/thesis_storyline_specification_bridge/counts_WIPO__WIPO__family__pair__EP.csv,0.0,"month, field, n"
+/home/jovyan/thesis_storyline_specification_bridge/counts_WIPO__WIPO__application__six__ALL.csv,0.0,"month, field, n"
+/home/jovyan/thesis_storyline_specification_bridge/05_sequential_bridge.csv,0.01,"bio, semi, unit, pool, scope, window, model, beta, transformed_percent, se, p, raw_gap_change, joint_trend_contribution, pre_only_slope_per_year, pre_only_extrapolation_gap, n_pre, n_post, post_slope_per_year, step, change, path, delta_beta"
+/home/jovyan/thesis_storyline_specification_bridge/04_z0_count_reconciliation.csv,0.0,"scope, quarter, field, n, n_families, difference"
+/home/jovyan/thesis_storyline_specification_bridge/03_all_specifications.csv,0.02,"bio, semi, unit, pool, scope, window, model, beta, transformed_percent, se, p, raw_gap_change, joint_trend_contribution, pre_only_slope_per_year, pre_only_extrapolation_gap, n_pre, n_post, post_slope_per_year"
+/home/jovyan/thesis_storyline_specification_bridge/counts_WIPO__WIPO__family__six__ALL.csv,0.0,"month, field, n"
+/home/jovyan/Z7_repo_bound_outputs/01_EP_representative_reconciliation.csv,0.01,"field, quarter, footprint_rows, scored, n_families, n_scored, _merge, difference"
+/home/jovyan/Z7_repo_bound_outputs/archive_01_pairwise_field_overlap.csv,0.01,"sample, field_a, field_b, n_field_a, n_field_b, n_overlap, pct_of_field_a, pct_of_field_b, pct_of_total_sample, jaccard_similarity"
+/home/jovyan/Z7_repo_bound_outputs/02_quarterly_panel.csv,0.09,"scope, field, quarter, n_families, n_scored, n_positive, mean_score, ai_share, coverage, ai_lower, ai_upper, variant"
+/home/jovyan/Z7_repo_bound_outputs/archive_04_equal_family_office_HHI.csv,0.48,"field, quarter, hhi, top_office_share, shannon_entropy, n_offices, cn_share, n_families, mean_offices_per_family, share_families_2plus, effective_offices_hhi, effective_offices_entropy, normalized_entropy, definition, followup_days, last_fully_mature_quarter, sufficient_family_support"
+/home/jovyan/Z7_repo_bound_outputs/03_AI_shares_by_year.csv,0.01,"scope, field, year, ai_share"
+/home/jovyan/Z7_repo_bound_outputs/archive_04_full_history_office_HHI_trends.csv,0.13,"universe, sample, followup_days, buffer_days, weighting, outcome, benchmark, beta, se, p, r2, n, status, ci_low, ci_high, p_bh"
+/home/jovyan/Z7_repo_bound_outputs/archive_01_first_filing_comparison.csv,0.0,"field, mature, n_families, n_full_first_observed, n_earlier_full_date, n_different_first_id, n_qualifying_CN_first, n_full_CN_first, n_CN_status_changed, n_qual_nonCN_full_CN, n_qual_CN_full_nonCN"
+/home/jovyan/Z7_repo_bound_outputs/02_quarterly_primary_and_history_sensitivities.csv,0.17,"scope, field, quarter, n_families, n_scored, n_positive, mean_score, ai_share, coverage, ai_lower, ai_upper, variant"
+/home/jovyan/Z7_repo_bound_outputs/06_novelty_repeated_draws.csv,0.07,"scope, field, threshold, year, mode, draw, n_focal, n_reference, mean, conditional_se, conditional_lo, conditional_hi"
+/home/jovyan/Z7_repo_bound_outputs/03_benchmark_rationale_pre_only.csv,0.02,"scope, event, metric, donor, pre_corr, pre_centered_rmse, biotech_pre_mean, donor_pre_mean, pre_slope_p, pre_joint_p, pre_n"
+/home/jovyan/Z7_repo_bound_outputs/archive_06_novelty_original_CI.csv,0.01,"scope, field, year, n, mean_novelty, sd, se, ci_low, ci_high"
+/home/jovyan/Z7_repo_bound_outputs/07_protein_trimmed_descriptives.csv,0.0,"scope, variant, year, n_proteins, n_active, active_pct, pairs, top_1pct_pair_share, protein_HHI, top_k"
+/home/jovyan/Z7_repo_bound_outputs/archive_04_breadth_maturity.csv,0.0,"followup_days, maturity_mode, sample, status, last_fully_mature_quarter, n_quarters, n_families, first_filing_cohort_start, application_source, note"
+/home/jovyan/Z7_repo_bound_outputs/07_ST26_filing_regime_publication_month.csv,0.01,"auth, filing_regime, publication_month, linked_publications, linked_families"
+/home/jovyan/Z7_repo_bound_outputs/archive_01_full_history_reclassification.csv,0.0,"n_families, changed_cn_first, changed_first_application"
+/home/jovyan/Z7_repo_bound_outputs/04_HHI_quarterly.csv,1.25,"field, quarter, hhi, weighting, scope, universe, horizon"
+/home/jovyan/Z7_repo_bound_outputs/archive_01_release_provenance.csv,0.0,"original_cache_tag, documented_original_release, documented_current_release, release_match_user_documented, documented_reference_export_release, reference_release_match_user_documented, cutoff"
+/home/jovyan/Z7_repo_bound_outputs/archive_01_scope_input_reconciliation.csv,0.12,"filing_year, appln_auth, n_applications_local, n_families_local, wipo_code, n_applications_reference, n_families_reference, _merge, n_applications_difference, n_families_difference, match"
+/home/jovyan/Z7_repo_bound_outputs/archive_01_parent_panel_reconciliation.csv,0.28,"field, quarter, n_families_new, n_scored_new, mean_ai_score_100_new, n_ai_30, n_ai_50, n_ai_70, scope, coverage_new, coverage_pp, log_families, log_scored, ai_share_30, lower_30, upper_30, ai_share_50, lower_50, upper_50, ai_share_70, lower_70, upper_70, n_families_parent, n_scored_parent, n_ai, mean_score, coverage_parent, ai_share_pp, mean_ai_score_100_parent, quarter_start, _merge, n_families_difference, n_scored_difference"
+/home/jovyan/Z7_repo_bound_outputs/07_Z6_WIPO_mapping.csv,0.0,"year, field_group, pairs"
+/home/jovyan/Z7_repo_bound_outputs/archive_06_english_scope_coverage.csv,0.0,"scope, n_families, n_scored, n_ai_primary, n_requested, n_title_abstract, n_abstract_only, n_queried_no_english_abstract, n_unresolved, n_english_abstract, n_usable, n_embedded, primary_english_lower_n, primary_english_upper_n, primary_embedded_lower_n, primary_embedded_upper_n, score_coverage, requested_english_abstract_coverage, requested_title_abstract_coverage, requested_embedding_coverage, primary_english_lower, primary_english_upper, primary_embedding_lower, primary_embedding_upper, primary_english_exact, primary_embedding_exact"
+/home/jovyan/Z7_repo_bound_outputs/00_repository_sources_used.csv,0.01,"role, path, bytes, detail"
+/home/jovyan/Z7_repo_bound_outputs/archive_01_full_family_integrity.csv,0.0,"expected_families, families_in_full_export, missing_families, extra_families_in_export, qualifying_apps_missing_in_full_export, qualifying_metadata_mismatches, dated_applications_in_selected_families_through_cutoff, export_rows_after_cutoff"
+/home/jovyan/Z7_repo_bound_outputs/01_zero_coverage_offices.csv,0.0,"scope, office, n_families, n_scored, n_positive, coverage_pct"
+/home/jovyan/Z7_repo_bound_outputs/00_input_bindings.csv,0.0,"role, path, required_columns"
+/home/jovyan/Z7_repo_bound_outputs/00_provenance.csv,0.01,"role, path, bytes, mtime_ns"
+/home/jovyan/Z7_repo_bound_outputs/archive_01_full_export_integrity.csv,0.0,"qualifying_apps, missing_full_apps, metadata_conflicts"
+/home/jovyan/Z7_repo_bound_outputs/archive_04_family_size_office_breadth.csv,0.66,"field, quarter, n_families, total_applications, mean_apps_per_family, median_apps_per_family, mean_offices_per_family, share_2plus_apps, share_3plus_apps, share_2plus_offices, share_3plus_offices, sample, followup_days, maturity_mode, last_fully_mature_quarter, application_source, sufficient_families"
+/home/jovyan/Z7_repo_bound_outputs/archive_04_full_history_family_expansion_trends.csv,0.24,"universe, sample, followup_days, buffer_days, outcome, benchmark, beta, se, p, r2, n, status, ci_low, ci_high, p_bh"
+/home/jovyan/Z7_repo_bound_outputs/01_score_coverage_office.csv,0.01,"scope, office, n_families, n_scored, n_positive, coverage_pct"
+/home/jovyan/Z7_repo_bound_outputs/archive_01_full_history_scope_summary.csv,0.0,"scope, families, mature, scored, reselected, before_2018, coverage"
+/home/jovyan/Z7_repo_bound_outputs/07_Z6_primary_coefficient_replication.csv,0.0,"scope, method, window, outcome, spec, term, beta_old, se_old, p_old, lo_old, hi_old, n_old, n_proteins_old, r2_within, p_holm_old, variant, n_proteins_new, beta_new, se_new, p_new, lo_new, hi_new, n_new, r2, p_holm_new, _merge, point_agree"
+/home/jovyan/Z7_repo_bound_outputs/06_semantic_event_level_slope_changes.csv,0.03,"scope, threshold, variant, metric, benchmark, event, term, beta, se, p, lo, hi, n, r2, reason, p_bh"
+/home/jovyan/Z7_repo_bound_outputs/03_pre_AlphaFold_placebos.csv,0.01,"scope, metric, placebo, beta, se, p, lo, hi, n, r2, p_holm"
+/home/jovyan/Z7_repo_bound_outputs/03_AI_trend_thresholds.csv,0.02,"scope, field, benchmark, metric, beta, se, p, lo, hi, n, r2, p_bh, annual_beta"
+/home/jovyan/Z7_repo_bound_outputs/archive_06_novelty_original_panel.csv,0.03,"scope, field, year, cutoff, reference, n, mean_novelty, median_novelty, mean_backward_similarity, n_reference, n_ai, n_embedded, novelty_coverage"
+/home/jovyan/Z7_repo_bound_outputs/07_protein_FE_sensitivity.csv,0.02,"scope, variant, spec, term, n_proteins, beta, se, p, lo, hi, n, r2, p_holm"
+/home/jovyan/Z7_repo_bound_outputs/00_annotation_to_output_map.csv,0.0,"draft_page, annotation, revision, output_section"
+/home/jovyan/Z7_repo_bound_outputs/04_breadth_HHI_trends.csv,0.52,"scope, weighting, universe, horizon, field, benchmark, metric, beta, se, p, lo, hi, n, r2, p_bh, p_bh_all"
+/home/jovyan/Z7_repo_bound_outputs/03_archived_OECD_pretrend_reference.csv,0.0,"definition, scope, slope_p, joint_p, reject_joint_5pct, source"
+/home/jovyan/Z7_repo_bound_outputs/06_novelty_prior_design_endpoint_changes.csv,0.01,"scope, field, threshold, novelty_2021, novelty_2024, n_2021, n_2024, change_absolute, change_percent, same_stored_reference_size, reference_design"
+/home/jovyan/Z7_repo_bound_outputs/archive_04_early_recent_breadth.csv,0.22,"sample, followup_days, maturity_mode, outcome, period, field, n_families, value, first_quarter, last_quarter, n_quarters"
+/home/jovyan/Z7_repo_bound_outputs/06_novelty_2021_2024_draw_changes.csv,0.02,"scope, field, threshold, mode, draw, 2021, 2022, 2023, 2024, change_absolute, change_percent"
+/home/jovyan/Z7_repo_bound_outputs/06_semantic_relative_trends.csv,0.02,"scope, threshold, variant, field, benchmark, metric, beta, se, p, lo, hi, n, r2, reason, p_bh"
+/home/jovyan/Z7_repo_bound_outputs/07_monthly_raw_sequence_diagnostic.csv,0.02,"month, auth, route, publications"
+/home/jovyan/Z7_repo_bound_outputs/07_protein_event_study.csv,0.0,"scope, variant, year, pretrend_p, beta, se, p, lo, hi, n, r2"
+/home/jovyan/Z7_repo_bound_outputs/archive_03_original_benchmark_ranking.csv,0.0,"scope, benchmark, n_pre, raw_rmse, level_adjusted_rmse"
+/home/jovyan/Z7_repo_bound_outputs/07_protein_matched_family_size_tails.csv,0.0,"scope, variant, year, n_families, mean, median, p90, p95, p99, maximum, pairs_in_top_1pct_families"
+/home/jovyan/Z7_repo_bound_outputs/03_thesis_comparable_estimates.csv,0.06,"scope, variant, metric, unit, event, post_start, pre_end, cut_shift, benchmark, spec, post_n, beta, se, p, lo, hi, n, r2, percent, percent_lo, percent_hi, pre_slope_p, pre_joint_p, pre_n, pre_rmse, p_holm, pre_slope_reject_5pct, pre_joint_reject_5pct"
+/home/jovyan/Z7_repo_bound_outputs/archive_01_score_coverage.csv,0.0,"scope, field, mature, n_families, n_scored, score_coverage"
+/home/jovyan/Z7_repo_bound_outputs/archive_06_original_semantic_trends.csv,0.1,"scope, cutoff, text_mode, outcome, comparison, period, status, n_quarters, first_quarter, last_quarter, slope_per_quarter, se_hac, ci_low, ci_high, p_hac, p_bh_all_exploratory"
+/home/jovyan/Z7_repo_bound_outputs/archive_06_novelty_original_reference_support.csv,0.03,"scope, field, year, cutoff, reference, n_focal, n_reference, per_year"
+/home/jovyan/Z7_repo_bound_outputs/99_current_run_artifacts.csv,0.0,artifact
+/home/jovyan/Z7_repo_bound_outputs/archive_01_remaining_scope_coverage.csv,0.0,"scope, n_families, n_scored, coverage"
+/home/jovyan/Z7_repo_bound_outputs/archive_01_nonCN_family_sets.csv,0.0,"qualifying_nonCN_families, full_export_nonCN_families, additional_full_export_nonCN_families, qualifying_nonCN_missing_in_full_export"
+/home/jovyan/Z7_repo_bound_outputs/archive_04_family_size_trends.csv,0.08,"sample, followup_days, maturity_mode, outcome, control, application_source, n_quarters, first_quarter, last_quarter, slope_gap_per_quarter, slope_se_HAC, p_HAC, ci95_low, ci95_high, gap_first_4, gap_last_4, delta_gap_last_minus_first_4, p_BH_all_family_size_tests"
+/home/jovyan/Z7_repo_bound_outputs/archive_06_novelty_scope_CI.csv,0.01,"scope, field, year, n, mean_novelty, sd, se, ci_low, ci_high"
+/home/jovyan/Z7_repo_bound_outputs/06_novelty_unsupported_groups.csv,0.03,"scope, field, threshold, year, mode, n_focal, minimum_reference_pool, fixed_reference_per_year, reason"
+/home/jovyan/Z7_repo_bound_outputs/archive_04_geo_HHI_trends.csv,0.04,"source, outcome, control, n_quarters, first_quarter, last_quarter, slope_gap_per_quarter, slope_se_HAC, slope_p_HAC, slope_CI95_lower, slope_CI95_upper, mean_gap_first_four, mean_gap_last_four, last_minus_first_four, r2_gap_trend, p_bh_all_exploratory_tests"
+/home/jovyan/Z7_repo_bound_outputs/archive_01_priority_overlap.csv,0.0,"sample, field, priority, original_memberships, exclusive_memberships, overlapping_memberships, overlapping_pct, assigned_after_priority, removed_by_priority, removed_pct, retained_pct"
+/home/jovyan/Z7_repo_bound_outputs/07_previous_Z6_validation_status.csv,0.01,"check, status, detail"
+/home/jovyan/Z7_repo_bound_outputs/99_execution_status.csv,0.01,"section, status, detail"
+/home/jovyan/Z7_repo_bound_outputs/06_semantic_dedup_audit.csv,0.0,"scoped_rows, unique_apps, unique_families, unique_vector_rows, matrix_rows"
+/home/jovyan/Z7_repo_bound_outputs/06_semantic_support.csv,0.03,"scope, field, quarter, n, threshold, variant"
+/home/jovyan/Z7_repo_bound_outputs/03_harmonized_milestone_models.csv,0.56,"scope, variant, metric, unit, event, post_start, pre_end, cut_shift, benchmark, spec, post_n, beta, se, p, lo, hi, n, r2, percent, percent_lo, percent_hi, pre_slope_p, pre_joint_p, pre_n, pre_rmse, p_holm, pre_slope_reject_5pct, pre_joint_reject_5pct"
+/home/jovyan/Z7_repo_bound_outputs/06_novelty_common_reference_summary.csv,0.01,"scope, field, threshold, mode, year, mean, draw_sd, min_draw, max_draw, n_focal, n_reference, draws"
+/home/jovyan/Z7_repo_bound_outputs/07_protein_established_pairs.csv,0.0,"scope, year, pairs, established_pairs, established_pct, prior_definition"
+/home/jovyan/Z7_repo_bound_outputs/03_missing_score_contrast_bounds.csv,0.0,"scope, variant, event, lower_pp, upper_pp"
+/home/jovyan/Z7_repo_bound_outputs/01_scope_denominators.csv,0.0,"scope, n_families, n_scored, n_positive, reported_mature_reference, difference_vs_draft"
+/home/jovyan/Z7_repo_bound_outputs/archive_06_english_office_coverage.csv,0.02,"scope, appln_auth, n_families, n_scored, n_ai_primary, n_requested, n_title_abstract, n_abstract_only, n_queried_no_english_abstract, n_unresolved, n_english_abstract, n_usable, n_embedded, primary_english_lower_n, primary_english_upper_n, primary_embedded_lower_n, primary_embedded_upper_n, score_coverage, requested_english_abstract_coverage, requested_title_abstract_coverage, requested_embedding_coverage, primary_english_lower, primary_english_upper, primary_embedding_lower, primary_embedding_upper, primary_english_exact, primary_embedding_exact"
+/home/jovyan/Z7_repo_bound_outputs/07_protein_activity_concentration.csv,0.0,"scope, variant, year, n_proteins, n_active, active_pct, pairs, top_1pct_pair_share, protein_HHI, top_k"
+/home/jovyan/Z7_repo_bound_outputs/04_breadth_quarterly.csv,0.66,"field, quarter, applications, offices, share_two_apps, share_two_offices, scope, universe, horizon, weighting"
+/home/jovyan/Z7_repo_bound_outputs/00_file_inventory.csv,0.16,"path, bytes"
+/home/jovyan/Z7_repo_bound_outputs/01_score_coverage_office_quarter_field.csv,0.97,"scope, field, office, quarter, n_families, n_scored, n_positive, coverage_pct"
+/home/jovyan/Z7_repo_bound_outputs/00_repository_schema_report.csv,0.02,"role, path, columns, detail"
+/home/jovyan/Z7_repo_bound_outputs/07_original_archive_week_gaps.csv,0.0,missing_or_unidentified_week
+/home/jovyan/Z7_repo_bound_outputs/06_semantic_quarterly_intervals.csv,0.19,"scope, field, quarter, n, n_baseline, convergence, convergence_se, convergence_lo, convergence_hi, dispersion, centroid_distance, centroid_se, centroid_lo, centroid_hi, threshold, variant, reason"
+/home/jovyan/Z7_repo_bound_outputs/03_benchmark_gaps.csv,0.99,"scope, variant, metric, unit, event, post_start, pre_end, cut_shift, benchmark, quarter, gap"
+/home/jovyan/Z7_repo_bound_outputs/03_event_specific_donor_weights.csv,0.36,"scope, variant, metric, unit, event, post_start, pre_end, cut_shift, benchmark, donor, weight"
+/home/jovyan/thesis_storyline_new_repo/06_panel_estimates.csv,0.01,"scope, outcome, units, test, effect, se, p, ci_low, ci_high, n_pre, n_post, min_score_coverage, status, r2_gap"
+/home/jovyan/thesis_storyline_new_repo/01C_pairwise_field_overlap.csv,0.01,"sample, field_a, field_b, n_field_a, n_field_b, n_overlap, pct_of_field_a, pct_of_field_b, pct_of_total_sample, jaccard_similarity"
+/home/jovyan/thesis_storyline_new_repo/08_family_730d_office_breadth.csv,0.0,"field, phase, families, mean_offices, share_two_plus"
+/home/jovyan/thesis_storyline_new_repo/08B_family_equal_office_HHI_entropy_breadth.csv,0.49,"field, quarter, hhi, top_office_share, shannon_entropy, n_offices, cn_share, n_families, mean_offices_per_family, share_families_2plus, effective_offices_hhi, effective_offices_entropy, normalized_entropy, definition, followup_days, last_fully_mature_quarter, sufficient_family_support"
+/home/jovyan/thesis_storyline_new_repo/01_field_quarter_scopes.csv,0.09,"scope, field, quarter, n_families, n_scored, n_ai, mean_score, coverage, ai_share_pp, mean_ai_score_100, quarter_start"
+/home/jovyan/thesis_storyline_new_repo/01D_membership_combinations.csv,0.03,"sample, combination, n_fields, assigned_field, n_observations, share_pct"
+/home/jovyan/thesis_storyline_new_repo/05_synthetic_did_placebo_in_space.csv,0.01,"status, scope, treated, post_end, effect_pp, pre_fit_rmse_pp, pre_gap_level_pp, post_gap_level_pp, n_donors, n_pre, n_post, space_placebo_abs_rank_fraction"
+/home/jovyan/thesis_storyline_new_repo/08B_family_cohort_followup_maturity_audit.csv,0.0,"followup_days, status, last_fully_mature_quarter, first_filing_quarters, included_families, retained_families_with_nonCN_office, cn_only_family_share, observed_distinct_family_office_pairs, definition"
+/home/jovyan/thesis_storyline_new_repo/04_window_sensitivity.csv,0.02,"scope, comparison, pre_start, post_end, effect, se, p, ci_low, ci_high, n_pre, n_post, min_score_coverage, status, r2_gap"
+/home/jovyan/thesis_storyline_new_repo/03_did_semiconductor_other_controls_placebos.csv,0.02,"scope, comparison, test, effect, se, p, ci_low, ci_high, n_pre, n_post, min_score_coverage, status, r2_gap"
+/home/jovyan/thesis_storyline_new_repo/04_binned_event_study.csv,0.01,"bin, effect_vs_2020Q3_2021Q2, se_hac, p, n_quarters, scope, comparison"
+/home/jovyan/thesis_storyline_new_repo/11_small_large_difference_of_gaps.csv,0.0,"quarter, gap, coverage_min, scope"
+/home/jovyan/thesis_storyline_new_repo/08F_family_size_temporal_HAC_sensitivity.csv,0.03,"sample, followup_days, maturity_mode, outcome, sensitivity, control, n_quarters, first_quarter, last_quarter, slope_gap_per_quarter, slope_se_HAC, p_HAC, ci95_low, ci95_high, gap_first_4, gap_last_4, delta_gap_last_minus_first_4"
+/home/jovyan/thesis_storyline_new_repo/08E_family_size_office_breadth_quarterly.csv,0.67,"field, quarter, n_families, total_applications, mean_apps_per_family, median_apps_per_family, mean_offices_per_family, share_2plus_apps, share_3plus_apps, share_2plus_offices, share_3plus_offices, sample, followup_days, maturity_mode, last_fully_mature_quarter, application_source, sufficient_families"
+/home/jovyan/thesis_storyline_new_repo/04_pretrend_tests.csv,0.0,"scope, comparison, n_pre, slope_per_quarter, p_pretrend"
+/home/jovyan/thesis_storyline_new_repo/07_worst_case_missing_score_bounds.csv,0.0,"scope, test, effect_lower_pp, effect_upper_pp, zero_in_bounds, note"
+/home/jovyan/thesis_storyline_new_repo/12_threshold_robustness.csv,0.0,"threshold, scope, test, effect, se, p, ci_low, ci_high, n_pre, n_post, min_score_coverage, status, r2_gap"
+/home/jovyan/thesis_storyline_new_repo/08C_geo_recent_level_comparison.csv,0.03,"source, outcome, field, recent_mean_last_4, first_recent_quarter, last_recent_quarter, observed_recent_quarters, rank_most_concentrated"
+/home/jovyan/thesis_storyline_new_repo/08A_China_shapley_period_contributions.csv,0.0,"field, early_hhi, recent_hhi, delta_hhi, early_cn_share, recent_cn_share, early_noncn_hhi, recent_noncn_hhi, cn_share_shapley_contribution, noncn_concentration_shapley_contribution, early_filings, recent_filings, design"
+/home/jovyan/thesis_storyline_new_repo/01B_priority_assignment_impact.csv,0.0,"sample, field, priority, original_memberships, exclusive_memberships, overlapping_memberships, overlapping_pct, assigned_after_priority, removed_by_priority, removed_pct, retained_pct"
+/home/jovyan/thesis_storyline_new_repo/10_historical_applicant_footprint_coverage.csv,0.0,"scope, field, n_families, n_known_size, n_small, n_large, n_zero, size_coverage"
+/home/jovyan/thesis_storyline_new_repo/07_cn_mix_and_standardized_score_series.csv,0.01,"field, quarter, all_families, cn_first, cn_share, fixed_pre_scored_cn_mix_ai_share_pp, quarter_start"
+/home/jovyan/thesis_storyline_new_repo/08A_office_HHI_China_exact_decomposition_quarterly.csv,0.02,"field, quarter, office_hhi, cn_office_share, filings, hhi_noncn, noncn_filings, noncn_offices, hhi_reconstructed"
+/home/jovyan/thesis_storyline_new_repo/13_evidence_scoreboard.csv,0.01,"chapter, scope, evidence, caveat"
+/home/jovyan/thesis_storyline_new_repo/08_office_geography_gap_HAC.csv,0.0,"outcome, window, effect, se, p, ci_low, ci_high, n_pre, n_post, min_score_coverage, status, r2_gap"
+/home/jovyan/thesis_storyline_new_repo/08C_geo_robustness_continuous_trends_HAC_FDR.csv,0.04,"source, outcome, control, n_quarters, first_quarter, last_quarter, slope_gap_per_quarter, slope_se_HAC, slope_p_HAC, slope_CI95_lower, slope_CI95_upper, mean_gap_first_four, mean_gap_last_four, last_minus_first_four, r2_gap_trend, p_bh_all_exploratory_tests"
+/home/jovyan/thesis_storyline_new_repo/11_small_large_triple_contrast.csv,0.0,"scope, test, effect, se, p, ci_low, ci_high, n_pre, n_post, min_score_coverage, status, r2_gap"
+/home/jovyan/thesis_storyline_new_repo/07_china_reselection_audit.csv,0.0,"all_families, cn_first_families, all_non_cn_family_count, lost_without_noncn_application, reselected_representative_count, reselected_with_new_score, overall_all_coverage, overall_noncn_coverage"
+/home/jovyan/thesis_storyline_new_repo/08D_equal_family_rarefied_quarterly_HHI.csv,0.02,"field, quarter, hhi, hhi_rarefaction_sd, p025_draws, p975_draws, n_families, sample_n, replications, followup_days"
+/home/jovyan/thesis_storyline_new_repo/06_field_quarter_panel_all_outcomes.csv,0.12,"scope, field, quarter, n_families, n_scored, n_ai, mean_score, coverage, ai_share_pp, mean_ai_score_100, quarter_start, log1p_families, log1p_scored, phase"
+/home/jovyan/thesis_storyline_new_repo/05_sdid_donor_weights.csv,0.02,"scope, post_end, pseudo_treated, donor, weight"
+/home/jovyan/thesis_storyline_new_repo/10_small_large_zero_quarterly.csv,0.12,"scope, field, quarter, size_bin, n_families, n_scored, n_ai, ai_share_pp, quarter_start"
+/home/jovyan/thesis_storyline_new_repo/08F_family_size_early_recent_family_weighted_levels.csv,0.22,"sample, followup_days, maturity_mode, outcome, period, field, n_families, value, first_quarter, last_quarter, n_quarters"
+/home/jovyan/thesis_storyline_new_repo/08D_rarefied_HHI_gap_continuous_trends.csv,0.0,"source, outcome, control, n_quarters, first_quarter, last_quarter, slope_gap_per_quarter, slope_se_HAC, slope_p_HAC, slope_CI95_lower, slope_CI95_upper, mean_gap_first_four, mean_gap_last_four, last_minus_first_four, r2_gap_trend"
+/home/jovyan/thesis_storyline_new_repo/08E_family_size_maturity_and_source_audit.csv,0.0,"followup_days, maturity_mode, sample, status, last_fully_mature_quarter, n_quarters, n_families, first_filing_cohort_start, application_source, note"
+/home/jovyan/thesis_storyline_new_repo/08F_family_size_trends_HAC_BH.csv,0.09,"sample, followup_days, maturity_mode, outcome, control, application_source, n_quarters, first_quarter, last_quarter, slope_gap_per_quarter, slope_se_HAC, p_HAC, ci95_low, ci95_high, gap_first_4, gap_last_4, delta_gap_last_minus_first_4, p_BH_all_family_size_tests"
+/home/jovyan/thesis_storyline_new_repo/08_field_quarter_filing_authority_HHI.csv,0.02,"field, quarter, office_hhi, n_filing_offices, filings, cn_office_share, ep_office_share, wo_office_share, effective_offices, quarter_start"
+/home/jovyan/thesis_storyline_new_repo/04_candidate_break_scan_descriptive.csv,0.01,"scope, comparison, candidate_quarter, gap_change_pp, within_phase_sse"
+/home/jovyan/thesis_storyline_new_repo/04_alphafold_vs_chatgpt.csv,0.01,"scope, comparison, event, spec, effect, se, p, ci_low, ci_high, n_pre, n_post, min_score_coverage, status, r2_gap"
+/home/jovyan/thesis_storyline_new_repo/01A_overlap_summary.csv,0.0,"sample, observations, single_field, multiple_fields, multiple_fields_pct, exactly_two_fields, three_or_more_fields, mean_fields_per_observation"
+/home/jovyan/thesis_storyline_new_repo/06_intervention_free_field_trends.csv,0.01,"scope, field, n_quarters, n_scored_total, slope_pp_per_year, se_pp_per_year, p_slope, first_four_mean_pp, last_four_mean_pp, first_to_last_four_change_pp, r2_linear_seasonal, interpretation"
+/home/jovyan/thesis_storyline_new_repo/16_docdb_family_count_trends/13_event_specific_count_donor_weights.csv,0.01,"scope, benchmark, event, placebo, donor, weight"
+/home/jovyan/thesis_storyline_new_repo/16_docdb_family_count_trends/03_count_synthetic_prefit.csv,0.0,"scope, fit, pre_end, status, n_pre, synthetic_pre_rmse_index, semiconductor_pre_rmse_index, equal_five_pre_rmse_index"
+/home/jovyan/thesis_storyline_new_repo/16_docdb_family_count_trends/12_count_event_and_placebo_tests.csv,0.02,"scope, benchmark, event, placebo, spec, effect, se, p, ci_low, ci_high, r2, n, n_pre, n_post, status, p_holm"
+/home/jovyan/thesis_storyline_new_repo/16_docdb_family_count_trends/02_count_synthetic_weights.csv,0.0,"scope, fit, pre_end, donor, weight"
+/home/jovyan/thesis_storyline_new_repo/16_docdb_family_count_trends/16_count_placebo_cutoff_table.csv,0.0,"Scope, Benchmark, Placebo 2020Q1, Placebo 2020Q3, AlphaFold extended to 2023, ChatGPT to 2023"
+/home/jovyan/thesis_storyline_new_repo/16_docdb_family_count_trends/11_count_pretrend_tests.csv,0.01,"scope, benchmark, event, placebo, effect, se, p, ci_low, ci_high, r2, n, pre_rmse, status, pre_end, p_holm"
+/home/jovyan/thesis_storyline_new_repo/16_docdb_family_count_trends/08_absolute_biotech_synthetic.csv,0.01,"scope, quarter, biotech_count, synthetic_count, biotech_count_rolling4, synthetic_count_rolling4"
+/home/jovyan/thesis_storyline_new_repo/16_docdb_family_count_trends/01_quarterly_family_counts_and_indices.csv,0.03,"quarter, scope, biotech_count, semiconductor_count, biotech_index, semiconductor_index, equal_five_index, count_biotechnology, index_biotechnology, count_semiconductors, index_semiconductors, count_pharmaceuticals, index_pharmaceuticals, count_electrical_machinery_energy, index_electrical_machinery_energy, count_engines_pumps_turbines, index_engines_pumps_turbines, count_civil_engineering, index_civil_engineering, synthetic_index_pre_ChatGPT, synthetic_index_pre_AlphaFold"
+/home/jovyan/thesis_storyline_new_repo/16_docdb_family_count_trends/14_count_tests_slide_table.csv,0.0,"Scope, Benchmark, Pre-AF p, AlphaFold short, AlphaFold extended, Pre-CGPT p, ChatGPT, Robust across 9 specs"
+/home/jovyan/thesis_storyline_new_repo/17_ai_share_synthetic_trends/03_ai_share_prefit.csv,0.0,"scope, weight_source, alignment_pp, synthetic_pre_RMSE_pp, semiconductor_pre_RMSE_pp"
+/home/jovyan/thesis_storyline_new_repo/17_ai_share_synthetic_trends/02_ai_share_donor_weights.csv,0.0,"scope, donor, weight, weight_source"
+/home/jovyan/thesis_storyline_new_repo/17_ai_share_synthetic_trends/01_quarterly_ai_share_paths.csv,0.01,"scope, quarter, biotechnology, semiconductors, synthetic_raw, synthetic_aligned"
+/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/04_checkpoint_vs_loaded.csv,0.12,"filing_year, appln_auth, n_applications_local, n_families_local, wipo_code, n_applications_reference, n_families_reference, _merge, n_applications_difference, n_families_difference, match"
+/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/02_checkpoint_membership_counts.csv,0.05,"appln_auth, n_applications, n_families, filing_year, wipo_code"
+/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/09_full_family_internal_reconciliation.csv,0.0,"expected_families, families_in_full_export, missing_families, extra_families_in_export, qualifying_apps_missing_in_full_export, qualifying_metadata_mismatches, dated_applications_in_selected_families_through_cutoff, export_rows_after_cutoff"
+/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/03_loaded_membership_counts.csv,0.05,"filing_year, appln_auth, n_applications, n_families, wipo_code"
+/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/15_origin_export_availability.csv,0.0,"scope, status, path, rows"
+/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/10_full_vs_qualifying_first_filing.csv,0.0,"field, mature, n_families, n_full_first_observed, n_earlier_full_date, n_different_first_id, n_qualifying_CN_first, n_full_CN_first, n_CN_status_changed, n_qual_nonCN_full_CN, n_qual_CN_full_nonCN"
+/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/11_full_vs_qualifying_nonCN_family_sets.csv,0.0,"qualifying_nonCN_families, full_export_nonCN_families, additional_full_export_nonCN_families, qualifying_nonCN_missing_in_full_export"
+/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/01_checkpoint_inventory.csv,0.0,"filing_year, wipo_code, status, raw_rows, invalid_id_family_or_date, wrong_year_or_outside_window, duplicate_membership_rows, metadata_conflict_ids, unknown_office_rows, valid_unique_applications"
+/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/07_score_coverage_by_scope_field_office_quarter.csv,1.73,"scope, field, appln_auth, quarter, n_families, n_scored, n_ai, n_unscored, score_coverage, mature"
+/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/00_audit_status.csv,0.0,"check, status, detail"
+/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/08_score_coverage_summary.csv,0.0,"scope, field, mature, n_families, n_scored, score_coverage"
+/home/jovyan/thesis_storyline_new_repo/00_data_completeness_audit/14_applicant_footprint_coverage.csv,0.05,"scope, field, quarter, mature, n_families, n_known_size, size_coverage"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/03_fresh_original_AIPat_scores.csv,189.06,"appln_id, ai_score"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_no_queries/02_EP_ALL_field_summary_with_coverage.csv,0.0,"sample, field, mature_18m, families, scored, ai_related, score_coverage, ai_share_percent"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_no_queries/01_EP_ALL_field_quarterly_with_coverage.csv,0.04,"sample, field, quarter, mature_18m, families, scored, ai_related, score_coverage, ai_share_percent, quarter_dt"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_merged_results/12_EP_ALL_small_vs_large_quarterly_OFFLINE_MERGED.csv,0.02,"sample, field, quarter, size_bin, families, scored, ai_families, share_pp, quarter_dt"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_merged_results/03_selection_size_and_score_coverage_audit.csv,0.01,"sample, field, size_bin, mature_18m, families, scored, ai_related, score_coverage"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_merged_results/01_EP_ALL_field_quarterly_OFFLINE_MERGED.csv,0.04,"sample, field, quarter, mature_18m, families, scored, ai_families, complete_size_histories, ai_share_pp, history_coverage"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_merged_results/12_EP_ALL_small_minus_large_gap_OFFLINE_MERGED.csv,0.01,"sample, field, quarter, large_11plus_prior_inventors, small_1_to_3_prior_inventors, small_minus_large_pp"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/20_score_coverage_pre_post_by_field.csv,0.01,"scope, field, phase, families, scored, positive, n_quarters, missing, coverage, observed_ai_share_pp"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/25_common_scored_families_quarterly_panel.csv,0.04,"field, quarter, families, scored, positive, scope, coverage, ai_share_pp, mature"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/06_biotech_minus_semiconductors_quarterly.csv,0.01,"quarter, biotech_pp, semi_pp, gap_pp, coverage_bio, coverage_semi, scope"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/31_alternative_pre_post_windows.csv,0.01,"scope, test, n_pre_quarters, n_post_quarters, effect_pp, se_hac, ci95_low, ci95_high, p_value_normal_approx, min_biotech_coverage, min_semi_coverage, coverage_warning, status"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/11_geography_yearly_hhi.csv,0.0,"year, hhi, n_authorities, applications, effective_authorities"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/33_ai_threshold_and_continuous_score_panel.csv,0.35,"scope, field, quarter, families, scored, coverage, measure, value_pp, mature"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/37_all_cnfirst_vs_other_by_field_quarter.csv,0.04,"field, quarter, cn_first, families, scored, positive, coverage, ai_share_pp, mature"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/05_pretrend_diagnostics.csv,0.0,"scope, pre_quarters, gap_slope_pp_per_quarter, hac_se, p_value_normal_approx"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/18_six_field_panel_gaps.csv,0.01,"quarter, biotech_pp, mean_other_five_pp, gap_pp, coverage_bio, coverage_semi, scope"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/22_missing_score_share_bounds_by_quarter.csv,0.1,"scope, field, quarter, families, scored, positive, coverage, ai_share_pp, mature, missing, phase, lowest_possible_pp, highest_possible_pp"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/10_geography_year_by_authority.csv,0.01,"year, appln_auth, applications"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/35_ai_threshold_quarterly_gaps.csv,0.06,"quarter, biotech_pp, semi_pp, gap_pp, coverage_bio, coverage_semi, scope, measure"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/34_ai_threshold_and_continuous_score_did.csv,0.0,"scope, test, n_pre_quarters, n_post_quarters, effect_pp, se_hac, ci95_low, ci95_high, p_value_normal_approx, min_biotech_coverage, min_semi_coverage, coverage_warning, status, measure, unit"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/26_common_sample_counts.csv,0.0,"comparison, common_scored_families"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/04_did_and_pre_period_placebo_results.csv,0.0,"scope, test, n_pre_quarters, n_post_quarters, effect_pp, se_hac, ci95_low, ci95_high, p_value_normal_approx, min_biotech_coverage, min_semi_coverage, coverage_warning, status"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/02_field_quarter_panel_EP_ALL_ALL_EX_CN.csv,0.09,"field, quarter, families, scored, positive, scope, coverage, ai_share_pp, mature, coverage_warning, quarter_start"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/21_noncn_replacement_score_coverage.csv,0.0,"field, phase, reselected, families, scored, coverage"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/01_scope_coverage.csv,0.0,"scope, families, scored, coverage, mature_families, mature_coverage, CN_representatives"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/12_geography_730day_family_breadth_distribution.csv,0.0,"breadth_bin, families, family_share_pct"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/29_binned_event_study.csv,0.0,"scope, bin, reference_bin, effect_pp, se_hac, ci95_low, ci95_high, p_value_normal_approx, n_quarters_in_bin"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/27_alternative_cn_and_matched_sample_did.csv,0.0,"scope, test, n_pre_quarters, n_post_quarters, effect_pp, se_hac, ci95_low, ci95_high, p_value_normal_approx, min_biotech_coverage, min_semi_coverage, coverage_warning, status"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/30_binned_event_study_prelead_joint_tests.csv,0.0,"scope, joint_lead_chi2_df2, approx_joint_leads_p_value, n_quarters"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/19_score_coverage_by_scope_field_quarter.csv,0.08,"scope, field, quarter, families, scored, positive, coverage, ai_share_pp, mature, missing, phase"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/40_china_mix_standardization_did.csv,0.0,"scope, test, n_pre_quarters, n_post_quarters, effect_pp, se_hac, ci95_low, ci95_high, p_value_normal_approx, min_biotech_coverage, min_semi_coverage, coverage_warning, status"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/38_cnfirst_pre_alpha_scored_weights.csv,0.0,"field, cn_first, baseline_scored, weight"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/23_did_missing_score_worst_case_bounds.csv,0.0,"scope, observed_scored_only_pp, missingness_lower_bound_pp, missingness_upper_bound_pp, n_pre_quarters, n_post_quarters, bound_contains_zero"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/09_geography_authority_rankings.csv,0.0,"authority, applications, distinct_families, application_share_pct"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/17_six_field_panel_twfe_sensitivity.csv,0.0,"scope, test, n_pre_quarters, n_post_quarters, effect_pp, se_hac, ci95_low, ci95_high, p_value_normal_approx, min_biotech_coverage, min_semi_coverage, coverage_warning, status"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/39_all_cnfirst_fixed_mix_standardization.csv,0.03,"field, quarter, weighted_share_pp, n_components, weight_total, families, scope, cn_first_family_share_pct, observed_all_share_pp, coverage, mature"
+/home/jovyan/integrated_ai_diffusion_outputs/matched_applicant_footprints/offline_did_panel_geography/13_geography_730day_breadth_by_cohort_year.csv,0.0,"first_qualifying_year, families, multi_authority_families, mean_distinct_authorities, multi_authority_share_pct"
+/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/05_event_models.csv,0.1,"scope, definition, outcome, window, model, term, beta, se, p, ci_low, ci_high, n_quarters, r2, relative_percent, p_holm"
+/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/04_quarterly_panel.csv,0.4,"scope, group, quarter, n_families, n_scored, n_english, n_mentions, n_pos_30, n_pos_50, n_pos_70, definition, score_coverage, english_coverage, mention_pp, ai_share_30_pp, ai_lower_30_pp, ai_upper_30_pp, ai_share_50_pp, ai_lower_50_pp, ai_upper_50_pp, ai_share_70_pp, ai_lower_70_pp, ai_upper_70_pp"
+/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/08_cluster_panel.csv,0.09,"scope, group, quarter, status, n, estimated_population, hhi, effective_clusters, top_cluster_share, outside_share, mean_centroid_dist"
+/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/08_cluster_calibration.csv,0.0,"scope, n_reference, n_clusters, calibration_n, cutoff, top_clusters"
+/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/09_semantic_trend_contrasts.csv,0.03,"kind, scope, design, status, outcome, n_quarters, n_pre, n_post, pre_gap, post_gap, post_minus_pre, beta_per_quarter, se, p, r2, p_holm"
+/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/05_year_event_and_pretrend.csv,0.04,"scope, definition, outcome, kind, year, beta, se, p, n"
+/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/07_novelty_panel.csv,0.22,"scope, group, quarter, design, status, n, estimated_population, n_ref, nearest_distance, knn_distance, centroid_distance, frontier_high"
+/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/00_status.csv,0.0,"task, state, detail"
+/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/03_coverage_by_scope_quarter_office.csv,0.21,"scope, quarter, appln_auth, n, ipc_coverage, cpc_coverage, english_abstract_coverage, score_coverage"
+/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/03_classification_crosswalk.csv,0.02,"scope, year, code_group, hybrid_group, n"
+/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/01_population_audit.csv,0.1,"scope, quarter, appln_auth, n_families"
+/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/05_ppml_point_estimates.csv,0.0,"scope, definition, beta, relative_percent, n, converged"
+/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/11_experiment_register.csv,0.0,"experiment, question, sample, time, model, outputs"
+/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/03_manual_validation.csv,0.27,"appln_id, era, code_group, hybrid_group, ipc, cpc, title, abstract, reviewer_group, reviewer_notes"
+/home/jovyan/thesis_storyline_z5_protein_frontier/unverified_local_01/07_convergence.csv,0.06,"scope, group, quarter, status, n, estimated_population, mean_pairwise_cosine, dispersion"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/01_field_quarter_scopes.csv,0.09,"scope, field, quarter, n_families, n_scored, n_ai, mean_score, coverage, ai_share_pp, mean_ai_score_100, quarter_start"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/16_full_history_china/10_extended_panel_contrasts.csv,0.02,"scope, comparison, outcome, effect, se, p, ci_low, ci_high, n_pre, n_post, min_score_coverage, status, r2_gap"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/16_full_history_china/04_event_and_placebo_models.csv,0.03,"scope, comparison, test, effect, se, p, ci_low, ci_high, n_pre, n_post, min_score_coverage, status, r2_gap"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/16_full_history_china/06_synthetic.csv,0.01,"status, scope, treated, post_end, effect_pp, pre_fit_rmse_pp, pre_gap_level_pp, post_gap_level_pp, n_donors, n_pre, n_post, unit_weights, time_weights"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/16_full_history_china/01_full_history_classification_by_field_quarter.csv,0.01,"field, quarter, families, full_first_known, changed_CN_status, full_first_noncn, full_has_noncn"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/16_full_history_china/09_longitudinal_field_trends.csv,0.0,"scope, field, n_quarters, slope_pp_per_year, p, r2"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/16_full_history_china/11_pooled_levels.csv,0.0,"scope, field, n_families, n_scored, n_ai, coverage, pooled_ai_share_pp"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/16_full_history_china/07_thresholds_new_scopes.csv,0.0,"scope, threshold, test, effect, se, p, ci_low, ci_high, n_pre, n_post, min_score_coverage, status, r2_gap"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/16_full_history_china/05_pretrends.csv,0.0,"scope, comparison, n_pre, slope_per_quarter, p_pretrend"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/16_full_history_china/02_sample_summary.csv,0.0,"scope, families, mature, scored, reselected, before_2018, coverage"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/16_full_history_china/03_quarterly_panel.csv,0.16,"scope, field, quarter, n_families, n_scored, n_ai, mean_score, coverage, ai_share_pp, mean_ai_score_100, quarter_start"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/16_full_history_china/08_missing_score_bounds.csv,0.0,"scope, post_end, lower_pp, upper_pp, zero_in_bounds"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/00_data_completeness_audit/04_checkpoint_vs_loaded.csv,0.12,"filing_year, appln_auth, n_applications_local, n_families_local, wipo_code, n_applications_reference, n_families_reference, _merge, n_applications_difference, n_families_difference, match"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/00_data_completeness_audit/02_checkpoint_membership_counts.csv,0.05,"appln_auth, n_applications, n_families, filing_year, wipo_code"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/00_data_completeness_audit/09_full_family_internal_reconciliation.csv,0.0,"expected_families, families_in_full_export, missing_families, extra_families_in_export, qualifying_apps_missing_in_full_export, qualifying_metadata_mismatches, dated_applications_in_selected_families_through_cutoff, export_rows_after_cutoff"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/00_data_completeness_audit/03_loaded_membership_counts.csv,0.05,"filing_year, appln_auth, n_applications, n_families, wipo_code"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/00_data_completeness_audit/10_full_vs_qualifying_first_filing.csv,0.0,"field, mature, n_families, n_full_first_observed, n_earlier_full_date, n_different_first_id, n_qualifying_CN_first, n_full_CN_first, n_CN_status_changed, n_qual_nonCN_full_CN, n_qual_CN_full_nonCN"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/00_data_completeness_audit/11_full_vs_qualifying_nonCN_family_sets.csv,0.0,"qualifying_nonCN_families, full_export_nonCN_families, additional_full_export_nonCN_families, qualifying_nonCN_missing_in_full_export"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/00_data_completeness_audit/01_checkpoint_inventory.csv,0.0,"filing_year, wipo_code, status, raw_rows, invalid_id_family_or_date, wrong_year_or_outside_window, duplicate_membership_rows, metadata_conflict_ids, unknown_office_rows, valid_unique_applications"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/00_data_completeness_audit/07_score_coverage_by_scope_field_office_quarter.csv,1.73,"scope, field, appln_auth, quarter, n_families, n_scored, n_ai, n_unscored, score_coverage, mature"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/00_data_completeness_audit/00_audit_status.csv,0.0,"check, status, detail"
+/home/jovyan/thesis_storyline_restart_resilient/cfde9d709b97ef8d2ec8/00_data_completeness_audit/08_score_coverage_summary.csv,0.0,"scope, field, mature, n_families, n_scored, score_coverage"
+/home/jovyan/model2/CNN_TEXT_CA.pth,416.1,
+/home/jovyan/training/PATSTAT/PATSTAT advanced/Basic patent analytics/5_Citation_analysis.ipynb,0.67,
+/home/jovyan/training/PATSTAT/PATSTAT advanced/Basic patent analytics/8_Exploring_indicators.ipynb,0.67,
+/home/jovyan/training/PATSTAT/PATSTAT advanced/Basic patent analytics/2_Patent_families_and_key_dates.ipynb,0.7,
+/home/jovyan/training/PATSTAT/PATSTAT advanced/Basic patent analytics/7_Filing_authorities_flows.ipynb,0.95,
+/home/jovyan/training/PATSTAT/PATSTAT advanced/Basic patent analytics/1_Priority_and_publication_dates.ipynb,1.07,
+/home/jovyan/training/PATSTAT/PATSTAT advanced/Basic patent analytics/6_Visualisation.ipynb,1.54,
+/home/jovyan/training/PATSTAT/PATSTAT advanced/Basic patent analytics/3_IPC_CPC_classifications.ipynb,1.07,
+/home/jovyan/training/PATSTAT/PATSTAT advanced/Basic patent analytics/4_Legal_events.ipynb,0.49,
+/home/jovyan/training/PATSTAT/PATSTAT advanced/PATSTAT in practice/1 - Evolution of sectors/evolution_technical_fields.ipynb,15.19,
+/home/jovyan/training/PATSTAT/PATSTAT advanced/PATSTAT in practice/2 - Emerging fields and focus on Europe/2-focus_on_Europe.ipynb,0.8,
+/home/jovyan/training/PATSTAT/PATSTAT advanced/PATSTAT in practice/3 - Time series and forecasting/DataLoading.ipynb,0.77,
+/home/jovyan/training/PATSTAT/PATSTAT advanced/PATSTAT in practice/3 - Time series and forecasting/N-BEATS.ipynb,0.49,
+/home/jovyan/training/PATSTAT/PATSTAT advanced/PATSTAT in practice/3 - Time series and forecasting/GDP.csv,0.21,"Entity, Code, Year, ny_gdp_mktp_pp_kd"
+/home/jovyan/training/PATSTAT/PATSTAT advanced/PATSTAT in practice/4 - Clustering of names/2023-09-28-elf-code-list-v1.5.csv,0.73,"ELF Code, Country of formation, Country Code (ISO 3166-1), Jurisdiction of formation, Country sub-division code (ISO 3166-2), Entity Legal Form name Local name, Language, Language Code (ISO 639-1), Entity Legal Form name Transliterated name (per ISO 01-140-10), Abbreviations Local language, Abbreviations transliterated, Date created YYYY-MM-DD (ISO 8601), ELF Status ACTV/INAC, Modification, Modification date YYYY-MM-DD (ISO 8601), Reason"
+/home/jovyan/training/PATSTAT/PATSTAT advanced/PATSTAT in practice/4 - Clustering of names/tokenization_and_more.ipynb,0.15,
+/home/jovyan/training/PATSTAT/Getting started/Basic queries and user interfaces.ipynb,0.12,
+/home/jovyan/training/PATSTAT/Getting started/Quick-start guide to PATSTAT SQL for Python - examples.ipynb,0.12,
+/home/jovyan/training/PATSTAT/Getting started/Quick-start guide to PATSTAT SQL - examples.ipynb,0.11,
+/home/jovyan/training/PATSTAT/Getting started/PATSTAT - overview and first steps.ipynb,2.35,
+/home/jovyan/training/PATSTAT/e-learning course materials/2 - PATSTAT - focus on applications.ipynb,0.02,
+/home/jovyan/training/PATSTAT/e-learning course materials/4 - PATSTAT - subqueries.ipynb,0.01,
+/home/jovyan/training/PATSTAT/e-learning course materials/3 - PATSTAT - persons.ipynb,0.03,
+/home/jovyan/training/PATSTAT/e-learning course materials/1 - PATSTAT - first queries.ipynb,0.01,
+/home/jovyan/training/PATSTAT/e-learning course materials/Exercises/E3 - PATSTAT EP Register and Global - joining.ipynb,0.05,
+/home/jovyan/training/PATSTAT/e-learning course materials/Exercises/E1 - PATSTAT EP Register - applicants.ipynb,0.04,
+/home/jovyan/training/PATSTAT/e-learning course materials/Exercises/E4 - PATSTAT Global - IPC classification.ipynb,0.02,
+/home/jovyan/training/PATSTAT/e-learning course materials/Exercises/E2 - PATSTAT EP Register - Unitary Patents.ipynb,0.1,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG742_EVENT_TEXT.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG707_PARTIES.ipynb,0.01,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG101_APPLN.ipynb,0.05,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG203_PROC_STEP_DATE.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG118_PREV_FILED_APPLN.ipynb,0.03,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG111_LICENSEE.ipynb,0.06,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG103_IPC.ipynb,0.03,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG127_PETITION_RVW.ipynb,0.03,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG107_PARTIES.ipynb,0.06,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG102_PAT_PUBLN.ipynb,0.05,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG202_PROC_STEP_TEXT.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG403_APPLN_STATUS.ipynb,0.01,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG741_APPLN_STATUS.ipynb,0.01,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG722_PROC_STEP_TEXT.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG731_EVENT_DATA.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG714_DATES.ipynb,0.01,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG701_APPLN.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG112_LICENSEE_STATES.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG108_APPLICANT_STATES.ipynb,0.03,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG135_TEXT.ipynb,0.01,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG110_TITLE.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG125_APPEAL.ipynb,0.04,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG128_LIMITATION.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG130_OPPONENT.ipynb,0.04,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG117_RELATION.ipynb,0.01,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG723_PROC_STEP_DATE.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG136_SEARCH_REPORT.ipynb,0.01,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG113_TERMS_OF_GRANT.ipynb,0.04,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG705_PLACES_OF_BUSINESS.ipynb,0.01,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG712_LICENSEE_STATES.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG711_LICENSEE.ipynb,0.05,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG201_PROC_STEP.ipynb,0.05,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG109_DESIGNATED_STATES.ipynb,0.03,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG301_EVENT_DATA.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG721_PROC_STEP.ipynb,0.01,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG114_DATES.ipynb,0.03,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG402_EVENT_TEXT.ipynb,0.01,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT EP Register/REG106_PRIOR.ipynb,0.04,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS209_APPLN_IPC.ipynb,0.05,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS222_APPLN_JP_CLASS.ipynb,0.03,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS216_APPLN_CONTN.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS212_CITATION.ipynb,0.11,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS231_INPADOC_LEGAL_EVENT.ipynb,0.15,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS803_LEGAL_EVENT_CODE.ipynb,0.04,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS211_PAT_PUBLN.ipynb,0.24,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS210_APPLN_N_CLS.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS901_TECHN_FIELD_IPC.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS230_APPLN_TECHN_FIELD.ipynb,0.01,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS227_PERS_PUBLN.ipynb,0.03,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS207_PERS_APPLN.ipynb,0.06,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS202_APPLN_TITLE.ipynb,0.02,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS215_CITN_CATEG.ipynb,0.03,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS226_PERSON_ORIG.ipynb,0.04,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS205_TECH_REL.ipynb,0.01,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS204_APPLN_PRIOR.ipynb,0.03,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS225_DOCDB_FAM_CPC.ipynb,0.05,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS201_APPLN.ipynb,0.43,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS904_NUTS.ipynb,0.03,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS229_APPLN_NACE_2.ipynb,0.03,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS214_NPL_PUBLN.ipynb,0.3,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS203_APPLN_ABSTR.ipynb,0.03,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS228_DOCDB_FAM_CITN.ipynb,0.01,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS224_APPLN_CPC.ipynb,0.01,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS206_PERSON.ipynb,0.21,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS902_IPC_NACE2.ipynb,0.01,
+/home/jovyan/training/PATSTAT/PATSTAT tables/PATSTAT Global/TLS801_COUNTRY.ipynb,0.03,
+/home/jovyan/training/Patent information others/General/Patent family trees/Divitree.ipynb,0.06,
+/home/jovyan/training/Patent information others/Open Patent Services/Getting started with OPS/OPS_library_Lesson_1_Introduction.ipynb,0.17,
+/home/jovyan/training/Patent information others/Open Patent Services/Getting started with OPS/OPS_library_Lesson_4_Image_method.ipynb,0.47,
+/home/jovyan/training/Patent information others/Open Patent Services/Getting started with OPS/OPS_library_Syntax_in_Annexe_Advanced_searches.ipynb,0.01,
+/home/jovyan/training/Patent information others/Open Patent Services/Getting started with OPS/OPS_library_Lesson_8_Register_search_method.ipynb,0.93,
+/home/jovyan/training/Patent information others/Open Patent Services/Getting started with OPS/OPS_library_Lesson_2_Published_data_method.ipynb,0.16,
+/home/jovyan/training/Patent information others/Open Patent Services/Getting started with OPS/OPS_library_Lesson_3_Family_method.ipynb,0.19,
+/home/jovyan/training/Patent information others/Open Patent Services/Getting started with OPS/OPS_library_Lesson_6_Published_data_search_method.ipynb,3.53,
+/home/jovyan/training/Patent information others/Open Patent Services/Getting started with OPS/OPS_library_Lesson_7_Register_method.ipynb,0.7,
+/home/jovyan/training/Patent information others/Open Patent Services/Getting started with OPS/OPS_library_Lesson_5_Number_method.ipynb,0.02,
+/home/jovyan/training/EP full-text data/epFulltext_4.ipynb,0.1,
+/home/jovyan/training/EP full-text data/epFulltext_3.ipynb,0.01,
+/home/jovyan/training/EP full-text data/epFulltext_2.ipynb,0.05,
+/home/jovyan/training/EP full-text data/EP full-text data exercises.ipynb,0.03,
+/home/jovyan/training/EP full-text data/Getting started with EP full-text data.ipynb,8.64,
+/home/jovyan/training/EP full-text data/epFulltext_1.ipynb,0.13,
+/home/jovyan/thesis_storyline_paecter/04_unresolved_text_query_ids.csv,0.0,appln_id
+/home/jovyan/thesis_storyline_paecter/12_portfolio_centroid_similarity.csv,0.07,"scope, year, dimension, group_a, group_b, n_a, n_b, centroid_similarity"
+/home/jovyan/thesis_storyline_paecter/01_requested_text_ids.csv,1.36,appln_id
+/home/jovyan/thesis_storyline_paecter/12_biotech_descriptive_gaps.csv,0.52,"scope, cutoff, text_mode, outcome, comparison, quarter, phase, gap, min_text_coverage"
+/home/jovyan/thesis_storyline_paecter/12_biotech_continuous_trends_HAC.csv,0.11,"scope, cutoff, text_mode, outcome, comparison, period, status, n_quarters, first_quarter, last_quarter, slope_per_quarter, se_hac, ci_low, ci_high, p_hac, p_bh_all_exploratory"
+/home/jovyan/thesis_storyline_paecter/08_novelty_reference_support.csv,0.03,"scope, field, year, cutoff, reference, n_focal, n_reference, per_year"
+/home/jovyan/thesis_storyline_paecter/04_unresolved_text_fields.csv,0.0,"appln_id, kind"
+/home/jovyan/thesis_storyline_paecter/03_text_conflicts.csv,0.0,"id, kind, source, value"
+/home/jovyan/thesis_storyline_paecter/12_biotech_gap_period_summary.csv,0.03,"scope, cutoff, text_mode, outcome, comparison, phase, mean, count"
+/home/jovyan/thesis_storyline_paecter/07_convergence_dispersion.csv,0.82,"scope, field, period, frequency, cutoff, text_mode, n_ai, n_embedded, coverage, convergence, dispersion, baseline_centroid_distance, n_baseline, truncation_share"
+/home/jovyan/thesis_storyline_paecter/08_patent_novelty.csv,53.25,"scope, field, year, quarter, appln_id, docdb_family_id, appln_auth, ai_score, text_status, cutoff, reference, n_reference, backward_similarity, novelty, max_backward_similarity, nearest_prior_appln_id"
+/home/jovyan/thesis_storyline_paecter/05_text_status_by_application.csv,4.91,"appln_id, status, usable, title_lookup_unresolved"
+/home/jovyan/thesis_storyline_paecter/01_population_score_coverage.csv,0.4,"field, year, appln_auth, n_families, n_scored, n_ai_primary, scope, score_coverage"
+/home/jovyan/thesis_storyline_paecter/05_text_coverage_by_stratum.csv,0.11,"scope, field, year, appln_auth, text_status, n_families"
+/home/jovyan/thesis_storyline_paecter/09_novelty_panel.csv,0.03,"scope, field, year, cutoff, reference, n, mean_novelty, median_novelty, mean_backward_similarity, n_reference, n_ai, n_embedded, novelty_coverage"
+/home/jovyan/thesis_storyline_paecter/02_text_source_inventory.csv,0.0,"path, columns, eligible_schema, size_bytes"
+/home/jovyan/thesis_storyline_paecter/06_embedding_index.csv,13.66,"appln_id, key, vector_row, n_tokens, status"
+/home/jovyan/thesis_storyline_paecter/vectors.npy,542.4,
+/home/jovyan/thesis_storyline_paecter/15_confidence_intervals/07_formal_HAC_trend_results.csv,0.0,"scope, cutoff, text_mode, outcome, comparison, period, status, n_quarters, first_quarter, last_quarter, slope_per_quarter, se_hac, ci_low, ci_high, p_hac, p_bh_all_exploratory"
+/home/jovyan/thesis_storyline_paecter/15_confidence_intervals/11_backward_novelty_ALL_EP_EX_CN_CI.csv,0.01,"scope, field, year, n, mean_novelty, sd, se, ci_low, ci_high"
+/home/jovyan/thesis_storyline_paecter/15_confidence_intervals/01_paecter_quarterly_confidence_intervals.csv,0.16,"scope, field, period, date, cutoff, text_mode, n_embedded, n_baseline, convergence, convergence_se, convergence_ci_low, convergence_ci_high, dispersion, dispersion_se, dispersion_ci_low, dispersion_ci_high, baseline_centroid_distance, baseline_centroid_distance_se, baseline_centroid_distance_ci_low, baseline_centroid_distance_ci_high"
+/home/jovyan/thesis_storyline_paecter/15_confidence_intervals/05_backward_novelty_CI.csv,0.01,"scope, field, year, n, mean_novelty, sd, se, ci_low, ci_high"
+/home/jovyan/thesis_storyline_paecter/16_english_text_coverage/01_unique_application_coverage.csv,0.0,"n_requested_apps, n_english_abstract, n_title_and_abstract, n_usable, n_embedded, n_unresolved, n_confirmed_no_english_abstract, english_abstract_coverage, title_and_abstract_coverage, usable_coverage, embedded_coverage"
+/home/jovyan/thesis_storyline_paecter/16_english_text_coverage/02_coverage_scope_field_year_office.csv,0.74,"scope, field, year, appln_auth, n_families, n_scored, n_ai_primary, n_title_abstract, n_abstract_only, n_queried_no_english_abstract, n_unresolved, n_requested, n_english_abstract, n_usable, n_embedded, primary_english_lower_n, primary_english_upper_n, primary_embedded_lower_n, primary_embedded_upper_n, primary_english_exact_n, primary_embedded_exact_n, score_coverage, requested_english_abstract_coverage, requested_title_abstract_coverage, requested_embedding_coverage, primary_english_lower, primary_english_upper, primary_embedding_lower, primary_embedding_upper, primary_english_exact, primary_embedding_exact"
+/home/jovyan/thesis_storyline_paecter/16_english_text_coverage/04_coverage_by_office.csv,0.02,"scope, appln_auth, n_families, n_scored, n_ai_primary, n_requested, n_title_abstract, n_abstract_only, n_queried_no_english_abstract, n_unresolved, n_english_abstract, n_usable, n_embedded, primary_english_lower_n, primary_english_upper_n, primary_embedded_lower_n, primary_embedded_upper_n, score_coverage, requested_english_abstract_coverage, requested_title_abstract_coverage, requested_embedding_coverage, primary_english_lower, primary_english_upper, primary_embedding_lower, primary_embedding_upper, primary_english_exact, primary_embedding_exact"
+/home/jovyan/thesis_storyline_paecter/16_english_text_coverage/05_coverage_by_office_year.csv,0.12,"scope, appln_auth, year, n_families, n_scored, n_ai_primary, n_requested, n_title_abstract, n_abstract_only, n_queried_no_english_abstract, n_unresolved, n_english_abstract, n_usable, n_embedded, primary_english_lower_n, primary_english_upper_n, primary_embedded_lower_n, primary_embedded_upper_n, score_coverage, requested_english_abstract_coverage, requested_title_abstract_coverage, requested_embedding_coverage, primary_english_lower, primary_english_upper, primary_embedding_lower, primary_embedding_upper, primary_english_exact, primary_embedding_exact"
+/home/jovyan/thesis_storyline_paecter/16_english_text_coverage/03_coverage_by_scope.csv,0.0,"scope, n_families, n_scored, n_ai_primary, n_requested, n_title_abstract, n_abstract_only, n_queried_no_english_abstract, n_unresolved, n_english_abstract, n_usable, n_embedded, primary_english_lower_n, primary_english_upper_n, primary_embedded_lower_n, primary_embedded_upper_n, score_coverage, requested_english_abstract_coverage, requested_title_abstract_coverage, requested_embedding_coverage, primary_english_lower, primary_english_upper, primary_embedding_lower, primary_embedding_upper, primary_english_exact, primary_embedding_exact"
+/home/jovyan/thesis_storyline_paecter/16_english_text_coverage/06_coverage_by_field_office.csv,0.12,"scope, field, appln_auth, n_families, n_scored, n_ai_primary, n_requested, n_title_abstract, n_abstract_only, n_queried_no_english_abstract, n_unresolved, n_english_abstract, n_usable, n_embedded, primary_english_lower_n, primary_english_upper_n, primary_embedded_lower_n, primary_embedded_upper_n, score_coverage, requested_english_abstract_coverage, requested_title_abstract_coverage, requested_embedding_coverage, primary_english_lower, primary_english_upper, primary_embedding_lower, primary_embedding_upper, primary_english_exact, primary_embedding_exact"
+/home/jovyan/thesis_storyline_z6_epo/v2/01_raw_protein_publication_month_route.csv,0.02,"month, auth, route, publications"
+/home/jovyan/thesis_storyline_z6_epo/v2/01_sequence_parse_audit.csv,0.01,"file, aa_seen, kept, invalid_aa"
+/home/jovyan/thesis_storyline_z6_epo/v2/05_matching_coverage_by_year.csv,0.0,"year, auth, unique_sequences, exact_eligible, families, exact_eligible_families"
+/home/jovyan/thesis_storyline_z6_epo/v2/00_status.csv,0.0,"stage, detail"
+/home/jovyan/thesis_storyline_z6_epo/v2/02_publication_match_by_year.csv,0.0,"auth, pubyear, size, sum, mean"
+/home/jovyan/thesis_storyline_z6_epo/v2/06_protein_year_descriptives.csv,0.01,"year, n_proteins, n_families, n_pairs, first_observed_proteins, first_observed_share, established_pair_share, hhi, scope, method, window"
+/home/jovyan/thesis_storyline_z6_epo/v2/03_sequence_year_panel.csv,0.0,"year, n_families, n_sequences, n_pairs, sequences_per_family, scope, window"
+/home/jovyan/thesis_storyline_z6_epo/v2/01_raw_publication_year_route.csv,0.0,"year, auth, route, publications"
+/home/jovyan/thesis_storyline_z6_epo/v2/01_parsed_publication_coverage.csv,0.0,"year, auth, n_source_keys, n_parsed_keys, share"
+/home/jovyan/thesis_storyline_z6_epo/v2/00_input_manifest.csv,0.02,"path, bytes, sha256"
+/home/jovyan/thesis_storyline_z6_epo/v2/01_package_week_gaps.csv,0.0,missing_or_unidentified_week
+/home/jovyan/thesis_storyline_z6_epo/v2/01_raw_protein_publication_year_route.csv,0.0,"year, auth, route, publications"
+/home/jovyan/thesis_storyline_z6_epo/v2/01_raw_member_audit.csv,0.37,"member, route, week, publication_headers, bad_headers, aa, bp, orphan_or_unknown_sq, first_year, last_year, bad_examples"
+/home/jovyan/thesis_storyline_z6_epo/v2/05_match_methods.csv,0.0,"method, n"
+/home/jovyan/thesis_storyline_z6_epo/v2/02_source_date_conflicts.csv,0.0,"auth, nr, kind"
+/home/jovyan/thesis_storyline_z6_epo/v2/08_pdb_pre2021.csv,0.17,"accession, pdb_pre2021"
+/home/jovyan/thesis_storyline_z6_epo/v2/02_ambiguous_publications.csv,0.0,"auth, nr, kind"
+/home/jovyan/thesis_storyline_z6_epo/v2/05_matching_coverage.csv,0.0,"tag, auth, unique_sequences, exact, exact_or_fragment"
+/home/jovyan/thesis_storyline_z6_epo/v1/01_raw_protein_publication_month_route.csv,0.0,"month, auth, route, publications"
+/home/jovyan/thesis_storyline_z6_epo/v1/01_raw_publication_year_route.csv,0.0,"year, auth, route, publications"
+/home/jovyan/thesis_storyline_z6_epo/v1/00_input_manifest.csv,0.02,"path, bytes, sha256"
+/home/jovyan/thesis_storyline_z6_epo/v1/01_package_week_gaps.csv,0.0,missing_or_unidentified_week
+/home/jovyan/thesis_storyline_z6_epo/v1/01_raw_protein_publication_year_route.csv,0.0,"year, auth, route, publications"
+/home/jovyan/thesis_storyline_z6_epo/v1/01_raw_member_audit.csv,0.07,"member, route, week, publication_headers, bad_headers, aa, bp, orphan_or_unknown_sq, first_year, last_year, bad_examples"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/04_quarterly_slope_gaps.csv,0.01,"quarter, slope_gap_pp, identity_kind, variant, outcome"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/04_continuous_milestone_models.csv,0.01,"identity_kind, variant, outcome, event, spec, n_pre, n_post, pretrend_p, beta_pp, se, p, lo, hi, n, resid_df, status, p_holm"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/03_portfolio_group_summary.csv,0.0,"identity_kind, baseline, field, portfolio_group, n, scored, positive, ai_share_pp, score_coverage_pct, wilson_lo, wilson_hi, score_lo_pp, score_hi_pp"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/02_annual_portfolio_coverage.csv,0.0,"identity_kind, baseline, field, year, n, history_known, scored, positive, no_applicant_link_rows, no_valid_identity, partial_linkage, tied_largest_portfolio, zero_observed, low, larger, multi_applicant, portfolio_coverage_pct, score_coverage_pct"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/05_pooled_DDD_bounds.csv,0.0,"identity_kind, event, status, pooled_DDD_pp, missing_score_lo_pp, missing_score_hi_pp, missing_identity_and_score_lo_pp, missing_identity_and_score_hi_pp"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/02_coverage_selection_AI_share.csv,0.0,"identity_kind, baseline, field, year, history_known, n, scored, positive, ai_share_pp, score_coverage_pct, wilson_lo, wilson_hi, score_lo_pp, score_hi_pp"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/02_exact_old_footprint_overlap.csv,0.0,"field, year, matched_old, n, old_known, new_known"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/01_primary_EP_reconciliation.csv,0.01,"field, quarter, new_families, new_scored, new_positive, n_families, n_scored, n_ai, new_families_difference, new_scored_difference, new_positive_difference"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/05_binned_support.csv,0.0,"identity_kind, min_scored, quarter, biotech_low, biotech_larger, semiconductor_low, semiconductor_larger, all_four_supported"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/00_input_manifest.csv,0.0,"role, path, bytes, sha256"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/03_quarterly_portfolio_groups.csv,0.05,"identity_kind, baseline, field, quarter, portfolio_group, n, scored, positive, ai_share_pp, score_coverage_pct, wilson_lo, wilson_hi, score_lo_pp, score_hi_pp"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/03_portfolio_stock_distribution.csv,0.0,"identity_kind, baseline, field, year, n, median, mean, p10, p90, p99, maximum"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/03_annual_portfolio_groups.csv,0.02,"identity_kind, baseline, field, year, portfolio_group, n, scored, positive, ai_share_pp, score_coverage_pct, wilson_lo, wilson_hi, score_lo_pp, score_hi_pp, share_all_families_pct, share_AI_positive_families_pct"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/01_reconstructed_EP_panel.csv,0.0,"field, quarter, new_families, new_scored, new_positive"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/00_cache_run_summary.csv,0.0,"role, key, rows, cache_hit, bytes"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/99_execution_status.csv,0.0,"section, status, detail"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/04_quarterly_continuous_slopes.csv,0.03,"identity_kind, variant, outcome, field, quarter, n_scored, n_selected_identities, n_distinct_stocks, slope_pp_per_log_stock, status, pre_p99_cap_stock"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/05_binned_milestone_models.csv,0.0,"identity_kind, min_scored, event, spec, n_pre, n_post, pretrend_p, beta_pp, se, p, lo, hi, n, resid_df, status, p_holm"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/05_binned_quarterly_gaps.csv,0.0,"quarter, gap_pp, identity_kind, min_scored"
+/home/jovyan/Z8_applicant_portfolio_outputs/run_20261224_143112_030217/05_pooled_cells.csv,0.0,"field, group, period, n, scored, positive, ai_share_pp, score_coverage_pct, wilson_lo, wilson_hi, score_lo_pp, score_hi_pp, identity_kind, event"

@@ -1,0 +1,50 @@
+section,status,detail
+PATSTAT edition,BLOCKED,No independently documented PATSTAT edition/extraction date supplied. Configured cutoff is not release verification.
+Primary quarterly source,CHECKED,"thesis_storyline_new_repo/01_field_quarter_scopes.csv; 672 unique cells; actual source values read, no raw membership inference"
+Primary family-quarter counts,COMPUTED,672 saved disjoint scope-field-quarter cells; original application x field membership was not reconstructed.
+Application-level priority and reselection,BLOCKED,"Inventory contains scoped representative and full-family history files, but no verified original application × WIPO membership. Reuse earlier audits instead of pretending representatives are members."
+Existing family/maturity/China audits,REUSED,"14 archived tables, separated from new estimates; source edition not independently proven"
+Office-specific score coverage,COMPUTED,Counted explicit reported scored/family denominators; zero coverage does not establish provider exclusion.
+Full-history definition sensitivity,COMPUTED,Validated archived history panel counts for common regression specification; does not independently reconstruct membership.
+01 family and maturity audit (repo-bound),COMPUTED,See exported tables; computation is not proof of completeness or identification.
+EP representative population,REVIEW,"Prior EP file differs from primary panel; size and maturity outputs use this prior cohort, not claimed as population-wide."
+EP publication-date subset,REVIEW,"all_family_applications.csv.gz: missing ['publication_date']; headers ['docdb_family_id', 'appln_id', 'appln_filing_date', 'appln_auth']"
+EP observed publication maturity,BLOCKED,Neither EP representative file nor full history contains a recognized publication date.
+01 EP representative reconciliation,COMPUTED,See exported tables; computation is not proof of completeness or identification.
+Independent full-history row recomputation,BLOCKED,Disabled by configuration to limit RAM. Existing prior full-history audits and panels are reused; change flag only if needed.
+03 harmonized benchmark & diffusion,COMPUTED,See exported tables; computation is not proof of completeness or identification.
+OECD historical pretrends,BLOCKED,Original monthly group counts not supplied. Archived results separated from new WIPO estimates.
+Independent classifier,BLOCKED,Need application representatives and independently produced scores.
+Buffered breadth / HHI trends,COMPUTED,"Re-estimated from named existing quarterly measures; prior weighting preserved, unknown weighting labeled; no raw lifetime-size claim."
+Prior family breadth / geography evidence,REUSED,8 existing tables separated from new estimates.
+04 family breadth / HHI (repo-bound),COMPUTED,See exported tables; computation is not proof of completeness or identification.
+05 EP-only applicant footprint (repo-bound),ERROR,"ValueError: Unrecognized size categories: <StringArray>
+[  'large_11plus_prior_inventors',             'history_incomplete',
+ 'medium_4_to_10_prior_inventors',      'no_observed_prior_history',
+   'small_1_to_3_prior_inventors']
+Length: 5, dtype: string"
+Saved semantic source thesis_storyline_paecter/15_confidence_intervals/01_paecter_quarterly_confidence_intervals.csv,REVIEW,Unrecognized semantic field/quarter
+Saved semantic source thesis_storyline_paecter/07_convergence_dispersion.csv,REVIEW,Unrecognized semantic field/quarter
+Saved semantic source thesis_storyline_paecter/12_portfolio_centroid_similarity.csv,REVIEW,"thesis_storyline_paecter/12_portfolio_centroid_similarity.csv: missing scope/field/quarter/n (headers ['scope', 'year', 'dimension', 'group_a', 'group_b', 'n_a', 'n_b', 'centroid_similarity'])"
+Prior-design novelty endpoint changes,COMPUTED,71 paired scope/field/threshold comparisons; does not establish harmonized reference size.
+PaECTER metadata candidate thesis_storyline_paecter/06_embedding_index.csv,REVIEW,"thesis_storyline_paecter/06_embedding_index.csv: missing ['docdb_family_id', 'field', 'scope', 'score']; headers ['appln_id', 'key', 'vector_row', 'n_tokens', 'status']"
+PaECTER metadata candidate thesis_storyline_paecter/01_requested_text_ids.csv,REVIEW,"thesis_storyline_paecter/01_requested_text_ids.csv: missing ['docdb_family_id', 'field', 'scope', 'score']; headers ['appln_id']"
+PaECTER metadata candidate thesis_storyline_paecter/05_text_status_by_application.csv,REVIEW,"thesis_storyline_paecter/05_text_status_by_application.csv: missing ['docdb_family_id', 'field', 'scope', 'score']; headers ['appln_id', 'status', 'usable', 'title_lookup_unresolved']"
+Recovered PaECTER scope ALL,CHECKED,"Exact draft biotech count 9424, unique scoped family keys and matched vector IDs"
+Recovered PaECTER scope EP,CHECKED,"Exact draft biotech count 2156, unique scoped family keys and matched vector IDs"
+PaECTER EX-CN common cohort,BLOCKED,No independently recovered EX-CN representative metadata; retain saved EX-CN semantic contrast instead.
+PaECTER vector bounds,CHECKED,138853/138853 scoped rows have in-bounds indices; vectors read via memory map
+PaECTER microdata and common reference novelty,COMPUTED,Same scoped cohort keys checked against draft biotech counts; fixed-size repeated references where supported.
+Non-AI comparison,BLOCKED,Source text cohort selected at AIPat ≥0.30; genuinely non-AI reference coverage remains incomplete.
+Public-date novelty reference,BLOCKED,No aligned earlier publication dates in scoped metadata.
+06 semantic direction and novelty (repo-bound),COMPUTED,See exported tables; computation is not proof of completeness or identification.
+Z6 WIPO mapping,REVIEW,Assignment taken from prior ALL representative export; unmatched families remain unknown and mapped biotech subset is selection-sensitive.
+Z6 point replication,CHECKED,9/9 selected point coefficients agree; see prior full validation for 114 coefficients
+Independent archive completeness,BLOCKED,Need official historical week catalogue; internal 205/205 is not completeness.
+Historical UniProt cohort,BLOCKED,"No dated historical reviewed canonical sequence snapshot, so retrospective saturation remains."
+PDB provenance,BLOCKED,No independently sourced pre-2021 accession mapping.
+Fragment matching,BLOCKED,Need separately computed validated fragment matches; exact exported pairs cannot recover them.
+Raw listing-size sensitivity,BLOCKED,"Removal above uses matched protein counts per family, not true raw sequence counts; need listing-level exports for raw audit."
+Raw archive replication,BLOCKED,Existing bundle excludes raw archives; no independent parser replication or recovered missing weeks. No redownload attempted.
+07 Z6 protein-level corrections,COMPUTED,See exported tables; computation is not proof of completeness or identification.
+Previously executed Z6 validation status,COMPUTED,See exported tables; computation is not proof of completeness or identification.

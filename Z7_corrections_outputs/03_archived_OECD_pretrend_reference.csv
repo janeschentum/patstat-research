@@ -1,0 +1,4 @@
+definition,scope,slope_p,joint_p,reject_joint_5pct,source
+OECD 2018 / H01L,ALL,0.2795,0.1447,False,"draft Table 1, archived; not re-estimated"
+OECD 2018 / H01L,EP,0.4551,0.5021,False,"draft Table 1, archived; not re-estimated"
+OECD 2003 / H01L,ALL,0.0079,0.0006,True,"draft Table 1, archived; not re-estimated"

@@ -1,0 +1,65 @@
+{
+  "purpose": "pre-run data-modelling assumptions (not verified database coverage)",
+  "patstat_source": "PATSTAT Global PROD (live at query time)",
+  "patstat_source_tag_user_supplied": "PROD_release_unspecified_v1",
+  "filing_date_column": "TLS201_APPLN.appln_filing_date",
+  "observation_date_basis": "earliest qualifying in-window six-field family filing",
+  "actual_publication_date_filter": false,
+  "publication_maturity_is_proxy_only": true,
+  "raw_filing_start_inclusive": "2018-01-01",
+  "raw_filing_end_inclusive": "2026-09-09",
+  "publication_maturity_months": 18,
+  "publication_maturity_boundary": "2025-03-09",
+  "last_complete_quarter_for_figures": "2024Q4",
+  "cohort_export_contains_immature_filings": true,
+  "alphafold_marker": "2021-07-22",
+  "chatgpt_chart_marker": "2022-11-30",
+  "post_event_window_implemented": false,
+  "technology_selection_source": "TLS230_APPLN_TECHN_FIELD (WIPO 35 fields)",
+  "technology_fields_in_priority_order": [
+    {
+      "field": "biotechnology",
+      "wipo_techn_field_nr": 15
+    },
+    {
+      "field": "semiconductors",
+      "wipo_techn_field_nr": 8
+    },
+    {
+      "field": "pharmaceuticals",
+      "wipo_techn_field_nr": 16
+    },
+    {
+      "field": "electrical_machinery_energy",
+      "wipo_techn_field_nr": 1
+    },
+    {
+      "field": "engines_pumps_turbines",
+      "wipo_techn_field_nr": 27
+    },
+    {
+      "field": "civil_engineering",
+      "wipo_techn_field_nr": 35
+    }
+  ],
+  "ep_sample_rule": "appln_auth == EP; earliest qualifying EP application per DOCDB family",
+  "all_sample_rule": "earliest qualifying application at any authority per DOCDB family",
+  "applicant_history_cutoff_rule": "strictly before min(qualifying family filing, AlphaFold date)",
+  "applicant_history_source": "all-authority/all-field applicant-inventor pairs since 1900-01-01",
+  "small_prior_inventors": "1-3",
+  "medium_prior_inventors": "4-10",
+  "large_prior_inventors": "11+",
+  "ai_positive_threshold": 0.5,
+  "min_scored_families_per_plotted_cell": 10,
+  "ai_score_denominator": "successfully scored nonempty English representative abstracts",
+  "chart_selected_fields": [
+    "biotechnology",
+    "semiconductors"
+  ],
+  "chart_selected_size_bins": [
+    "small_1_to_3_prior_inventors",
+    "large_11plus_prior_inventors"
+  ],
+  "score_only_mature_quarters": false,
+  "not_a_causal_model": true
+}

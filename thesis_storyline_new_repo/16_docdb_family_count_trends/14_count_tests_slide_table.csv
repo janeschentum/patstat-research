@@ -1,0 +1,7 @@
+Scope,Benchmark,Pre-AF p,AlphaFold short,AlphaFold extended,Pre-CGPT p,ChatGPT,Robust across 9 specs
+ALL,Semiconductors,<.001,-6.5 (<.001; 0.004),-6.5 (0.075; 1.000),<.001,-7.6 (0.009; 0.418),1/9 mixed/unknown sign
+ALL,Synthetic,0.504,+12.2 (0.003; 0.202),+6.2 (0.446; 1.000),0.071,+6.2 (0.307; 1.000),2/9 mixed/unknown sign
+EPO,Semiconductors,<.001,-2.8 (0.541; 1.000),-0.1 (0.993; 1.000),<.001,+1.3 (0.802; 1.000),0/9 mixed/unknown sign
+EPO,Synthetic,0.021,+9.6 (0.010; 0.420),+13.3 (0.026; 0.919),<.001,-11.8 (0.003; 0.173),2/9 mixed/unknown sign
+Ex CN,Semiconductors,<.001,-6.2 (<.001; 0.029),-4.4 (0.375; 1.000),<.001,-8.9 (0.004; 0.214),2/9 mixed/unknown sign
+Ex CN,Synthetic,0.064,+6.9 (0.004; 0.214),+7.8 (<.001; 0.058),<.001,-8.2 (<.001; 0.012),4/9 mixed/unknown sign

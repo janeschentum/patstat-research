@@ -1,0 +1,11 @@
+section,status,detail
+Filing-quarter consistency,CHECKED,0 saved quarter labels differ from earliest filing-derived quarter
+source_scored,CHECKED,"340609 comparable flags, 0 discrepancies; downstream uses numeric score"
+source_positive,CHECKED,"340609 comparable flags, 0 discrepancies; downstream uses numeric score"
+EP representative load,COMPUTED,"340,609 raw rows, 5,428 outside target period or exact duplicates; 335,181 unique target-period families. No raw membership inference."
+Proxy provenance,REVIEW,"Saved labels are source definitions, not independently reconstructed applicant histories; strict sensitivity additionally requires complete flag and valid matching inventor count."
+prior_EP_2018_2024,REVIEW,"Prior 335,181 vs primary 327,312; 167 field-quarter family-count mismatches. Equal totals do not establish ID overlap."
+prior_EP_source_mature18,REVIEW,"Prior 335,181 vs primary 327,312; 167 field-quarter family-count mismatches. Equal totals do not establish ID overlap."
+Primary DDD,INSUFFICIENT_SUPPORT,0 of 4 primary cohort-window model rows estimated; other rows explicitly blocked by support. Do not select a model by significance.
+Cohort identity,REVIEW,No family-level matching to primary EP cohort; only aggregate reconciliation. All estimates retain prior representative cohort identity.
+Interpretation,REVIEW,Historical inventor footprint is not employee headcount. Missingness bounds are descriptive and conservative; time-series estimates are association only. No raw history rebuild or independent maturity proof.

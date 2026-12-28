@@ -1,0 +1,13 @@
+{
+  "schema": "z5_v2",
+  "release": "PROD_release_unverified_local_01",
+  "release_documented": false,
+  "declared_release_match": false,
+  "source_tag": "PROD_release_unspecified_v1",
+  "mode": "live_patstat",
+  "start": "2018-01-01 00:00:00",
+  "last": "2024Q4",
+  "source_files": [],
+  "original_release": "",
+  "allow_unverified": false
+}

@@ -1,0 +1,6 @@
+raw_size,size_group,n,numeric_count_valid,numeric_count_agrees,strict_sized,complete_true,complete_unknown,cutoff_missing,cutoff_after_earliest,cutoff_after_app_filing,cutoff_after_july_2021
+history_incomplete,history_incomplete,193069,0,0,0,0,False,0,0,0,0
+large_11plus_prior_inventors,large,136419,136419,136419,136419,136419,False,0,0,0,0
+medium_4_to_10_prior_inventors,medium,6267,6267,6267,6267,6267,False,0,0,0,0
+no_observed_prior_history,no_observed_history,700,700,700,0,700,False,0,0,0,0
+small_1_to_3_prior_inventors,small,4154,4154,4154,4154,4154,False,0,0,0,0

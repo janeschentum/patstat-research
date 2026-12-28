@@ -1,0 +1,36 @@
+chapter,scope,evidence,caveat
+DiD benchmark,EP,gap shift=0.133 pp; HAC p=0.6785,field proxy; not a causal event
+Pretrend,EP,pre-slope p=0.1427,failure to reject does not validate parallel trends
+DiD benchmark,ALL,gap shift=0.034 pp; HAC p=0.4797,field proxy; not a causal event
+Pretrend,ALL,pre-slope p=0.1161,failure to reject does not validate parallel trends
+DiD benchmark,ALL_EX_CN,gap shift=0.429 pp; HAC p=0.0003692,field proxy; not a causal event
+Pretrend,ALL_EX_CN,pre-slope p=0.3429,failure to reject does not validate parallel trends
+DiD benchmark,ALL_NON_CN_FIRST,gap shift=0.423 pp; HAC p=0.0005108,field proxy; not a causal event
+Pretrend,ALL_NON_CN_FIRST,pre-slope p=0.3004,failure to reject does not validate parallel trends
+Synthetic DiD,EP,tau=-0.135 pp; pre-fit RMSE=0.342 pp,five donor fields at most; no credible individual adoption date
+Synthetic DiD,ALL,tau=-0.033 pp; pre-fit RMSE=0.147 pp,five donor fields at most; no credible individual adoption date
+Synthetic DiD,ALL_EX_CN,tau=-0.052 pp; pre-fit RMSE=0.361 pp,five donor fields at most; no credible individual adoption date
+Synthetic DiD,ALL_NON_CN_FIRST,tau=-0.048 pp; pre-fit RMSE=0.362 pp,five donor fields at most; no credible individual adoption date
+China re-selection,ALL vs ALL_EX_CN,"CN-first=6,501,289; replacements=122,472; new scored=7,483","filing authority, not citizenship; changes observations and missingness"
+Filing geography,ALL applications,168 technology×quarter HHI cells,"offices, not inventor/applicant countries"
+Geography China decomposition,ALL filing-office applications,HHI delta=+0.1145; CN share Shapley=+0.1025; non-CN=+0.0120,"2018–19 vs 2023–24 pooled filings, descriptive"
+Geography robustness HHI trend,application_filing_quarter_all_offices,slope=+0.00122/quarter; HAC p=0.415; BH p=0.4752,fully observed 2018Q1–2024Q4; not causal
+Geography robustness HHI trend,application_filing_quarter_exCN_offices,slope=+0.00100/quarter; HAC p=5.483e-40; BH p=5.14e-39,fully observed 2018Q1–2024Q4; not causal
+Geography robustness HHI trend,family_equal_all_offices_365d,slope=+0.00349/quarter; HAC p=0.0001929; BH p=0.0004018,fully observed 2018Q1–2024Q4; not causal
+Geography robustness HHI trend,family_equal_all_offices_548d,slope=+0.00345/quarter; HAC p=0.0002235; BH p=0.0004592,fully observed 2018Q1–2024Q4; not causal
+Geography robustness HHI trend,family_equal_all_offices_730d,slope=+0.00265/quarter; HAC p=0.0005903; BH p=0.001135,fully observed 2018Q1–2024Q2; not causal
+Geography robustness HHI trend,family_equal_nonCN_fixed_original_weights_365d,slope=+0.00173/quarter; HAC p=0.03593; BH p=0.05395,fully observed 2018Q1–2024Q4; not causal
+Geography robustness HHI trend,family_equal_nonCN_fixed_original_weights_548d,slope=+0.00154/quarter; HAC p=0.043; BH p=0.06223,fully observed 2018Q1–2024Q4; not causal
+Geography robustness HHI trend,family_equal_nonCN_fixed_original_weights_730d,slope=+0.00079/quarter; HAC p=0.1226; BH p=0.1614,fully observed 2018Q1–2024Q2; not causal
+Geography robustness HHI trend,family_equal_nonCN_reweighted_retained_365d,slope=+0.00215/quarter; HAC p=0.01277; BH p=0.02201,fully observed 2018Q1–2024Q4; not causal
+Geography robustness HHI trend,family_equal_nonCN_reweighted_retained_548d,slope=+0.00196/quarter; HAC p=0.01416; BH p=0.02386,fully observed 2018Q1–2024Q4; not causal
+Geography robustness HHI trend,family_equal_nonCN_reweighted_retained_730d,slope=+0.00116/quarter; HAC p=0.0276; BH p=0.04452,fully observed 2018Q1–2024Q2; not causal
+Geography robustness HHI trend,family_office_pair_unweighted_365d,slope=+0.00219/quarter; HAC p=0.2785; BH p=0.3424,fully observed 2018Q1–2024Q4; not causal
+Geography robustness HHI trend,family_office_pair_unweighted_548d,slope=+0.00173/quarter; HAC p=0.3753; BH p=0.4363,fully observed 2018Q1–2024Q4; not causal
+Geography robustness HHI trend,family_office_pair_unweighted_730d,slope=-0.00015/quarter; HAC p=0.9149; BH p=0.9272,fully observed 2018Q1–2024Q2; not causal
+Family-size & international expansion,mean_apps_per_family / 548d publication-buffer cohort,biotech-minus-five slope=-0.01099/quarter; HAC p=7.018e-08; BH p=9.474e-07,"full_family_export_from_new_repository; right-truncation sensitivity, descriptive"
+Family-size & international expansion,mean_offices_per_family / 548d publication-buffer cohort,biotech-minus-five slope=-0.00804/quarter; HAC p=0.0006065; BH p=0.002373,"full_family_export_from_new_repository; right-truncation sensitivity, descriptive"
+Family-size & international expansion,share_2plus_apps / 548d publication-buffer cohort,biotech-minus-five slope=-0.00013/quarter; HAC p=0.6188; BH p=0.7217,"full_family_export_from_new_repository; right-truncation sensitivity, descriptive"
+Family-size & international expansion,share_2plus_offices / 548d publication-buffer cohort,biotech-minus-five slope=-0.00006/quarter; HAC p=0.7974; BH p=0.8392,"full_family_export_from_new_repository; right-truncation sensitivity, descriptive"
+Family-size & international expansion,share_3plus_apps / 548d publication-buffer cohort,biotech-minus-five slope=-0.00040/quarter; HAC p=0.09099; BH p=0.148,"full_family_export_from_new_repository; right-truncation sensitivity, descriptive"
+Research footprint,ALL,"known size=1,200,684/8,280,895 families",history coverage may be selective; not firm employment

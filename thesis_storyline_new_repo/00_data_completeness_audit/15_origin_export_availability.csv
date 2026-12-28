@@ -1,0 +1,4 @@
+scope,status,path,rows
+ALL,not_exported,/home/jovyan/geographic_dispersion_three_samples/all_offices/01_quarterly_geographic_dispersion_panel.csv,0
+ALL_EX_CN,not_exported,/home/jovyan/geographic_dispersion_three_samples/all_except_CN/01_quarterly_geographic_dispersion_panel.csv,0
+EP,not_exported,/home/jovyan/geographic_dispersion_three_samples/EP_only/01_quarterly_geographic_dispersion_panel.csv,0

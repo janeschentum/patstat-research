@@ -1,0 +1,53 @@
+{
+  "ai_threshold": 0.5,
+  "period": "2018Q1\u20132024Q4",
+  "source_labels": {
+    "small_1_to_3_prior_inventors": "small",
+    "medium_4_to_10_prior_inventors": "medium",
+    "large_11plus_prior_inventors": "large",
+    "no_observed_prior_history": "no_observed_history",
+    "history_incomplete": "history_incomplete",
+    "small": "small",
+    "medium": "medium",
+    "large": "large",
+    "1-3": "small",
+    "4-10": "medium",
+    "11+": "large",
+    "zero_observed": "no_observed_history",
+    "0": "no_observed_history",
+    "no_observed_history": "no_observed_history",
+    "unknown": "unknown",
+    "missing": "unknown"
+  },
+  "events": [
+    [
+      "AlphaFold short",
+      "2021Q2",
+      "2021Q4",
+      "2022Q3"
+    ],
+    [
+      "AlphaFold extended",
+      "2021Q2",
+      "2021Q4",
+      "2024Q4"
+    ]
+  ],
+  "min_scored_primary": 10,
+  "sensitivity_min_scored": [
+    20,
+    30
+  ],
+  "hac_lag": 4,
+  "primary_proxy": "saved_labels",
+  "primary_cohort": "prior_EP_2018_2024",
+  "field_names": {
+    "15": "Biotechnology",
+    "8": "Semiconductors",
+    "16": "Pharmaceuticals",
+    "1": "Electrical machinery",
+    "27": "Engines, pumps, turbines",
+    "35": "Civil engineering"
+  },
+  "notes": "Positive size labels only; unknown and no observed history separate. Pooled DDD is descriptive. Strict variant requires complete flag + matching numeric bin. Source mature flag is a sensitivity."
+}

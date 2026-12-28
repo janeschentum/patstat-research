@@ -1,0 +1,5 @@
+tag,auth,n_records,n_unique_sequences,n_publications
+app_all,US,857718,164310,32826
+app_claims,US,302418,59513,14663
+grant_all,US,253658,91817,19257
+grant_claims,US,11498,6067,7477

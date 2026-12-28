@@ -1,0 +1,49 @@
+scenario,scope,threshold,comparison,lower_pp_year,upper_pp_year,includes_zero,status
+original_WIPO,ALL,0.3,Biotech,-1.08502119039535,0.7545511509358168,True,ok
+original_WIPO,ALL,0.3,Biotech - other five,-2.5696923998329915,1.8028473268032223,True,ok
+original_WIPO,ALL,0.3,Biotech - four excluding pharma,-2.6249103585999114,1.6843831373154847,True,ok
+original_WIPO,ALL,0.3,Biotech - semiconductors,-2.918360504305942,1.5487827137156998,True,ok
+original_WIPO,ALL,0.5,Biotech,-1.0702438756894836,0.7693284656416832,True,ok
+original_WIPO,ALL,0.5,Biotech - other five,-2.541188737188147,1.8313509894480666,True,ok
+original_WIPO,ALL,0.5,Biotech - four excluding pharma,-2.5940070111107874,1.7152864848046088,True,ok
+original_WIPO,ALL,0.5,Biotech - semiconductors,-2.904362271168542,1.5627809468530998,True,ok
+original_WIPO,ALL,0.7,Biotech,-1.0629263040998187,0.7766460372313482,True,ok
+original_WIPO,ALL,0.7,Biotech - other five,-2.52110692119466,1.851432805441554,True,ok
+original_WIPO,ALL,0.7,Biotech - four excluding pharma,-2.5709121399486667,1.7383813559667294,True,ok
+original_WIPO,ALL,0.7,Biotech - semiconductors,-2.903017537762836,1.564125680258806,True,ok
+original_WIPO,ALL_EX_CN,0.3,Biotech,-2.8892071525281655,4.2143942059040285,True,ok
+original_WIPO,ALL_EX_CN,0.3,Biotech - other five,-9.460704379587746,8.461661349990084,True,ok
+original_WIPO,ALL_EX_CN,0.3,Biotech - four excluding pharma,-9.980030940491023,8.640428911107264,True,ok
+original_WIPO,ALL_EX_CN,0.3,Biotech - semiconductors,-8.815437614486186,6.75878126770064,True,ok
+original_WIPO,ALL_EX_CN,0.5,Biotech,-2.853855752916437,4.2497456055157565,True,ok
+original_WIPO,ALL_EX_CN,0.5,Biotech - other five,-9.422805580606926,8.499560148970906,True,ok
+original_WIPO,ALL_EX_CN,0.5,Biotech - four excluding pharma,-9.941252397286275,8.679207454312014,True,ok
+original_WIPO,ALL_EX_CN,0.5,Biotech - semiconductors,-8.784362513899332,6.789856368287495,True,ok
+original_WIPO,ALL_EX_CN,0.7,Biotech,-2.8472999017822733,4.256301456649919,True,ok
+original_WIPO,ALL_EX_CN,0.7,Biotech - other five,-9.41562036694551,8.506745362632323,True,ok
+original_WIPO,ALL_EX_CN,0.7,Biotech - four excluding pharma,-9.93195289458971,8.688506957008578,True,ok
+original_WIPO,ALL_EX_CN,0.7,Biotech - semiconductors,-8.786861952340288,6.7873569298465375,True,ok
+original_WIPO,EP,0.3,Biotech,-0.1608001024126212,0.23944658065085442,True,ok
+original_WIPO,EP,0.3,Biotech - other five,-2.1903581724796455,2.1544467679726838,True,ok
+original_WIPO,EP,0.3,Biotech - four excluding pharma,-2.6574699969785107,2.5875174898919657,True,ok
+original_WIPO,EP,0.3,Biotech - semiconductors,-1.2278610633187148,1.186298752732271,True,ok
+original_WIPO,EP,0.5,Biotech,-0.11213095476230606,0.28811572830116955,True,ok
+original_WIPO,EP,0.5,Biotech - other five,-2.1123847635320274,2.232420176920301,True,ok
+original_WIPO,EP,0.5,Biotech - four excluding pharma,-2.576744881944006,2.6682426049264705,True,ok
+original_WIPO,EP,0.5,Biotech - semiconductors,-1.1703672215781409,1.243792594472845,True,ok
+original_WIPO,EP,0.7,Biotech,-0.08842928056180138,0.3118174025016743,True,ok
+original_WIPO,EP,0.7,Biotech - other five,-2.0685918930714444,2.2762130473808844,True,ok
+original_WIPO,EP,0.7,Biotech - four excluding pharma,-2.528793846307572,2.7161936405629046,True,ok
+original_WIPO,EP,0.7,Biotech - semiconductors,-1.1433974380177134,1.2707623780332724,True,ok
+original_WIPO,NON_CN_FIRST,0.3,Biotech,-2.3190265208221357,2.728021767601068,True,ok
+original_WIPO,NON_CN_FIRST,0.3,Biotech - other five,-7.876296878627988,6.375844675181133,True,ok
+original_WIPO,NON_CN_FIRST,0.3,Biotech - four excluding pharma,-8.438715407168962,6.5058973179242345,True,ok
+original_WIPO,NON_CN_FIRST,0.3,Biotech - semiconductors,-6.849861155179305,4.075643917899977,True,ok
+original_WIPO,NON_CN_FIRST,0.5,Biotech,-2.292577146405167,2.7544711420180352,True,ok
+original_WIPO,NON_CN_FIRST,0.5,Biotech - other five,-7.844358500848411,6.40778305296071,True,ok
+original_WIPO,NON_CN_FIRST,0.5,Biotech - four excluding pharma,-8.40573021993096,6.5388825051622375,True,ok
+original_WIPO,NON_CN_FIRST,0.5,Biotech - semiconductors,-6.826879496121005,4.098625576958278,True,ok
+original_WIPO,NON_CN_FIRST,0.7,Biotech,-2.294583451600843,2.75246483682236,True,ok
+original_WIPO,NON_CN_FIRST,0.7,Biotech - other five,-7.843482859406429,6.408658694402693,True,ok
+original_WIPO,NON_CN_FIRST,0.7,Biotech - four excluding pharma,-8.40249221407065,6.542120511022546,True,ok
+original_WIPO,NON_CN_FIRST,0.7,Biotech - semiconductors,-6.837330885691809,4.088174187387474,True,ok

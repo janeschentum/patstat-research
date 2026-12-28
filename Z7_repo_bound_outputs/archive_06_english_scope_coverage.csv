@@ -1,0 +1,5 @@
+scope,n_families,n_scored,n_ai_primary,n_requested,n_title_abstract,n_abstract_only,n_queried_no_english_abstract,n_unresolved,n_english_abstract,n_usable,n_embedded,primary_english_lower_n,primary_english_upper_n,primary_embedded_lower_n,primary_embedded_upper_n,score_coverage,requested_english_abstract_coverage,requested_title_abstract_coverage,requested_embedding_coverage,primary_english_lower,primary_english_upper,primary_embedding_lower,primary_embedding_upper,primary_english_exact,primary_embedding_exact
+ALL,7426370,7094735,108959,129352,129338,14,0,0,129352,129352,129352,108959,108959,108959,108959,0.955343593168668,1.0,0.9998917681984044,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+ALL_EX_CN,1783028,1374883,36187,44293,44279,14,0,0,44293,44293,44293,36187,36187,36187,36187,0.771094452807247,1.0,0.999683922967512,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+ALL_NON_CN_FIRST,1677237,1368312,36106,44191,44177,14,0,0,44191,44191,44191,36106,36106,36106,36106,0.8158131498410779,1.0,0.9996831934104228,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+EP,327312,304528,7606,9501,9501,0,0,0,9501,9501,9501,7606,7606,7606,7606,0.9303905753531798,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0

@@ -1,0 +1,17 @@
+task,status,detail
+Full-family export,available,Exact qualifying application subset and metadata checked; this is not independent PATSTAT completeness.
+Full-history CN panel,computed,Original four scopes always included; full-history scopes only after local subset audit.
+Non-CN longitudinal and event comparisons,computed,"Includes all outcomes, thresholds, donor exclusions, coverage and missing-score bounds; inspect support/status."
+Non-CN family expansion and full-history office HHI,computed,Full and qualifying application universes compared when full export passes; horizon/sample checkpoints saved.
+Non-CN research-footprint heterogeneity,blocked,No valid completed footprint exports. Parent raw history checkpoint reconstruction can be used separately; no inference from unknowns.
+Lexical diversity,computed,Existing PaECTER English abstracts; AI-selected only; no model inference.
+PATSTAT release identity,not_verified,PROD is not a release selector; verify from TIP metadata/support; source dates do not prove edition.
+Independent membership counts,not_verified,No independent export; opt in or run membership_counts.sql.
+Independent membership_ids,not_verified,No independent export; SQL template supplied.
+Independent full_family_ids,not_verified,No independent export; SQL template supplied.
+Independent full_family_counts,not_verified,No independent export; SQL template supplied.
+Inventor/applicant-country concentration,disabled_or_blocked,Enable RUN_ORIGIN and verify source; existing external panels if found are separately preserved.
+Biotechnology-subfield analysis,disabled_or_blocked,Enable RUN_SUBFIELDS; exact earlier subfield definitions not supplied.
+Citation-based patent quality,disabled_or_blocked,Enable RUN_CITATIONS; exact earlier OECD/CPC cohort files required for replication.
+Exact earlier OECD/CPC citation and subfield replication,not_verified,"Earlier raw cohorts, complete definitions and original code not supplied; new WIPO extensions are not a replication."
+Potential double-boom / co-citation novelty,not_prespecified,Literature notes only; needs longer originating/application-domain series and citation profiles; do not infer from current PaECTER vectors.
